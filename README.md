@@ -161,7 +161,7 @@ npm pack --offline --ignore-scripts
 npm install --offline --ignore-scripts ./brajesh31-dev-detective-is-already-dead-fan-ui-0.1.0.tgz
 ```
 
-No npm public registry publication is intended. Run `bash tools/verify-code-release.sh` to independently stage, pack and install a code-only GitHub Packages candidate in temporary storage, with generated neutral placeholders rather than fan art. The code-only candidate declares the GitHub Packages registry and remains private until a deliberate owner release decision. See [release guide](docs/RELEASE.md).
+No npm public registry publication is intended. Run `bash tools/verify-code-release.sh` to independently stage, pack and install a code-only GitHub Packages candidate in temporary storage, with generated neutral placeholders rather than fan art. The ordinary code-only dry run retains the private guard. An explicit release workflow prepares distinct publishable code-only archives with verified checksums in temporary storage. A separate manually confirmed package workflow publishes only the chosen code-only scope to GitHub Packages, never the public npm registry. See [release guide](docs/RELEASE.md).
 
 ## Verification
 
@@ -169,7 +169,8 @@ No npm public registry publication is intended. Run `bash tools/verify-code-rele
 - `node tools/verify-security.cjs` — static dependency and unsafe-runtime checks.
 - `node tools/verify-all.cjs` — pinned Playwright browser and gallery interactions at 930, 390 and 320 CSS pixels, including actual exports, keyboard, image loading and overflow.
 - `bash tools/verify-pack.sh` — 59 clean independent local archive installations, explicitly offline with lifecycle scripts, audit, fund and update notifier disabled.
-- `bash tools/verify-code-release.sh` — code-only candidate dry run.
+- `bash tools/verify-code-release.sh` — private code-only candidate dry run.
+- `node tools/prepare-code-archives.cjs /tmp/empty-release-dir` — prepare and clean-install the exact 59 publishable code-only archives entirely offline, without publication.
 
 See [testing](docs/TESTING.md) and [accessibility](docs/ACCESSIBILITY.md). The Pages workflow runs the full suite before building and deploying the static gallery. GitHub workflow uses pinned checkout/deploy actions and pinned Playwright Chromium shell; all runtime dependencies remain zero.
 
