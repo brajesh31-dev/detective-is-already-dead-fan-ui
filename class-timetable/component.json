@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "class-timetable",
+  "title": "Class Timetable",
+  "category": "School",
+  "description": "Build a sample school class timetable with independent time windows and duplicate interval rejection.",
+  "entrypoint": "index.html",
+  "script": "class-timetable.js",
+  "stylesheet": "class-timetable.css",
+  "artwork": "assets/class-timetable.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "activity",
+      "type": "input",
+      "label": "Activity",
+      "default": "Literature lesson",
+      "maxlength": "32"
+    },
+    {
+      "element": "input",
+      "id": "start",
+      "type": "time",
+      "label": "Start",
+      "default": "15:00"
+    },
+    {
+      "element": "input",
+      "id": "end",
+      "type": "time",
+      "label": "End",
+      "default": "15:30"
+    },
+    {
+      "element": "button",
+      "id": "add",
+      "type": "button",
+      "label": "Add session"
+    }
+  ],
+  "modelSelectors": [
+    "#sessions",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
