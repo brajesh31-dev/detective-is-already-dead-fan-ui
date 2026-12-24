@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "paper-panel-order",
+  "title": "Paper Panel Order",
+  "category": "Puzzle Craft",
+  "description": "Arrange four original labeled paper illustration panels in reading order and undo edits.",
+  "entrypoint": "index.html",
+  "script": "paper-panel-order.js",
+  "stylesheet": "paper-panel-order.css",
+  "artwork": "assets/paper-panel-order.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "select",
+      "id": "item",
+      "type": "select",
+      "label": "Item",
+      "options": [
+        {
+          "value": "Window",
+          "text": "Window"
+        },
+        {
+          "value": "Garden",
+          "text": "Garden"
+        },
+        {
+          "value": "Cafe",
+          "text": "Cafe"
+        },
+        {
+          "value": "Folio",
+          "text": "Folio"
+        }
+      ],
+      "default": "Window"
+    },
+    {
+      "element": "select",
+      "id": "pos",
+      "type": "select",
+      "label": "Position",
+      "options": [
+        {
+          "value": "0",
+          "text": "1"
+        },
+        {
+          "value": "1",
+          "text": "2"
+        },
+        {
+          "value": "2",
+          "text": "3"
+        },
+        {
+          "value": "3",
+          "text": "4"
+        }
+      ],
+      "default": "0"
+    },
+    {
+      "element": "button",
+      "id": "move",
+      "type": "button",
+      "label": "Move item"
+    },
+    {
+      "element": "button",
+      "id": "undo",
+      "type": "button",
+      "label": "Undo move"
+    }
+  ],
+  "modelSelectors": [
+    "#order",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
