@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "id": "folio-logic-desk",
+  "title": "Folio Logic Desk",
+  "category": "Puzzle Archive",
+  "description": "Match five fictional puzzle-book readers to distinct library desks and colored folios. Both assignments must remain unique. Check the written clues, undo and reset.",
+  "entrypoint": "index.html",
+  "script": "folio-logic-desk.js",
+  "stylesheet": "folio-logic-desk.css",
+  "artwork": "assets/folio-logic-desk.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "select",
+      "id": "desk",
+      "type": "select",
+      "label": "Desk",
+      "options": [
+        {
+          "value": "Maple",
+          "text": "Maple"
+        },
+        {
+          "value": "Lotus",
+          "text": "Lotus"
+        },
+        {
+          "value": "Iris",
+          "text": "Iris"
+        },
+        {
+          "value": "Cedar",
+          "text": "Cedar"
+        },
+        {
+          "value": "Moon",
+          "text": "Moon"
+        }
+      ],
+      "default": "Maple"
+    },
+    {
+      "element": "select",
+      "id": "color",
+      "type": "select",
+      "label": "Folio color",
+      "options": [
+        {
+          "value": "teal",
+          "text": "teal"
+        },
+        {
+          "value": "rose",
+          "text": "rose"
+        },
+        {
+          "value": "ivory",
+          "text": "ivory"
+        },
+        {
+          "value": "silver",
+          "text": "silver"
+        },
+        {
+          "value": "amber",
+          "text": "amber"
+        }
+      ],
+      "default": "teal"
+    },
+    {
+      "element": "button",
+      "id": "assign",
+      "type": "button",
+      "label": "Assign pair"
+    },
+    {
+      "element": "button",
+      "id": "check",
+      "type": "button",
+      "label": "Check clues"
+    },
+    {
+      "element": "button",
+      "id": "clear",
+      "type": "button",
+      "label": "Clear reader"
+    },
+    {
+      "element": "button",
+      "id": "undo",
+      "type": "button",
+      "label": "Undo edit"
+    },
+    {
+      "element": "button",
+      "id": "reset",
+      "type": "button",
+      "label": "Reset puzzle"
+    }
+  ],
+  "modelSelectors": [
+    "#readers",
+    "#assignments",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
