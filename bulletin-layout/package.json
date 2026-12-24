@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/detective-is-already-dead-bulletin-layout",
+  "version": "0.1.0",
+  "description": "Preview a two-column or stacked arrangement of three fictional exhibit announcement cards with selectable spacing.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "bulletin-layout.css",
+    "bulletin-layout.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/detective-is-already-dead-fan-ui.git",
+    "directory": "bulletin-layout"
+  }
+}
