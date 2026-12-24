@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "shelf-label-generator",
+  "title": "Shelf Label Generator",
+  "category": "Library",
+  "description": "Generate a range of sequential paper shelf labels with custom prefix and starting number.",
+  "entrypoint": "index.html",
+  "script": "shelf-label-generator.js",
+  "stylesheet": "shelf-label-generator.css",
+  "artwork": "assets/shelf-label-generator.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "prefix",
+      "type": "input",
+      "label": "Prefix",
+      "default": "LIB",
+      "maxlength": "10"
+    },
+    {
+      "element": "input",
+      "id": "start",
+      "type": "number",
+      "label": "Start",
+      "default": "21",
+      "min": "1",
+      "max": "999"
+    },
+    {
+      "element": "input",
+      "id": "count",
+      "type": "number",
+      "label": "Count",
+      "default": "4",
+      "min": "1",
+      "max": "12"
+    }
+  ],
+  "modelSelectors": [
+    "#labels",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
