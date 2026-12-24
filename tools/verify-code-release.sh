@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+TMP="$(mktemp -d)"; trap 'rm -rf "$TMP"' EXIT
+export npm_config_cache="$TMP/cache" npm_config_offline=true npm_config_audit=false npm_config_fund=false npm_config_update_notifier=false
+node tools/stage-code-release.cjs "$TMP/stage"
+test "$(find "$TMP/stage" -name '*.webp' -type f | wc -l)" -eq 0
+test "$(find "$TMP/stage" -name index.html -type f | wc -l)" -eq 59
+node -e 'const assert=require("node:assert/strict"),m=require(process.argv[1]);assert.equal(m.private,true);assert.equal(m.publishConfig.registry,"https://npm.pkg.github.com")' "$TMP/stage/package.json"
+mkdir "$TMP/archive" "$TMP/install"
+ARCH="$(npm pack "$TMP/stage" --pack-destination "$TMP/archive" --ignore-scripts --offline --no-audit --no-fund --json | node -e 'let s="";process.stdin.on("data",d=>s+=d);process.stdin.on("end",()=>console.log(JSON.parse(s)[0].filename))')"
+(cd "$TMP/install" && npm install --ignore-scripts --no-package-lock --offline --no-audit --no-fund "$TMP/archive/$ARCH" >/dev/null)
+PKG="$TMP/install/node_modules/@brajesh31-dev/detective-is-already-dead-fan-ui-code"
+test -f "$PKG/index.html"
+test -f "$PKG/CODE_ONLY_NOTICE.md"
+test "$(find "$PKG" -name '*.webp' -type f | wc -l)" -eq 0
+test "$(find "$PKG" -name index.html -type f | wc -l)" -eq 59
+echo 'Code-only candidate offline umbrella archive install verified; no fan WebPs, no registry publication.'
