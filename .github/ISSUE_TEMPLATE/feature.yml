@@ -1,0 +1,28 @@
+name: Component enhancement
+description: Propose a meaningful standalone interaction or accessibility improvement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: component
+    attributes:
+      label: Component ID or category
+    validations:
+      required: true
+  - type: textarea
+    id: usecase
+    attributes:
+      label: User need and proposed local interaction
+    validations:
+      required: true
+  - type: textarea
+    id: test
+    attributes:
+      label: Expected scenario assertion
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - label: The proposal is fictional, local, accessible and uses no official copyrighted assets.
+          required: true
