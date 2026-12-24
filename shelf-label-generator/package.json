@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/detective-is-already-dead-shelf-label-generator",
+  "version": "0.1.0",
+  "description": "Generate a range of sequential paper shelf labels with custom prefix and starting number.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "shelf-label-generator.css",
+    "shelf-label-generator.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/detective-is-already-dead-fan-ui.git",
+    "directory": "shelf-label-generator"
+  }
+}
