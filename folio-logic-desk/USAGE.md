@@ -1,31 +1,49 @@
-# Folio Logic Desk: embedding and interaction contract
+# Using Folio Logic Desk
 
-Match five fictional puzzle-book readers to distinct library desks and colored folios. Both assignments must remain unique. Check the written clues, undo and reset.
+## Workflow
 
-## Run independently
+Build an illustrated puzzle-book activity in which five fictional readers each need one desk and one folio color. This is a matching exercise, not a detective tracking system.
 
-Open [the standalone page](index.html) in a modern browser, or use the [executable embedding example](example.html). No JavaScript framework or network dependency is required. Files must remain together so the accompanying illustration and stylesheet resolve locally.
+Start at 0/5 PAIRS. Select Siesta, choose Iris and silver, Assign pair. Select Kimihiko and try Assign without changing the choices: the duplicate is rejected. Set Cedar/amber, then Nagisa Lotus/teal, Aki Moon/rose, Ren Maple/ivory; Check clues.
 
-## Actual controls
+**Expected visible result:** All five pairs solved! Undo returns to 4/5 PAIRS. The reader portraits remain fixed while the live assignments and color swatches change.
 
-- Desk (select, `#desk`); choices: Maple, Lotus, Iris, Cedar, Moon; default Maple.
-- Folio color (select, `#color`); choices: teal, rose, ivory, silver, amber; default teal.
-- Assign pair (button, `#assign`).
-- Check clues (button, `#check`).
-- Clear reader (button, `#clear`).
-- Undo edit (button, `#undo`).
-- Reset puzzle (button, `#reset`).
+If you are testing the application yourself, follow the steps in order and compare the visible model after each input. The file [test.cjs](test.cjs) implements a concrete repeatable regression scenario for this control. It exercises observable values rather than assuming a click worked.
 
-## Observable state
+## Input and action reference
 
-The demo writes to `#readers`, `#assignments` and reports its summary in `#summary`. The `#status` region provides operation feedback when applicable. Interactive state exists only for the current page session unless the component explicitly offers a local export. Reloading resets the demonstration.
+| Selector | Visible label | Element | Type | Initial value / choices |
+| --- | --- | --- | --- | --- |
+| `#desk` | Desk | select | select | initial: Maple; choices: Maple, Lotus, Iris, Cedar, Moon |
+| `#color` | Folio color | select | select | initial: teal; choices: teal, rose, ivory, silver, amber |
+| `#assign` | Assign pair | button | button | native action |
+| `#check` | Check clues | button | button | native action |
+| `#clear` | Clear reader | button | button | native action |
+| `#undo` | Undo edit | button | button | native action |
+| `#reset` | Reset puzzle | button | button | native action |
 
-## Keyboard and responsive use
+The table comes from the actual standalone controls. Text, numeric and selection fields use the browser's native control semantics. In particular, the internal value of an option may differ from its visible label; automation should select exact values when necessary. Dynamic native buttons created in the model are not listed in this static form table; their accessible names and behavior are described in [API.md](API.md).
 
-Use Tab to reach native controls, Enter or Space for buttons, and arrow keys for native selection or range controls. The original illustration is not a substitute for the interaction. The browser suite checks 930, 390 and 320 CSS-pixel widths, including reduced motion at 320, and exercises actual component state.
+## Feedback and edge cases
 
-## Test
+A desk or folio already assigned to another reader blocks the entire operation, so no overlapping state is created. Clear reader removes only the selected pair; Reset clears all; Undo restores the previous full assignment array.
 
-The [executable scenario](test.cjs) exports an async Playwright test; the umbrella runner executes this scenario against this component at all three widths. The [machine-readable manifest](component.json) lists the actual DOM contract. Run `TEST_ONLY=folio-logic-desk node tools/test-components.cjs` from the umbrella checkout with the documented Playwright runtime.
+The visible live model and status regions are `#readers`, `#assignments`, `#summary`, `#status`. Where the JS writes explicit validation feedback, inspect `#status`; the summary is a separate model value. A visually unchanged model after a rejected operation is expected when the validation intentionally leaves state untouched. Use the visible reset, clear or undo controls only if they exist in the table; otherwise reload the page.
 
-Code-only MIT; original fan illustration and anime IP are excluded. No external action or real investigation.
+## Local state and exports
+
+The names, colors, target and assignment arrays in the IIFE are the puzzle model; selected is the active reader index, h the undo history, checked controls feedback. A redraw preserves focus when a reader button is selected. The DOM model contains reader buttons and assignment rows.
+
+All current session values are in browser memory. Do not assume data persists across reload or another iframe. A download is available only where the actual control offers it; it uses local JSON via a browser Blob and never makes a network request. The browser scenario exercises actual downloaded content where supported.
+
+## Keyboard and narrow screens
+
+Tab proceeds through native input and button controls in document order. Activate buttons with Enter/Space; use native arrow keys for select/range input and normal text editing for other fields. Dynamic model elements are exposed as named controls where the implementation creates buttons. The verified scenario runs at 930, 390 and 320 CSS-pixel widths; the 320-pixel run requests reduced motion. That is evidence of tested interactions, not formal assistive-technology conformance. If focus moves after a redraw, Tab back to the next visible control.
+
+## Customize and troubleshoot
+
+Edit the fictional clue text and target array together; maintain equal reader, desk and color cardinality and update the scenario. The hero image uses a 5-column sprite; change the image or its number of panels only with matching CSS positions and portrait alt/labels.
+
+If the original art is blank, verify the adjacent assets folder and relative path; do not silently fetch external assets. If a control has no visible effect, return to the defaults and repeat the documented flow, inspect the summary/status, and run the targeted scenario from the umbrella checkout. If installed through an offline tarball, verify that HTML, JS, CSS, assets and the manifest were present after installation.
+
+See [API.md](API.md) for developer/testing details.
