@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "notebook-cover",
+  "title": "Notebook Cover",
+  "category": "Stationery",
+  "description": "Design an original notebook cover with title, spine color and paper motif.",
+  "entrypoint": "index.html",
+  "script": "notebook-cover.js",
+  "stylesheet": "notebook-cover.css",
+  "artwork": "assets/notebook-cover.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "title",
+      "type": "input",
+      "label": "Title",
+      "default": "Puzzle Notes",
+      "maxlength": "32"
+    },
+    {
+      "element": "input",
+      "id": "spine",
+      "type": "color",
+      "label": "Spine",
+      "default": "#236d73"
+    },
+    {
+      "element": "select",
+      "id": "motif",
+      "type": "select",
+      "label": "Motif",
+      "options": [
+        {
+          "value": "Plain",
+          "text": "Plain"
+        },
+        {
+          "value": "Dots",
+          "text": "Dots"
+        },
+        {
+          "value": "Grid",
+          "text": "Grid"
+        }
+      ],
+      "default": "Plain"
+    }
+  ],
+  "modelSelectors": [
+    "#cover",
+    "#title-out",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
