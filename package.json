@@ -94,6 +94,7 @@
     "verify:security": "node tools/verify-security.cjs",
     "verify:browser": "node tools/verify-all.cjs",
     "verify:archives": "bash tools/verify-pack.sh",
-    "verify:release": "bash tools/verify-code-release.sh"
+    "verify:release": "bash tools/verify-code-release.sh",
+    "verify:docs": "node tools/verify-doc-links.cjs"
   }
 }
