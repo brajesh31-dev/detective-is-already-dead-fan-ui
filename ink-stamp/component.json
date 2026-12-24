@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "ink-stamp",
+  "title": "Ink Stamp",
+  "category": "Stationery",
+  "description": "Preview a fictional archive stamp with original monogram, shape and ink color.",
+  "entrypoint": "index.html",
+  "script": "ink-stamp.js",
+  "stylesheet": "ink-stamp.css",
+  "artwork": "assets/ink-stamp.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "text",
+      "type": "input",
+      "label": "Text",
+      "default": "FOL",
+      "maxlength": "5"
+    },
+    {
+      "element": "select",
+      "id": "shape",
+      "type": "select",
+      "label": "Shape",
+      "options": [
+        {
+          "value": "Circle",
+          "text": "Circle"
+        },
+        {
+          "value": "Square",
+          "text": "Square"
+        }
+      ],
+      "default": "Circle"
+    },
+    {
+      "element": "input",
+      "id": "color",
+      "type": "color",
+      "label": "Ink",
+      "default": "#236d73"
+    }
+  ],
+  "modelSelectors": [
+    "#stamp",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
