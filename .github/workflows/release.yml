@@ -55,4 +55,5 @@ jobs:
           sha256sum -c SHA256SUMS
           cd "$GITHUB_WORKSPACE"
           gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --title "Detective Fan UI $TAG (code-only attachments)" --target "$GITHUB_SHA" --notes-file CHANGELOG.md "$RUNNER_TEMP/detective-release/archives/"*.tgz "$RUNNER_TEMP/detective-release/archives/SHA256SUMS" "$RUNNER_TEMP/detective-release/archives/packages.json"
-          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json tagName,url,assets
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json tagName,url,assets > "$RUNNER_TEMP/detective-release/published.json"
+          node -e 'const a=require("node:assert/strict"),r=require(process.argv[1]),m=require(process.argv[2]);a.deepEqual(r.assets.map(x=>x.name).sort(),[...m.map(x=>x.filename),"SHA256SUMS","packages.json"].sort());console.log("Verified release assets:",r.assets.length,r.url)' "$RUNNER_TEMP/detective-release/published.json" "$RUNNER_TEMP/detective-release/archives/packages.json"
