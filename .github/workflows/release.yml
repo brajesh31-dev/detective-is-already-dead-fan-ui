@@ -25,6 +25,7 @@ jobs:
       - name: Verify original source contracts, security and locked runtime
         run: |
           node tools/verify-contracts.cjs
+          node tools/verify-doc-links.cjs
           node tools/verify-security.cjs
           npm audit --prefix tools/test-runtime --package-lock-only --ignore-scripts --audit-level=low
           npm ci --prefix tools/test-runtime --ignore-scripts --no-audit --no-fund
