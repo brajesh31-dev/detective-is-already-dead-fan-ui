@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/detective-is-already-dead-color-swatch-mixer",
+  "version": "0.1.0",
+  "description": "Preview three user-selected ink swatches and blend a midpoint color between the first two.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "color-swatch-mixer.css",
+    "color-swatch-mixer.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/detective-is-already-dead-fan-ui.git",
+    "directory": "color-swatch-mixer"
+  }
+}
