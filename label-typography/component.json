@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "label-typography",
+  "title": "Label Typography",
+  "category": "Stationery",
+  "description": "Preview a printable library label with live typography, alignment and size.",
+  "entrypoint": "index.html",
+  "script": "label-typography.js",
+  "stylesheet": "label-typography.css",
+  "artwork": "assets/label-typography.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "text",
+      "type": "input",
+      "label": "Text",
+      "default": "Folio No. 7",
+      "maxlength": "30"
+    },
+    {
+      "element": "input",
+      "id": "size",
+      "type": "range",
+      "label": "Size",
+      "default": "24",
+      "min": "14",
+      "max": "36"
+    },
+    {
+      "element": "select",
+      "id": "align",
+      "type": "select",
+      "label": "Alignment",
+      "options": [
+        {
+          "value": "left",
+          "text": "left"
+        },
+        {
+          "value": "center",
+          "text": "center"
+        },
+        {
+          "value": "right",
+          "text": "right"
+        }
+      ],
+      "default": "left"
+    }
+  ],
+  "modelSelectors": [
+    "#label",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
