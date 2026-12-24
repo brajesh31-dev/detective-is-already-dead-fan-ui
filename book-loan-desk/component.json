@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "book-loan-desk",
+  "title": "Book Loan Desk",
+  "category": "Library",
+  "description": "Loan fictional books to sample readers and return them with one-copy availability.",
+  "entrypoint": "index.html",
+  "script": "book-loan-desk.js",
+  "stylesheet": "book-loan-desk.css",
+  "artwork": "assets/book-loan-desk.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "select",
+      "id": "book",
+      "type": "select",
+      "label": "Book",
+      "options": [
+        {
+          "value": "Silver puzzle",
+          "text": "Silver puzzle"
+        },
+        {
+          "value": "Amber journal",
+          "text": "Amber journal"
+        },
+        {
+          "value": "Teal atlas",
+          "text": "Teal atlas"
+        }
+      ],
+      "default": "Silver puzzle"
+    },
+    {
+      "element": "select",
+      "id": "reader",
+      "type": "select",
+      "label": "Reader",
+      "options": [
+        {
+          "value": "Siesta",
+          "text": "Siesta"
+        },
+        {
+          "value": "Kimihiko",
+          "text": "Kimihiko"
+        },
+        {
+          "value": "Nagisa",
+          "text": "Nagisa"
+        }
+      ],
+      "default": "Siesta"
+    },
+    {
+      "element": "button",
+      "id": "lend",
+      "type": "button",
+      "label": "Lend book"
+    }
+  ],
+  "modelSelectors": [
+    "#books",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
