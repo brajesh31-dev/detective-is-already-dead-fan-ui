@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "library-memory",
+  "title": "Library Memory",
+  "category": "Puzzle Craft",
+  "description": "Match four pairs of decorative fictional archive motifs with attempt count and reset.",
+  "entrypoint": "index.html",
+  "script": "library-memory.js",
+  "stylesheet": "library-memory.css",
+  "artwork": "assets/library-memory.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "button",
+      "id": "reset",
+      "type": "button",
+      "label": "Restart"
+    }
+  ],
+  "modelSelectors": [
+    "#cards",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
