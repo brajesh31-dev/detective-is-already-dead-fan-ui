@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "ledger-sort",
+  "title": "Ledger Sort",
+  "category": "Archive Data",
+  "description": "Sort fictional ledger records by title, number or count, optionally reversing direction.",
+  "entrypoint": "index.html",
+  "script": "ledger-sort.js",
+  "stylesheet": "ledger-sort.css",
+  "artwork": "assets/ledger-sort.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "select",
+      "id": "sort",
+      "type": "select",
+      "label": "Sort",
+      "options": [
+        {
+          "value": "0",
+          "text": "Reference"
+        },
+        {
+          "value": "1",
+          "text": "Title"
+        },
+        {
+          "value": "2",
+          "text": "Count"
+        }
+      ],
+      "default": "0"
+    },
+    {
+      "element": "input",
+      "id": "reverse",
+      "type": "checkbox"
+    }
+  ],
+  "modelSelectors": [
+    "#ledger",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
