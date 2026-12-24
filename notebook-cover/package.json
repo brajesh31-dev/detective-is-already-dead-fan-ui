@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/detective-is-already-dead-notebook-cover",
+  "version": "0.1.0",
+  "description": "Design an original notebook cover with title, spine color and paper motif.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "notebook-cover.css",
+    "notebook-cover.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/detective-is-already-dead-fan-ui.git",
+    "directory": "notebook-cover"
+  }
+}
