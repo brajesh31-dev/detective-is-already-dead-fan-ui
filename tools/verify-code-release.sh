@@ -16,3 +16,15 @@ test -f "$PKG/CODE_ONLY_NOTICE.md"
 test "$(find "$PKG" -name '*.webp' -type f | wc -l)" -eq 0
 test "$(find "$PKG" -name index.html -type f | wc -l)" -eq 59
 echo 'Code-only candidate offline umbrella archive install verified; no fan WebPs, no registry publication.'
+for COMP in $(node -e 'const fs=require("node:fs"),p=process.argv[1];for(const f of require(p+"/package.json").files)if(fs.existsSync(p+"/"+f+"/component.json"))console.log(f)' "$TMP/stage"); do
+  SRC="$TMP/stage/$COMP"
+  NAME="$(node -p 'require(process.argv[1]).name' "$SRC/package.json")"
+  node -e 'const assert=require("node:assert/strict"),m=require(process.argv[1]);assert.equal(m.private,true);assert.equal(m.publishConfig.registry,"https://npm.pkg.github.com")' "$SRC/package.json"
+  D="$(mktemp -d "$TMP/pack.XXXXXX")"; I="$(mktemp -d "$TMP/install.XXXXXX")"
+  A="$(npm pack "$SRC" --pack-destination "$D" --ignore-scripts --offline --no-audit --no-fund --json | node -e 'let s="";process.stdin.on("data",d=>s+=d);process.stdin.on("end",()=>console.log(JSON.parse(s)[0].filename))')"
+  (cd "$I" && npm install --ignore-scripts --no-package-lock --offline --no-audit --no-fund "$D/$A" >/dev/null)
+  test -f "$I/node_modules/$NAME/index.html"
+  test -f "$I/node_modules/$NAME/assets/$COMP.svg"
+  test "$(find "$I/node_modules/$NAME" -name '*.webp' -type f | wc -l)" -eq 0
+  echo "Code-only component offline archive verified: $NAME"
+done
