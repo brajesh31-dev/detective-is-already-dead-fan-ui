@@ -36,6 +36,13 @@ jobs:
         run: |
           bash tools/verify-pack.sh
           bash tools/verify-code-release.sh
+      - name: Verify exact publishable code-only archives and actual staged interactions
+        run: |
+          set -euo pipefail
+          export PLAYWRIGHT_MODULE="$PWD/tools/test-runtime/node_modules/playwright"
+          node tools/prepare-code-archives.cjs "$RUNNER_TEMP/detective-pages-code"
+          COMPONENT_ROOT="$RUNNER_TEMP/detective-pages-code/staged" GALLERY_ROOT="$RUNNER_TEMP/detective-pages-code/staged" node tools/verify-all.cjs
+          EXAMPLE_ROOT="$RUNNER_TEMP/detective-pages-code/staged" node tools/test-examples.cjs
       - name: Assemble complete site
         run: node tools/build-pages.cjs _site
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
