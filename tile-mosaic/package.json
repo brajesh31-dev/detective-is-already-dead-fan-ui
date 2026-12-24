@@ -1,7 +1,7 @@
 {
   "name": "@brajesh31-dev/detective-is-already-dead-tile-mosaic",
   "version": "0.1.0",
-  "description": "Draw a 4\u00d74 decorative mosaic with mirrored columns and undo.",
+  "description": "Draw a 4×4 decorative mosaic with mirrored columns and undo.",
   "license": "MIT",
   "private": true,
   "files": [
@@ -14,7 +14,8 @@
     "component.json",
     "USAGE.md",
     "example.html",
-    "test.cjs"
+    "test.cjs",
+    "API.md"
   ],
   "repository": {
     "type": "git",
