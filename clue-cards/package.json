@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/detective-is-already-dead-clue-cards",
+  "version": "0.1.0",
+  "description": "Reveal three original fictional riddle answers one at a time, select cards, and count revealed answers.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "clue-cards.css",
+    "clue-cards.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/detective-is-already-dead-fan-ui.git",
+    "directory": "clue-cards"
+  }
+}
