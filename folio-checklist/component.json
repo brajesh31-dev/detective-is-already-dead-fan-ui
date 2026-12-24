@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "folio-checklist",
+  "title": "Folio Checklist",
+  "category": "Summary",
+  "description": "Check off a fictional archive book assembly checklist and filter remaining paper tasks.",
+  "entrypoint": "index.html",
+  "script": "folio-checklist.js",
+  "stylesheet": "folio-checklist.css",
+  "artwork": "assets/folio-checklist.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "only",
+      "type": "checkbox"
+    },
+    {
+      "element": "button",
+      "id": "clear",
+      "type": "button",
+      "label": "Reset list"
+    }
+  ],
+  "modelSelectors": [
+    "#meter",
+    "#list",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
