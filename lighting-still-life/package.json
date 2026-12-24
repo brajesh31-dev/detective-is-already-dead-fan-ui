@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/detective-is-already-dead-lighting-still-life",
+  "version": "0.1.0",
+  "description": "Adjust brightness and warm-tone effect on the original illustrated still life, with reset.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "lighting-still-life.css",
+    "lighting-still-life.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/detective-is-already-dead-fan-ui.git",
+    "directory": "lighting-still-life"
+  }
+}
