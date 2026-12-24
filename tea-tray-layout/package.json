@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/detective-is-already-dead-tea-tray-layout",
+  "version": "0.1.0",
+  "description": "Place decorative cup markers on six fictional tray positions and track total occupied tiles.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "tea-tray-layout.css",
+    "tea-tray-layout.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/detective-is-already-dead-fan-ui.git",
+    "directory": "tea-tray-layout"
+  }
+}
