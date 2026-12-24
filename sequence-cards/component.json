@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "sequence-cards",
+  "title": "Sequence Cards",
+  "category": "Archive Data",
+  "description": "Build a local ordered sequence of distinct symbolic cards, delete and export the sequence.",
+  "entrypoint": "index.html",
+  "script": "sequence-cards.js",
+  "stylesheet": "sequence-cards.css",
+  "artwork": "assets/sequence-cards.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "select",
+      "id": "card",
+      "type": "select",
+      "label": "Card",
+      "options": [
+        {
+          "value": "Amber",
+          "text": "Amber"
+        },
+        {
+          "value": "Teal",
+          "text": "Teal"
+        },
+        {
+          "value": "Silver",
+          "text": "Silver"
+        },
+        {
+          "value": "Ivory",
+          "text": "Ivory"
+        }
+      ],
+      "default": "Amber"
+    },
+    {
+      "element": "button",
+      "id": "append",
+      "type": "button",
+      "label": "Append card"
+    },
+    {
+      "element": "button",
+      "id": "remove",
+      "type": "button",
+      "label": "Remove last"
+    },
+    {
+      "element": "button",
+      "id": "export",
+      "type": "button",
+      "label": "Export sequence"
+    }
+  ],
+  "modelSelectors": [
+    "#sequence",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
