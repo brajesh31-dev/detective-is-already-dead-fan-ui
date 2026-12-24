@@ -15,7 +15,7 @@ for TARGET in . $(node -e 'const fs=require("node:fs");for(const f of require(".
   (cd "$INSTALL" && npm install --ignore-scripts --no-package-lock --no-fund --no-audit --offline "$DEST/$ARCHIVE" >/dev/null)
   test -f "$INSTALL/node_modules/$NAME/package.json"
   if [[ "$TARGET" != "." ]]; then
-    for FILE in index.html "$TARGET.js" "$TARGET.css" README.md LICENSE component.json USAGE.md example.html test.cjs; do test -f "$INSTALL/node_modules/$NAME/$FILE"; done
+    for FILE in index.html "$TARGET.js" "$TARGET.css" README.md LICENSE component.json USAGE.md API.md example.html test.cjs; do test -f "$INSTALL/node_modules/$NAME/$FILE"; done
     test "$(find "$INSTALL/node_modules/$NAME/assets" -name '*.webp' | wc -l)" -ge 1
   else
     for COMP in $(node -e 'const fs=require("node:fs");for(const f of require("./package.json").files)if(fs.existsSync(f+"/package.json"))console.log(f)'); do test -f "$INSTALL/node_modules/$NAME/$COMP/index.html"; done
