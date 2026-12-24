@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "archive-summary-booklet",
+  "title": "Archive Summary Booklet",
+  "category": "Summary",
+  "description": "Calculate fictional booklet sheet counts from selected pages and signatures; validate whole numbers and show blank spaces.",
+  "entrypoint": "index.html",
+  "script": "archive-summary-booklet.js",
+  "stylesheet": "archive-summary-booklet.css",
+  "artwork": "assets/archive-summary-booklet.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "pages",
+      "type": "number",
+      "label": "Pages",
+      "default": "25",
+      "min": "1",
+      "max": "300"
+    },
+    {
+      "element": "input",
+      "id": "signature",
+      "type": "number",
+      "label": "Pages per signature",
+      "default": "8",
+      "min": "1",
+      "max": "16"
+    }
+  ],
+  "modelSelectors": [
+    "#booklet",
+    "#blanks",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
