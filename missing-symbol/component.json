@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "missing-symbol",
+  "title": "Missing Symbol",
+  "category": "Puzzle Craft",
+  "description": "Solve an original repeating symbol puzzle with immediate correctness feedback and a second sequence.",
+  "entrypoint": "index.html",
+  "script": "missing-symbol.js",
+  "stylesheet": "missing-symbol.css",
+  "artwork": "assets/missing-symbol.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "select",
+      "id": "answer",
+      "type": "select",
+      "label": "Missing shape",
+      "options": [
+        {
+          "value": "Circle",
+          "text": "Circle"
+        },
+        {
+          "value": "Square",
+          "text": "Square"
+        },
+        {
+          "value": "Triangle",
+          "text": "Triangle"
+        }
+      ],
+      "default": "Circle"
+    },
+    {
+      "element": "button",
+      "id": "check",
+      "type": "button",
+      "label": "Check answer"
+    },
+    {
+      "element": "button",
+      "id": "next",
+      "type": "button",
+      "label": "Next puzzle"
+    }
+  ],
+  "modelSelectors": [
+    "#sequence",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
