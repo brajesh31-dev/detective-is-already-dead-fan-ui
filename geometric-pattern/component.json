@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "geometric-pattern",
+  "title": "Geometric Pattern",
+  "category": "Puzzle Craft",
+  "description": "Generate an original geometrical motif of alternating rotated diamonds with a size and color control.",
+  "entrypoint": "index.html",
+  "script": "geometric-pattern.js",
+  "stylesheet": "geometric-pattern.css",
+  "artwork": "assets/geometric-pattern.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "count",
+      "type": "range",
+      "label": "Diamonds",
+      "default": "5",
+      "min": "3",
+      "max": "10"
+    },
+    {
+      "element": "input",
+      "id": "color",
+      "type": "color",
+      "label": "Color",
+      "default": "#267e83"
+    }
+  ],
+  "modelSelectors": [
+    "#pattern",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
