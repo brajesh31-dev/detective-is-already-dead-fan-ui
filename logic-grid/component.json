@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "logic-grid",
+  "title": "Logic Grid",
+  "category": "Puzzle Archive",
+  "description": "Mark a three-by-three fictional puzzle grid with unknown, yes and no symbols; reset all assumptions.",
+  "entrypoint": "index.html",
+  "script": "logic-grid.js",
+  "stylesheet": "logic-grid.css",
+  "artwork": "assets/logic-grid.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "button",
+      "id": "reset",
+      "type": "button",
+      "label": "Reset grid"
+    }
+  ],
+  "modelSelectors": [
+    "#grid",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
