@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "paper-bunting",
+  "title": "Paper Bunting",
+  "category": "Exhibition",
+  "description": "Draw original decorative paper pennants with alternating colors and adjustable count.",
+  "entrypoint": "index.html",
+  "script": "paper-bunting.js",
+  "stylesheet": "paper-bunting.css",
+  "artwork": "assets/paper-bunting.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "count",
+      "type": "range",
+      "label": "Flags",
+      "default": "6",
+      "min": "3",
+      "max": "12"
+    },
+    {
+      "element": "input",
+      "id": "color",
+      "type": "color",
+      "label": "Accent",
+      "default": "#c08d44"
+    }
+  ],
+  "modelSelectors": [
+    "#bunting",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
