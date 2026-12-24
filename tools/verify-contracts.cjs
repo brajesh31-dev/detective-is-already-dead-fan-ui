@@ -10,6 +10,7 @@ for(const id of ids){
  for(const f of c.controls)assert.ok(markup.includes('id="'+f.id+'"'),id+' invalid control '+f.id);
  for(const f of c.modelSelectors)assert.ok(markup.includes('id="'+f.slice(1)+'"'),id+' invalid model '+f);
  assert.ok(fs.readFileSync(path.join(base,c.example),'utf8').includes('src="index.html"'));
+ assert.ok(fs.existsSync(path.join(base,'API.md'))&&m.files.includes('API.md'),id+' missing packaged API guide');
  assert.equal(require(path.join(base,c.scenario)).name,id);assert.equal(typeof require(path.join(base,c.scenario)).run,'function');
  assert.ok(!packages.has(m.name));packages.add(m.name);assert.equal(m.private,true);
  const digest=crypto.createHash('sha256').update(fs.readFileSync(path.join(base,c.artwork))).digest('hex');assert.ok(!hashes.has(digest),id+' duplicate artwork');hashes.add(digest);
