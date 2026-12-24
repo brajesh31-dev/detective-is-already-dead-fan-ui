@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "cafe-menu",
+  "title": "Cafe Menu",
+  "category": "Cafe",
+  "description": "Filter fictional café menu cards by category and name; no dietary guidance.",
+  "entrypoint": "index.html",
+  "script": "cafe-menu.js",
+  "stylesheet": "cafe-menu.css",
+  "artwork": "assets/cafe-menu.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "search",
+      "type": "search",
+      "label": "Search"
+    },
+    {
+      "element": "select",
+      "id": "group",
+      "type": "select",
+      "label": "Group",
+      "options": [
+        {
+          "value": "All",
+          "text": "All"
+        },
+        {
+          "value": "Drink",
+          "text": "Drink"
+        },
+        {
+          "value": "Pastry",
+          "text": "Pastry"
+        }
+      ],
+      "default": "All"
+    }
+  ],
+  "modelSelectors": [
+    "#list",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
