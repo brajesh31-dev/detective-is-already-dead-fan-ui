@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "book-shelf-order",
+  "title": "Book Shelf Order",
+  "category": "Puzzle Archive",
+  "description": "Reorder imaginary numbered puzzle books along a shelf and undo the last insertion.",
+  "entrypoint": "index.html",
+  "script": "book-shelf-order.js",
+  "stylesheet": "book-shelf-order.css",
+  "artwork": "assets/book-shelf-order.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "select",
+      "id": "item",
+      "type": "select",
+      "label": "Item",
+      "options": [
+        {
+          "value": "Amber Folio",
+          "text": "Amber Folio"
+        },
+        {
+          "value": "Silver Notes",
+          "text": "Silver Notes"
+        },
+        {
+          "value": "Teal Riddles",
+          "text": "Teal Riddles"
+        },
+        {
+          "value": "Ivory Book",
+          "text": "Ivory Book"
+        }
+      ],
+      "default": "Amber Folio"
+    },
+    {
+      "element": "select",
+      "id": "pos",
+      "type": "select",
+      "label": "Position",
+      "options": [
+        {
+          "value": "0",
+          "text": "1"
+        },
+        {
+          "value": "1",
+          "text": "2"
+        },
+        {
+          "value": "2",
+          "text": "3"
+        },
+        {
+          "value": "3",
+          "text": "4"
+        }
+      ],
+      "default": "0"
+    },
+    {
+      "element": "button",
+      "id": "move",
+      "type": "button",
+      "label": "Move item"
+    },
+    {
+      "element": "button",
+      "id": "undo",
+      "type": "button",
+      "label": "Undo move"
+    }
+  ],
+  "modelSelectors": [
+    "#order",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
