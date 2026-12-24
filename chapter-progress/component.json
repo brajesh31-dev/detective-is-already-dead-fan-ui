@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "chapter-progress",
+  "title": "Chapter Progress",
+  "category": "Library",
+  "description": "Preview reading progress with chapter count and completed chapters, automatically clamping completion to the available total.",
+  "entrypoint": "index.html",
+  "script": "chapter-progress.js",
+  "stylesheet": "chapter-progress.css",
+  "artwork": "assets/chapter-progress.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "total",
+      "type": "number",
+      "label": "Total chapters",
+      "default": "12",
+      "min": "1",
+      "max": "100"
+    },
+    {
+      "element": "input",
+      "id": "read",
+      "type": "number",
+      "label": "Read chapters",
+      "default": "4",
+      "min": "0",
+      "max": "100"
+    }
+  ],
+  "modelSelectors": [
+    "#meter",
+    "#percent",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
