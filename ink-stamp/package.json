@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/detective-is-already-dead-ink-stamp",
+  "version": "0.1.0",
+  "description": "Preview a fictional archive stamp with original monogram, shape and ink color.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "ink-stamp.css",
+    "ink-stamp.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/detective-is-already-dead-fan-ui.git",
+    "directory": "ink-stamp"
+  }
+}
