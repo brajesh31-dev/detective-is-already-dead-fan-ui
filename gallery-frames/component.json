@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "gallery-frames",
+  "title": "Gallery Frames",
+  "category": "Exhibition",
+  "description": "Arrange four decorative gallery frames with individually chosen mat colors and position swaps.",
+  "entrypoint": "index.html",
+  "script": "gallery-frames.js",
+  "stylesheet": "gallery-frames.css",
+  "artwork": "assets/gallery-frames.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "select",
+      "id": "frame",
+      "type": "select",
+      "label": "Frame",
+      "options": [
+        {
+          "value": "0",
+          "text": "A"
+        },
+        {
+          "value": "1",
+          "text": "B"
+        },
+        {
+          "value": "2",
+          "text": "C"
+        },
+        {
+          "value": "3",
+          "text": "D"
+        }
+      ],
+      "default": "0"
+    },
+    {
+      "element": "select",
+      "id": "mat",
+      "type": "select",
+      "label": "Mat",
+      "options": [
+        {
+          "value": "teal",
+          "text": "Teal"
+        },
+        {
+          "value": "amber",
+          "text": "Amber"
+        },
+        {
+          "value": "ivory",
+          "text": "Ivory"
+        }
+      ],
+      "default": "teal"
+    },
+    {
+      "element": "button",
+      "id": "apply",
+      "type": "button",
+      "label": "Apply mat"
+    },
+    {
+      "element": "button",
+      "id": "swap",
+      "type": "button",
+      "label": "Swap next"
+    }
+  ],
+  "modelSelectors": [
+    "#frames",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
