@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/detective-is-already-dead-geometric-pattern",
+  "version": "0.1.0",
+  "description": "Generate an original geometrical motif of alternating rotated diamonds with a size and color control.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "geometric-pattern.css",
+    "geometric-pattern.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/detective-is-already-dead-fan-ui.git",
+    "directory": "geometric-pattern"
+  }
+}
