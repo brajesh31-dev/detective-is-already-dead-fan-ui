@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "cafe-ticket-queue",
+  "title": "Cafe Ticket Queue",
+  "category": "Cafe",
+  "description": "Manage sample order card tickets, promote a priority ticket and undo serving.",
+  "entrypoint": "index.html",
+  "script": "cafe-ticket-queue.js",
+  "stylesheet": "cafe-ticket-queue.css",
+  "artwork": "assets/cafe-ticket-queue.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "select",
+      "id": "item",
+      "type": "select",
+      "label": "Sample card",
+      "options": [
+        {
+          "value": "Tea",
+          "text": "Tea"
+        },
+        {
+          "value": "Tart",
+          "text": "Tart"
+        },
+        {
+          "value": "Cookie",
+          "text": "Cookie"
+        }
+      ],
+      "default": "Tea"
+    },
+    {
+      "element": "input",
+      "id": "priority",
+      "type": "checkbox"
+    },
+    {
+      "element": "button",
+      "id": "add",
+      "type": "button",
+      "label": "Add card"
+    },
+    {
+      "element": "button",
+      "id": "serve",
+      "type": "button",
+      "label": "Complete first"
+    },
+    {
+      "element": "button",
+      "id": "undo",
+      "type": "button",
+      "label": "Undo completion"
+    }
+  ],
+  "modelSelectors": [
+    "#queue",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
