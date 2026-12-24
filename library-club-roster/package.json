@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/detective-is-already-dead-library-club-roster",
+  "version": "0.1.0",
+  "description": "Allocate unique fictional club roles and display a roster with removable assignments.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "library-club-roster.css",
+    "library-club-roster.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/detective-is-already-dead-fan-ui.git",
+    "directory": "library-club-roster"
+  }
+}
