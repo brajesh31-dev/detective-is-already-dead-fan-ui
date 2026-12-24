@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "token-receipt",
+  "title": "Token Receipt",
+  "category": "Cafe",
+  "description": "Build a fictional token receipt with count adjustment and downloadable line totals. No payment.",
+  "entrypoint": "index.html",
+  "script": "token-receipt.js",
+  "stylesheet": "token-receipt.css",
+  "artwork": "assets/token-receipt.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "select",
+      "id": "item",
+      "type": "select",
+      "label": "Item",
+      "options": [
+        {
+          "value": "Tea",
+          "text": "Tea"
+        },
+        {
+          "value": "Tart",
+          "text": "Tart"
+        },
+        {
+          "value": "Cookie",
+          "text": "Cookie"
+        }
+      ],
+      "default": "Tea"
+    },
+    {
+      "element": "button",
+      "id": "add",
+      "type": "button",
+      "label": "Add item"
+    },
+    {
+      "element": "button",
+      "id": "export",
+      "type": "button",
+      "label": "Export receipt"
+    }
+  ],
+  "modelSelectors": [
+    "#items",
+    "#total",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
