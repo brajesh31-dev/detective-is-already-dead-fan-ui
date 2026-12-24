@@ -20,6 +20,7 @@ jobs:
       - name: Verify source and component contracts
         run: |
           node tools/verify-contracts.cjs
+          node tools/verify-doc-links.cjs
           node tools/verify-security.cjs
       - name: Audit locked development runtime
         run: npm audit --prefix tools/test-runtime --package-lock-only --ignore-scripts --audit-level=low
