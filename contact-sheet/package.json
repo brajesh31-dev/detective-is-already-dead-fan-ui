@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/detective-is-already-dead-contact-sheet",
+  "version": "0.1.0",
+  "description": "Mark selected fictional photo proof titles and filter remaining images.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "contact-sheet.css",
+    "contact-sheet.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/detective-is-already-dead-fan-ui.git",
+    "directory": "contact-sheet"
+  }
+}
