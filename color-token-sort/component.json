@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "color-token-sort",
+  "title": "Color Token Sort",
+  "category": "Puzzle Archive",
+  "description": "Classify six decorative color tokens into warm or cool bins with an on-demand score.",
+  "entrypoint": "index.html",
+  "script": "color-token-sort.js",
+  "stylesheet": "color-token-sort.css",
+  "artwork": "assets/color-token-sort.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "select",
+      "id": "token",
+      "type": "select",
+      "label": "Token",
+      "options": [
+        {
+          "value": "Amber",
+          "text": "Amber"
+        },
+        {
+          "value": "Teal",
+          "text": "Teal"
+        },
+        {
+          "value": "Silver",
+          "text": "Silver"
+        },
+        {
+          "value": "Rose",
+          "text": "Rose"
+        },
+        {
+          "value": "Blue",
+          "text": "Blue"
+        },
+        {
+          "value": "Orange",
+          "text": "Orange"
+        }
+      ],
+      "default": "Amber"
+    },
+    {
+      "element": "select",
+      "id": "bin",
+      "type": "select",
+      "label": "Bin",
+      "options": [
+        {
+          "value": "Warm",
+          "text": "Warm"
+        },
+        {
+          "value": "Cool",
+          "text": "Cool"
+        }
+      ],
+      "default": "Warm"
+    },
+    {
+      "element": "button",
+      "id": "sort",
+      "type": "button",
+      "label": "Sort token"
+    },
+    {
+      "element": "button",
+      "id": "check",
+      "type": "button",
+      "label": "Check bins"
+    }
+  ],
+  "modelSelectors": [
+    "#tokens",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
