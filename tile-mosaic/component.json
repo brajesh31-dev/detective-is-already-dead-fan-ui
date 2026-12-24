@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "tile-mosaic",
+  "title": "Tile Mosaic",
+  "category": "Puzzle Craft",
+  "description": "Draw a 4×4 decorative mosaic with mirrored columns and undo.",
+  "entrypoint": "index.html",
+  "script": "tile-mosaic.js",
+  "stylesheet": "tile-mosaic.css",
+  "artwork": "assets/tile-mosaic.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "select",
+      "id": "tile",
+      "type": "select",
+      "label": "Tile",
+      "options": [
+        {
+          "value": "1",
+          "text": "Teal"
+        },
+        {
+          "value": "2",
+          "text": "Amber"
+        },
+        {
+          "value": "0",
+          "text": "Clear"
+        }
+      ],
+      "default": "1"
+    },
+    {
+      "element": "input",
+      "id": "mirror",
+      "type": "checkbox"
+    },
+    {
+      "element": "button",
+      "id": "undo",
+      "type": "button",
+      "label": "Undo tile"
+    }
+  ],
+  "modelSelectors": [
+    "#tiles",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
