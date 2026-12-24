@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "reading-list",
+  "title": "Reading List",
+  "category": "Library",
+  "description": "Track completion of fictional reading selections and filter remaining titles.",
+  "entrypoint": "index.html",
+  "script": "reading-list.js",
+  "stylesheet": "reading-list.css",
+  "artwork": "assets/reading-list.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "only",
+      "type": "checkbox"
+    },
+    {
+      "element": "button",
+      "id": "clear",
+      "type": "button",
+      "label": "Reset list"
+    }
+  ],
+  "modelSelectors": [
+    "#meter",
+    "#list",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
