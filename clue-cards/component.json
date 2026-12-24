@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "clue-cards",
+  "title": "Clue Cards",
+  "category": "Puzzle Archive",
+  "description": "Reveal three original fictional riddle answers one at a time, select cards, and count revealed answers.",
+  "entrypoint": "index.html",
+  "script": "clue-cards.js",
+  "stylesheet": "clue-cards.css",
+  "artwork": "assets/clue-cards.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "button",
+      "id": "prev",
+      "type": "button",
+      "label": "Previous card"
+    },
+    {
+      "element": "button",
+      "id": "reveal",
+      "type": "button",
+      "label": "Reveal answer"
+    },
+    {
+      "element": "button",
+      "id": "next",
+      "type": "button",
+      "label": "Next card"
+    }
+  ],
+  "modelSelectors": [
+    "#card",
+    "#clue",
+    "#answer",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
