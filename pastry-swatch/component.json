@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "pastry-swatch",
+  "title": "Pastry Swatch",
+  "category": "Cafe",
+  "description": "Preview a decorative dessert photo crop with a choice of mat color and corner size.",
+  "entrypoint": "index.html",
+  "script": "pastry-swatch.js",
+  "stylesheet": "pastry-swatch.css",
+  "artwork": "assets/pastry-swatch.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "color",
+      "type": "color",
+      "label": "Mat color",
+      "default": "#c08d44"
+    },
+    {
+      "element": "input",
+      "id": "radius",
+      "type": "range",
+      "label": "Corner radius",
+      "default": "8",
+      "min": "0",
+      "max": "35"
+    }
+  ],
+  "modelSelectors": [
+    "#pastry",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
