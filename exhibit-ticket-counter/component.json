@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "exhibit-ticket-counter",
+  "title": "Exhibit Ticket Counter",
+  "category": "Exhibition",
+  "description": "Reserve sample fictional exhibit ticket slots within a fixed capacity and release one at a time. No booking or payment.",
+  "entrypoint": "index.html",
+  "script": "exhibit-ticket-counter.js",
+  "stylesheet": "exhibit-ticket-counter.css",
+  "artwork": "assets/exhibit-ticket-counter.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "button",
+      "id": "reserve",
+      "type": "button",
+      "label": "Reserve sample"
+    },
+    {
+      "element": "button",
+      "id": "release",
+      "type": "button",
+      "label": "Release sample"
+    },
+    {
+      "element": "button",
+      "id": "reset",
+      "type": "button",
+      "label": "Reset tickets"
+    }
+  ],
+  "modelSelectors": [
+    "#count",
+    "#meter",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
