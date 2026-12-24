@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "desk-placement",
+  "title": "Desk Placement",
+  "category": "School",
+  "description": "Assign sample student names to six classroom desk positions, moving a previously assigned student rather than duplicating them.",
+  "entrypoint": "index.html",
+  "script": "desk-placement.js",
+  "stylesheet": "desk-placement.css",
+  "artwork": "assets/desk-placement.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "select",
+      "id": "student",
+      "type": "select",
+      "label": "Student",
+      "options": [
+        {
+          "value": "Nagisa",
+          "text": "Nagisa"
+        },
+        {
+          "value": "Aki",
+          "text": "Aki"
+        },
+        {
+          "value": "Ren",
+          "text": "Ren"
+        },
+        {
+          "value": "Kimihiko",
+          "text": "Kimihiko"
+        },
+        {
+          "value": "Empty",
+          "text": "Empty"
+        }
+      ],
+      "default": "Nagisa"
+    },
+    {
+      "element": "select",
+      "id": "desk",
+      "type": "select",
+      "label": "Desk",
+      "options": [
+        {
+          "value": "0",
+          "text": "A"
+        },
+        {
+          "value": "1",
+          "text": "B"
+        },
+        {
+          "value": "2",
+          "text": "C"
+        },
+        {
+          "value": "3",
+          "text": "D"
+        },
+        {
+          "value": "4",
+          "text": "E"
+        },
+        {
+          "value": "5",
+          "text": "F"
+        }
+      ],
+      "default": "0"
+    },
+    {
+      "element": "button",
+      "id": "assign",
+      "type": "button",
+      "label": "Place student"
+    }
+  ],
+  "modelSelectors": [
+    "#desks",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
