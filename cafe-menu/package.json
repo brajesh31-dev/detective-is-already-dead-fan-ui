@@ -1,7 +1,7 @@
 {
   "name": "@brajesh31-dev/detective-is-already-dead-cafe-menu",
   "version": "0.1.0",
-  "description": "Filter fictional caf\u00e9 menu cards by category and name; no dietary guidance.",
+  "description": "Filter fictional café menu cards by category and name; no dietary guidance.",
   "license": "MIT",
   "private": true,
   "files": [
@@ -14,7 +14,8 @@
     "component.json",
     "USAGE.md",
     "example.html",
-    "test.cjs"
+    "test.cjs",
+    "API.md"
   ],
   "repository": {
     "type": "git",
