@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "bulletin-layout",
+  "title": "Bulletin Layout",
+  "category": "Exhibition",
+  "description": "Preview a two-column or stacked arrangement of three fictional exhibit announcement cards with selectable spacing.",
+  "entrypoint": "index.html",
+  "script": "bulletin-layout.js",
+  "stylesheet": "bulletin-layout.css",
+  "artwork": "assets/bulletin-layout.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "select",
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "options": [
+        {
+          "value": "1",
+          "text": "Stacked"
+        },
+        {
+          "value": "2",
+          "text": "Two columns"
+        },
+        {
+          "value": "3",
+          "text": "Three columns"
+        }
+      ],
+      "default": "1"
+    },
+    {
+      "element": "input",
+      "id": "gap",
+      "type": "range",
+      "label": "Spacing",
+      "default": "8",
+      "min": "3",
+      "max": "16"
+    }
+  ],
+  "modelSelectors": [
+    "#board",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
