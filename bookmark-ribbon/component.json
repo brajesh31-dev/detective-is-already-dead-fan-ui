@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "bookmark-ribbon",
+  "title": "Bookmark Ribbon",
+  "category": "Library",
+  "description": "Create numbered bookmarks with customizable ribbon color and optional label, preserving one per page.",
+  "entrypoint": "index.html",
+  "script": "bookmark-ribbon.js",
+  "stylesheet": "bookmark-ribbon.css",
+  "artwork": "assets/bookmark-ribbon.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "page",
+      "type": "number",
+      "label": "Page",
+      "default": "12",
+      "min": "1",
+      "max": "300"
+    },
+    {
+      "element": "input",
+      "id": "label",
+      "type": "input",
+      "label": "Label",
+      "default": "First clue",
+      "maxlength": "30"
+    },
+    {
+      "element": "input",
+      "id": "color",
+      "type": "color",
+      "label": "Ribbon",
+      "default": "#c08d44"
+    },
+    {
+      "element": "button",
+      "id": "save",
+      "type": "button",
+      "label": "Save bookmark"
+    }
+  ],
+  "modelSelectors": [
+    "#marks",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
