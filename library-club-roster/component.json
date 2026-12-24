@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "library-club-roster",
+  "title": "Library Club Roster",
+  "category": "School",
+  "description": "Allocate unique fictional club roles and display a roster with removable assignments.",
+  "entrypoint": "index.html",
+  "script": "library-club-roster.js",
+  "stylesheet": "library-club-roster.css",
+  "artwork": "assets/library-club-roster.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "select",
+      "id": "person",
+      "type": "select",
+      "label": "Member",
+      "options": [
+        {
+          "value": "Kimihiko",
+          "text": "Kimihiko"
+        },
+        {
+          "value": "Nagisa",
+          "text": "Nagisa"
+        },
+        {
+          "value": "Aki",
+          "text": "Aki"
+        },
+        {
+          "value": "Ren",
+          "text": "Ren"
+        }
+      ],
+      "default": "Kimihiko"
+    },
+    {
+      "element": "select",
+      "id": "role",
+      "type": "select",
+      "label": "Role",
+      "options": [
+        {
+          "value": "Folio editor",
+          "text": "Folio editor"
+        },
+        {
+          "value": "Reader",
+          "text": "Reader"
+        },
+        {
+          "value": "Poster designer",
+          "text": "Poster designer"
+        },
+        {
+          "value": "Book arranger",
+          "text": "Book arranger"
+        }
+      ],
+      "default": "Folio editor"
+    },
+    {
+      "element": "button",
+      "id": "assign",
+      "type": "button",
+      "label": "Assign role"
+    }
+  ],
+  "modelSelectors": [
+    "#roster",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
