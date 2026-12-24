@@ -12,6 +12,8 @@ jobs:
         with:
           persist-credentials: false
       - name: Validate private original source
-        run: node tools/verify-security.cjs
+        run: |
+          node tools/verify-security.cjs
+          node tools/verify-doc-links.cjs
       - name: Pack and install all code-only candidates offline
         run: bash tools/verify-code-release.sh
