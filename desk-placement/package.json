@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/detective-is-already-dead-desk-placement",
+  "version": "0.1.0",
+  "description": "Assign sample student names to six classroom desk positions, moving a previously assigned student rather than duplicating them.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "desk-placement.css",
+    "desk-placement.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/detective-is-already-dead-fan-ui.git",
+    "directory": "desk-placement"
+  }
+}
