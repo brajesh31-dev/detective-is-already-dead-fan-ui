@@ -1,0 +1,58 @@
+name: Publish verified code-only GitHub Release
+on:
+  workflow_dispatch:
+    inputs:
+      confirmation:
+        description: Type release-code-only to create a code-only release at the verified main commit
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: detective-code-only-release
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && inputs.confirmation == 'release-code-only'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Verify original source contracts, security and locked runtime
+        run: |
+          node tools/verify-contracts.cjs
+          node tools/verify-security.cjs
+          npm audit --prefix tools/test-runtime --package-lock-only --ignore-scripts --audit-level=low
+          npm ci --prefix tools/test-runtime --ignore-scripts --no-audit --no-fund
+          tools/test-runtime/node_modules/.bin/playwright install --only-shell chromium
+      - name: Verify original source and all exact code-only release archives
+        run: |
+          set -euo pipefail
+          export PLAYWRIGHT_MODULE="$PWD/tools/test-runtime/node_modules/playwright"
+          node tools/verify-all.cjs
+          node tools/test-examples.cjs
+          bash tools/verify-pack.sh
+          node tools/prepare-code-archives.cjs "$RUNNER_TEMP/detective-release"
+          COMPONENT_ROOT="$RUNNER_TEMP/detective-release/staged" GALLERY_ROOT="$RUNNER_TEMP/detective-release/staged" node tools/verify-all.cjs
+          EXAMPLE_ROOT="$RUNNER_TEMP/detective-release/staged" node tools/test-examples.cjs
+      - name: Create release with verified code-only attachments
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          VERSION="$(node -p 'require("./package.json").version')"
+          [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          TAG="v$VERSION"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "Release $TAG already exists; no overwrite."
+            exit 1
+          fi
+          cd "$RUNNER_TEMP/detective-release/archives"
+          sha256sum -c SHA256SUMS
+          cd "$GITHUB_WORKSPACE"
+          gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --title "Detective Fan UI $TAG (code-only attachments)" --target "$GITHUB_SHA" --notes-file CHANGELOG.md "$RUNNER_TEMP/detective-release/archives/"*.tgz "$RUNNER_TEMP/detective-release/archives/SHA256SUMS" "$RUNNER_TEMP/detective-release/archives/packages.json"
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json tagName,url,assets
