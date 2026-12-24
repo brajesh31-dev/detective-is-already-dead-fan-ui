@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "stationery-stock",
+  "title": "Stationery Stock",
+  "category": "School",
+  "description": "Track fictional classroom stationery stock and local reservations within item limits.",
+  "entrypoint": "index.html",
+  "script": "stationery-stock.js",
+  "stylesheet": "stationery-stock.css",
+  "artwork": "assets/stationery-stock.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "select",
+      "id": "item",
+      "type": "select",
+      "label": "Item",
+      "options": [
+        {
+          "value": "Folio",
+          "text": "Folio"
+        },
+        {
+          "value": "Ribbon",
+          "text": "Ribbon"
+        },
+        {
+          "value": "Card",
+          "text": "Card"
+        }
+      ],
+      "default": "Folio"
+    },
+    {
+      "element": "button",
+      "id": "reserve",
+      "type": "button",
+      "label": "Reserve"
+    },
+    {
+      "element": "button",
+      "id": "return",
+      "type": "button",
+      "label": "Return"
+    }
+  ],
+  "modelSelectors": [
+    "#stock",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
