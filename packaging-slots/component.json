@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "packaging-slots",
+  "title": "Packaging Slots",
+  "category": "Cafe",
+  "description": "Calculate imaginary paper packaging capacity and spare slots for photo tokens.",
+  "entrypoint": "index.html",
+  "script": "packaging-slots.js",
+  "stylesheet": "packaging-slots.css",
+  "artwork": "assets/packaging-slots.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "tokens",
+      "type": "number",
+      "label": "Tokens",
+      "default": "14",
+      "min": "0",
+      "max": "100"
+    },
+    {
+      "element": "input",
+      "id": "slots",
+      "type": "number",
+      "label": "Slots per package",
+      "default": "5",
+      "min": "1",
+      "max": "12"
+    }
+  ],
+  "modelSelectors": [
+    "#boxes",
+    "#spare",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
