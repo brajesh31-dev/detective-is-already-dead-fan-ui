@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "lighting-still-life",
+  "title": "Lighting Still Life",
+  "category": "Editorial",
+  "description": "Adjust brightness and warm-tone effect on the original illustrated still life, with reset.",
+  "entrypoint": "index.html",
+  "script": "lighting-still-life.js",
+  "stylesheet": "lighting-still-life.css",
+  "artwork": "assets/lighting-still-life.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "bright",
+      "type": "range",
+      "label": "Brightness",
+      "default": "100",
+      "min": "60",
+      "max": "140"
+    },
+    {
+      "element": "input",
+      "id": "warm",
+      "type": "range",
+      "label": "Warmth",
+      "default": "0",
+      "min": "0",
+      "max": "60"
+    },
+    {
+      "element": "button",
+      "id": "reset",
+      "type": "button",
+      "label": "Reset"
+    }
+  ],
+  "modelSelectors": [
+    "#photo",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
