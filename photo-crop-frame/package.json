@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/detective-is-already-dead-photo-crop-frame",
+  "version": "0.1.0",
+  "description": "Preview a real crop of original still-life illustration with frame aspect ratio, zoom and horizontal shift.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "photo-crop-frame.css",
+    "photo-crop-frame.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/detective-is-already-dead-fan-ui.git",
+    "directory": "photo-crop-frame"
+  }
+}
