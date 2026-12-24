@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/detective-is-already-dead-missing-symbol",
+  "version": "0.1.0",
+  "description": "Solve an original repeating symbol puzzle with immediate correctness feedback and a second sequence.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "missing-symbol.css",
+    "missing-symbol.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/detective-is-already-dead-fan-ui.git",
+    "directory": "missing-symbol"
+  }
+}
