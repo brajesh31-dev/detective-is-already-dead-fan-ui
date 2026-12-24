@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "archive-tag-labels",
+  "title": "Archive Tag Labels",
+  "category": "Archive Data",
+  "description": "Build a unique collection of fictional folio categories and export selected tags.",
+  "entrypoint": "index.html",
+  "script": "archive-tag-labels.js",
+  "stylesheet": "archive-tag-labels.css",
+  "artwork": "assets/archive-tag-labels.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "select",
+      "id": "tag",
+      "type": "select",
+      "label": "Tag",
+      "options": [
+        {
+          "value": "Tea",
+          "text": "Tea"
+        },
+        {
+          "value": "Folio",
+          "text": "Folio"
+        },
+        {
+          "value": "Garden",
+          "text": "Garden"
+        },
+        {
+          "value": "School",
+          "text": "School"
+        }
+      ],
+      "default": "Tea"
+    },
+    {
+      "element": "button",
+      "id": "add",
+      "type": "button",
+      "label": "Add tag"
+    },
+    {
+      "element": "button",
+      "id": "export",
+      "type": "button",
+      "label": "Export tags"
+    }
+  ],
+  "modelSelectors": [
+    "#tags",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
