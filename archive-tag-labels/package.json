@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/detective-is-already-dead-archive-tag-labels",
+  "version": "0.1.0",
+  "description": "Build a unique collection of fictional folio categories and export selected tags.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "archive-tag-labels.css",
+    "archive-tag-labels.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/detective-is-already-dead-fan-ui.git",
+    "directory": "archive-tag-labels"
+  }
+}
