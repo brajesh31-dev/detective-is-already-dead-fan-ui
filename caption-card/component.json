@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "caption-card",
+  "title": "Caption Card",
+  "category": "Editorial",
+  "description": "Place a live original caption beneath a fictional photo card and change alignment.",
+  "entrypoint": "index.html",
+  "script": "caption-card.js",
+  "stylesheet": "caption-card.css",
+  "artwork": "assets/caption-card.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "caption",
+      "type": "input",
+      "label": "Caption",
+      "default": "Quiet library",
+      "maxlength": "40"
+    },
+    {
+      "element": "select",
+      "id": "align",
+      "type": "select",
+      "label": "Alignment",
+      "options": [
+        {
+          "value": "left",
+          "text": "left"
+        },
+        {
+          "value": "center",
+          "text": "center"
+        },
+        {
+          "value": "right",
+          "text": "right"
+        }
+      ],
+      "default": "left"
+    }
+  ],
+  "modelSelectors": [
+    "#print",
+    "#photo",
+    "#text",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
