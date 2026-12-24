@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "tea-tray-layout",
+  "title": "Tea Tray Layout",
+  "category": "Cafe",
+  "description": "Place decorative cup markers on six fictional tray positions and track total occupied tiles.",
+  "entrypoint": "index.html",
+  "script": "tea-tray-layout.js",
+  "stylesheet": "tea-tray-layout.css",
+  "artwork": "assets/tea-tray-layout.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "select",
+      "id": "marker",
+      "type": "select",
+      "label": "Marker",
+      "options": [
+        {
+          "value": "1",
+          "text": "Teal"
+        },
+        {
+          "value": "2",
+          "text": "Amber"
+        },
+        {
+          "value": "0",
+          "text": "Clear"
+        }
+      ],
+      "default": "1"
+    },
+    {
+      "element": "button",
+      "id": "reset",
+      "type": "button",
+      "label": "Empty tray"
+    }
+  ],
+  "modelSelectors": [
+    "#tray",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
