@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/detective-is-already-dead-export-reading-notes",
+  "version": "0.1.0",
+  "description": "Collect dated sample reading notes, search independently and download the complete fictional archive.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "export-reading-notes.css",
+    "export-reading-notes.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/detective-is-already-dead-fan-ui.git",
+    "directory": "export-reading-notes"
+  }
+}
