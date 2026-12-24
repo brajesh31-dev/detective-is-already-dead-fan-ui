@@ -25,6 +25,8 @@ for COMP in $(node -e 'const fs=require("node:fs"),p=process.argv[1];for(const f
   (cd "$I" && npm install --ignore-scripts --no-package-lock --offline --no-audit --no-fund "$D/$A" >/dev/null)
   test -f "$I/node_modules/$NAME/index.html"
   test -f "$I/node_modules/$NAME/assets/$COMP.svg"
+  test -f "$I/node_modules/$NAME/API.md"
+  test -f "$I/node_modules/$NAME/USAGE.md"
   test "$(find "$I/node_modules/$NAME" -name '*.webp' -type f | wc -l)" -eq 0
   echo "Code-only component offline archive verified: $NAME"
 done
