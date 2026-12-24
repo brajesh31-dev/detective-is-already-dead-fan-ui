@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "timestamp-journal",
+  "title": "Timestamp Journal",
+  "category": "Archive Data",
+  "description": "Save dated fictional archive journal records, sort and export them locally.",
+  "entrypoint": "index.html",
+  "script": "timestamp-journal.js",
+  "stylesheet": "timestamp-journal.css",
+  "artwork": "assets/timestamp-journal.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "date",
+      "type": "date",
+      "label": "Date",
+      "default": "2026-12-24"
+    },
+    {
+      "element": "textarea",
+      "id": "note",
+      "type": "textarea",
+      "label": "Entry",
+      "default": "Teal folio catalogued",
+      "maxlength": "150"
+    },
+    {
+      "element": "button",
+      "id": "save",
+      "type": "button",
+      "label": "Save entry"
+    },
+    {
+      "element": "input",
+      "id": "search",
+      "type": "search",
+      "label": "Search entries"
+    },
+    {
+      "element": "button",
+      "id": "export",
+      "type": "button",
+      "label": "Export entries"
+    }
+  ],
+  "modelSelectors": [
+    "#list",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
