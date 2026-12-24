@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/detective-is-already-dead-photo-border",
+  "version": "0.1.0",
+  "description": "Change color, width and radius of a frame surrounding original fan-art still life.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "photo-border.css",
+    "photo-border.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/detective-is-already-dead-fan-ui.git",
+    "directory": "photo-border"
+  }
+}
