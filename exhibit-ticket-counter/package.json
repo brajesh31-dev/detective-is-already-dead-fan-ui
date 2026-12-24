@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/detective-is-already-dead-exhibit-ticket-counter",
+  "version": "0.1.0",
+  "description": "Reserve sample fictional exhibit ticket slots within a fixed capacity and release one at a time. No booking or payment.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "exhibit-ticket-counter.css",
+    "exhibit-ticket-counter.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/detective-is-already-dead-fan-ui.git",
+    "directory": "exhibit-ticket-counter"
+  }
+}
