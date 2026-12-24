@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "color-swatch-mixer",
+  "title": "Color Swatch Mixer",
+  "category": "Stationery",
+  "description": "Preview three user-selected ink swatches and blend a midpoint color between the first two.",
+  "entrypoint": "index.html",
+  "script": "color-swatch-mixer.js",
+  "stylesheet": "color-swatch-mixer.css",
+  "artwork": "assets/color-swatch-mixer.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "a",
+      "type": "color",
+      "label": "Ink A",
+      "default": "#267e83"
+    },
+    {
+      "element": "input",
+      "id": "b",
+      "type": "color",
+      "label": "Ink B",
+      "default": "#c08d44"
+    },
+    {
+      "element": "input",
+      "id": "c",
+      "type": "color",
+      "label": "Ink C",
+      "default": "#cbdcdf"
+    }
+  ],
+  "modelSelectors": [
+    "#swatches",
+    "#mix",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
