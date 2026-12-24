@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/detective-is-already-dead-logic-grid",
+  "version": "0.1.0",
+  "description": "Mark a three-by-three fictional puzzle grid with unknown, yes and no symbols; reset all assumptions.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "logic-grid.css",
+    "logic-grid.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/detective-is-already-dead-fan-ui.git",
+    "directory": "logic-grid"
+  }
+}
