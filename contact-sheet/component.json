@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "contact-sheet",
+  "title": "Contact Sheet",
+  "category": "Editorial",
+  "description": "Mark selected fictional photo proof titles and filter remaining images.",
+  "entrypoint": "index.html",
+  "script": "contact-sheet.js",
+  "stylesheet": "contact-sheet.css",
+  "artwork": "assets/contact-sheet.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "only",
+      "type": "checkbox"
+    },
+    {
+      "element": "button",
+      "id": "clear",
+      "type": "button",
+      "label": "Reset list"
+    }
+  ],
+  "modelSelectors": [
+    "#meter",
+    "#list",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
