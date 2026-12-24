@@ -1,0 +1,22 @@
+name: Read-only security and dependency review
+on:
+  schedule:
+    - cron: '21 4 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: detective-security-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Static source dependency and publication policy
+        run: node tools/verify-security.cjs
+      - name: Advisory audit of locked development dependencies
+        run: npm audit --prefix tools/test-runtime --package-lock-only --ignore-scripts --audit-level=low
