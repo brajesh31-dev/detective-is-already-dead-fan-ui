@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "article-headline",
+  "title": "Article Headline",
+  "category": "Editorial",
+  "description": "Compose a fictional puzzle-book editorial headline and short preview text.",
+  "entrypoint": "index.html",
+  "script": "article-headline.js",
+  "stylesheet": "article-headline.css",
+  "artwork": "assets/article-headline.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "title",
+      "type": "input",
+      "label": "Headline",
+      "default": "Puzzle of the Month",
+      "maxlength": "40"
+    },
+    {
+      "element": "textarea",
+      "id": "sub",
+      "type": "textarea",
+      "label": "Subtitle",
+      "default": "Three colors and five folios.",
+      "maxlength": "100"
+    },
+    {
+      "element": "select",
+      "id": "theme",
+      "type": "select",
+      "label": "Appearance",
+      "options": [
+        {
+          "value": "Paper",
+          "text": "Paper"
+        },
+        {
+          "value": "Teal",
+          "text": "Teal"
+        },
+        {
+          "value": "Amber",
+          "text": "Amber"
+        }
+      ],
+      "default": "Paper"
+    }
+  ],
+  "modelSelectors": [
+    "#poster",
+    "#headline",
+    "#subtitle",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
