@@ -29,7 +29,7 @@ try{
   assert.equal(integrity,result.integrity);entries.push({scope:dir==='.'?'umbrella':'component',name:m.name,version:m.version,filename:result.filename,integrity,sha256});
   // Clean install each exact publishable tarball; no registry access or lifecycle scripts.
   const install=fs.mkdtempSync(path.join(out,'install-'));
-  try{cp.execFileSync('npm',['install','--ignore-scripts','--no-package-lock','--offline','--no-audit','--no-fund',file],{cwd:install,env,stdio:'ignore'});const installed=path.join(install,'node_modules',m.name);assert.ok(fs.existsSync(path.join(installed,'index.html')));if(dir!=='.')assert.ok(fs.existsSync(path.join(installed,'assets',dir+'.svg')));else assert.ok(fs.existsSync(path.join(installed,'CODE_ONLY_NOTICE.md')))}finally{fs.rmSync(install,{recursive:true,force:true})}
+  try{cp.execFileSync('npm',['install','--ignore-scripts','--no-package-lock','--offline','--no-audit','--no-fund',file],{cwd:install,env,stdio:'ignore'});const installed=path.join(install,'node_modules',m.name);assert.ok(fs.existsSync(path.join(installed,'index.html')));if(dir!=='.'){assert.ok(fs.existsSync(path.join(installed,'assets',dir+'.svg')));assert.ok(fs.existsSync(path.join(installed,'API.md')));assert.ok(fs.existsSync(path.join(installed,'USAGE.md')))}else assert.ok(fs.existsSync(path.join(installed,'CODE_ONLY_NOTICE.md')))}finally{fs.rmSync(install,{recursive:true,force:true})}
   console.log('Publishable code-only archive verified offline:',m.name);
  }
  assert.equal(entries.length,59);assert.equal(new Set(entries.map(x=>x.name)).size,59);
