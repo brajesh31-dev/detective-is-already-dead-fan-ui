@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "folio-match",
+  "title": "Folio Match",
+  "category": "Puzzle Craft",
+  "description": "Match four fictional folio labels to colored bindings; each binding can be used once.",
+  "entrypoint": "index.html",
+  "script": "folio-match.js",
+  "stylesheet": "folio-match.css",
+  "artwork": "assets/folio-match.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "select",
+      "id": "label",
+      "type": "select",
+      "label": "Label",
+      "options": [
+        {
+          "value": "Moon",
+          "text": "Moon"
+        },
+        {
+          "value": "Garden",
+          "text": "Garden"
+        },
+        {
+          "value": "Tea",
+          "text": "Tea"
+        },
+        {
+          "value": "Cloud",
+          "text": "Cloud"
+        }
+      ],
+      "default": "Moon"
+    },
+    {
+      "element": "select",
+      "id": "binding",
+      "type": "select",
+      "label": "Binding",
+      "options": [
+        {
+          "value": "Silver",
+          "text": "Silver"
+        },
+        {
+          "value": "Teal",
+          "text": "Teal"
+        },
+        {
+          "value": "Amber",
+          "text": "Amber"
+        },
+        {
+          "value": "Ivory",
+          "text": "Ivory"
+        }
+      ],
+      "default": "Silver"
+    },
+    {
+      "element": "button",
+      "id": "match",
+      "type": "button",
+      "label": "Match folio"
+    },
+    {
+      "element": "button",
+      "id": "check",
+      "type": "button",
+      "label": "Check all"
+    }
+  ],
+  "modelSelectors": [
+    "#matches",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
