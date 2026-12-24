@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/detective-is-already-dead-pastry-swatch",
+  "version": "0.1.0",
+  "description": "Preview a decorative dessert photo crop with a choice of mat color and corner size.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "pastry-swatch.css",
+    "pastry-swatch.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/detective-is-already-dead-fan-ui.git",
+    "directory": "pastry-swatch"
+  }
+}
