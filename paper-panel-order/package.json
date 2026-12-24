@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/detective-is-already-dead-paper-panel-order",
+  "version": "0.1.0",
+  "description": "Arrange four original labeled paper illustration panels in reading order and undo edits.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "paper-panel-order.css",
+    "paper-panel-order.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/detective-is-already-dead-fan-ui.git",
+    "directory": "paper-panel-order"
+  }
+}
