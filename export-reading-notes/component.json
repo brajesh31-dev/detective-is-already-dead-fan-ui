@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "export-reading-notes",
+  "title": "Export Reading Notes",
+  "category": "Summary",
+  "description": "Collect dated sample reading notes, search independently and download the complete fictional archive.",
+  "entrypoint": "index.html",
+  "script": "export-reading-notes.js",
+  "stylesheet": "export-reading-notes.css",
+  "artwork": "assets/export-reading-notes.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "date",
+      "type": "date",
+      "label": "Date",
+      "default": "2026-12-24"
+    },
+    {
+      "element": "textarea",
+      "id": "note",
+      "type": "textarea",
+      "label": "Entry",
+      "default": "Puzzle notebook reflection",
+      "maxlength": "150"
+    },
+    {
+      "element": "button",
+      "id": "save",
+      "type": "button",
+      "label": "Save entry"
+    },
+    {
+      "element": "input",
+      "id": "search",
+      "type": "search",
+      "label": "Search entries"
+    },
+    {
+      "element": "button",
+      "id": "export",
+      "type": "button",
+      "label": "Export entries"
+    }
+  ],
+  "modelSelectors": [
+    "#list",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
