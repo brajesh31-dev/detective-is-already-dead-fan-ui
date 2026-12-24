@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "photo-border",
+  "title": "Photo Border",
+  "category": "Editorial",
+  "description": "Change color, width and radius of a frame surrounding original fan-art still life.",
+  "entrypoint": "index.html",
+  "script": "photo-border.js",
+  "stylesheet": "photo-border.css",
+  "artwork": "assets/photo-border.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "color",
+      "type": "color",
+      "label": "Mat",
+      "default": "#c08d44"
+    },
+    {
+      "element": "input",
+      "id": "width",
+      "type": "range",
+      "label": "Width",
+      "default": "9",
+      "min": "3",
+      "max": "25"
+    },
+    {
+      "element": "input",
+      "id": "radius",
+      "type": "range",
+      "label": "Radius",
+      "default": "0",
+      "min": "0",
+      "max": "40"
+    }
+  ],
+  "modelSelectors": [
+    "#photo",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
