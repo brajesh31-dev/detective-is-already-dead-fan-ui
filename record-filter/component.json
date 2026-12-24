@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "record-filter",
+  "title": "Record Filter",
+  "category": "Archive Data",
+  "description": "Filter sample archive entries by category and text.",
+  "entrypoint": "index.html",
+  "script": "record-filter.js",
+  "stylesheet": "record-filter.css",
+  "artwork": "assets/record-filter.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "search",
+      "type": "search",
+      "label": "Search"
+    },
+    {
+      "element": "select",
+      "id": "group",
+      "type": "select",
+      "label": "Group",
+      "options": [
+        {
+          "value": "All",
+          "text": "All"
+        },
+        {
+          "value": "Paper",
+          "text": "Paper"
+        },
+        {
+          "value": "Cafe",
+          "text": "Cafe"
+        },
+        {
+          "value": "Puzzle",
+          "text": "Puzzle"
+        }
+      ],
+      "default": "All"
+    }
+  ],
+  "modelSelectors": [
+    "#list",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
