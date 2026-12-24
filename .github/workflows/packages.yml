@@ -1,0 +1,62 @@
+name: Publish verified code-only GitHub Packages
+on:
+  workflow_dispatch:
+    inputs:
+      confirmation:
+        description: Type publish-github-packages to permit verified GitHub registry publication
+        required: true
+        type: string
+      package_scope:
+        description: Choose the approved code-only package scope
+        required: true
+        type: choice
+        options:
+          - umbrella-only
+          - components-only
+          - all-code-only
+permissions:
+  contents: read
+concurrency:
+  group: detective-code-only-packages
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && inputs.confirmation == 'publish-github-packages'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Verify contracts security and locked browser runtime
+        run: |
+          node tools/verify-contracts.cjs
+          node tools/verify-security.cjs
+          npm audit --prefix tools/test-runtime --package-lock-only --ignore-scripts --audit-level=low
+          npm ci --prefix tools/test-runtime --ignore-scripts --no-audit --no-fund
+          tools/test-runtime/node_modules/.bin/playwright install --only-shell chromium
+      - name: Verify source and every exact code-only archive
+        run: |
+          set -euo pipefail
+          export PLAYWRIGHT_MODULE="$PWD/tools/test-runtime/node_modules/playwright"
+          node tools/verify-all.cjs
+          node tools/test-examples.cjs
+          bash tools/verify-pack.sh
+          node tools/prepare-code-archives.cjs "$RUNNER_TEMP/detective-packages"
+          COMPONENT_ROOT="$RUNNER_TEMP/detective-packages/staged" GALLERY_ROOT="$RUNNER_TEMP/detective-packages/staged" node tools/verify-all.cjs
+          EXAMPLE_ROOT="$RUNNER_TEMP/detective-packages/staged" node tools/test-examples.cjs
+      - name: Publish only approved code-only archives to GitHub Packages
+        env:
+          NODE_AUTH_TOKEN: ${{ github.token }}
+          PACKAGE_CONFIRMATION: ${{ inputs.confirmation }}
+          PACKAGE_SCOPE: ${{ inputs.package_scope }}
+        run: |
+          set -euo pipefail
+          umask 077
+          NPMRC="$RUNNER_TEMP/detective-github.npmrc"
+          trap 'rm -f "$NPMRC"' EXIT
+          printf '%s\n' 'registry=https://npm.pkg.github.com' '@brajesh31-dev:registry=https://npm.pkg.github.com' '//npm.pkg.github.com/:_authToken=${NODE_AUTH_TOKEN}' > "$NPMRC"
+          NPM_CONFIG_USERCONFIG="$NPMRC" node tools/publish-code-packages.cjs "$RUNNER_TEMP/detective-packages/archives"
