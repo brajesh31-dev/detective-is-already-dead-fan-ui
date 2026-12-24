@@ -1,7 +1,49 @@
 # Desk Placement
 
+<img src="assets/desk-placement.webp" alt="Original unofficial illustration for Desk Placement" width="440">
+
+**Category:** School · **Version:** 0.1.0 · **Runtime dependencies:** none
+
+Assign fictional students to six illustrated desk positions, ensuring a student occupies at most one desk.
+
+## What the demonstration actually does
+
 Assign sample student names to six classroom desk positions, moving a previously assigned student rather than duplicating them.
 
-Open index.html directly or serve this folder. No runtime dependencies; local only. Original generated fan-inspired illustration; this unofficial project is not endorsed by rights holders. MIT covers original software, not anime IP or third-party artwork. Fictional peaceful library only.
+A reassignment moves the existing student instead of duplicating them. Selecting Empty clears the selected desk.
 
-Install an existing local archive: `npm install --offline ./brajesh31-dev-detective-is-already-dead-desk-placement-0.1.0.tgz`.
+This is a real working local interface, not a static illustration. The artwork sets the fictional library-and-café setting; input and output remain separate DOM elements, readable without the image. The source is independent of the umbrella gallery.
+
+## Try the actual component
+
+1. Open [standalone demo](index.html) in a browser or serve this folder with `python -m http.server 8000` and visit `http://localhost:8000/`.
+2. Assign Nagisa to desk A, then select desk C and Assign again. C contains Nagisa and A becomes Empty, while 1/6 DESKS remains.
+3. A reassignment moves the existing student instead of duplicating them. Selecting Empty clears the selected desk.
+4. Reload to reset the local demo or use the component's applicable clear/reset/undo controls described in [USAGE.md](USAGE.md).
+
+The sample values are fictional; no real record, account, payment, surveillance or investigation is involved.
+
+## Install or embed
+
+Pack this local folder without contacting a registry, then install the generated archive into a separate project:
+
+```sh
+# From this component folder
+npm pack --offline --ignore-scripts --no-audit --no-fund
+# From the consuming project, point to that local archive:
+npm install --offline --ignore-scripts /path/to/brajesh31-dev-detective-is-already-dead-desk-placement-0.1.0.tgz
+```
+
+The manifest is private to guard against accidental illustrated-package publication. A separate code-only GitHub Packages candidate, with neutral placeholders, is prepared by the umbrella release workflow. After that specific version is actually published and access is granted, its install target is `@brajesh31-dev/detective-is-already-dead-desk-placement-code@0.1.0` at `https://npm.pkg.github.com`, not the public npm registry.
+
+Run [example.html](example.html) for the executable iframe embed. See [USAGE.md](USAGE.md) for controls and [API.md](API.md) for state, boundary conditions and exact regression checks. [component.json](component.json) identifies the actual files and DOM selectors.
+
+## File map
+
+- `index.html` — standalone app and semantic form controls.
+- `desk-placement.js` — browser-local model and interactions.
+- `desk-placement.css` — independent illustrated styling, responsiveness and focus.
+- `assets/desk-placement.webp` — distinct original unofficial illustration.
+- `test.cjs` — executable scenario used by the umbrella Playwright suite.
+
+Original software MIT; the fan illustration and underlying anime IP are excluded. See [LICENSE](LICENSE).
