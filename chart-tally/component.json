@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "chart-tally",
+  "title": "Chart Tally",
+  "category": "Archive Data",
+  "description": "Adjust three fictional exhibit token counts and visualize relative totals as proportional bars.",
+  "entrypoint": "index.html",
+  "script": "chart-tally.js",
+  "stylesheet": "chart-tally.css",
+  "artwork": "assets/chart-tally.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "a",
+      "type": "range",
+      "label": "Folio tokens",
+      "default": "4",
+      "min": "0",
+      "max": "20"
+    },
+    {
+      "element": "input",
+      "id": "b",
+      "type": "range",
+      "label": "Tea tokens",
+      "default": "6",
+      "min": "0",
+      "max": "20"
+    },
+    {
+      "element": "input",
+      "id": "c",
+      "type": "range",
+      "label": "Garden tokens",
+      "default": "3",
+      "min": "0",
+      "max": "20"
+    }
+  ],
+  "modelSelectors": [
+    "#bars",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
