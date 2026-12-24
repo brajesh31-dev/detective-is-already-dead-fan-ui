@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "envelope-layout",
+  "title": "Envelope Layout",
+  "category": "Stationery",
+  "description": "Preview a fictional unposted envelope with recipient label, seal color and front/back display.",
+  "entrypoint": "index.html",
+  "script": "envelope-layout.js",
+  "stylesheet": "envelope-layout.css",
+  "artwork": "assets/envelope-layout.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "name",
+      "type": "input",
+      "label": "Label",
+      "default": "Library Club",
+      "maxlength": "32"
+    },
+    {
+      "element": "input",
+      "id": "color",
+      "type": "color",
+      "label": "Seal",
+      "default": "#c08d44"
+    },
+    {
+      "element": "button",
+      "id": "flip",
+      "type": "button",
+      "label": "Flip envelope"
+    }
+  ],
+  "modelSelectors": [
+    "#envelope",
+    "#name-out",
+    "#seal",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
