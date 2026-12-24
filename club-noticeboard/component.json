@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "club-noticeboard",
+  "title": "Club Noticeboard",
+  "category": "School",
+  "description": "Compose a fictional club notification on a paper noticeboard, without publishing.",
+  "entrypoint": "index.html",
+  "script": "club-noticeboard.js",
+  "stylesheet": "club-noticeboard.css",
+  "artwork": "assets/club-noticeboard.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "title",
+      "type": "input",
+      "label": "Headline",
+      "default": "Library Club",
+      "maxlength": "40"
+    },
+    {
+      "element": "textarea",
+      "id": "sub",
+      "type": "textarea",
+      "label": "Subtitle",
+      "default": "Bring a puzzle book.",
+      "maxlength": "100"
+    },
+    {
+      "element": "select",
+      "id": "theme",
+      "type": "select",
+      "label": "Appearance",
+      "options": [
+        {
+          "value": "Paper",
+          "text": "Paper"
+        },
+        {
+          "value": "Teal",
+          "text": "Teal"
+        },
+        {
+          "value": "Amber",
+          "text": "Amber"
+        }
+      ],
+      "default": "Paper"
+    }
+  ],
+  "modelSelectors": [
+    "#poster",
+    "#headline",
+    "#subtitle",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
