@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "puzzle-calendar",
+  "title": "Puzzle Calendar",
+  "category": "Puzzle Archive",
+  "description": "Schedule fictional puzzle-book sessions, rejecting overlapping entries.",
+  "entrypoint": "index.html",
+  "script": "puzzle-calendar.js",
+  "stylesheet": "puzzle-calendar.css",
+  "artwork": "assets/puzzle-calendar.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "activity",
+      "type": "input",
+      "label": "Activity",
+      "default": "Logic puzzle",
+      "maxlength": "32"
+    },
+    {
+      "element": "input",
+      "id": "start",
+      "type": "time",
+      "label": "Start",
+      "default": "15:00"
+    },
+    {
+      "element": "input",
+      "id": "end",
+      "type": "time",
+      "label": "End",
+      "default": "15:30"
+    },
+    {
+      "element": "button",
+      "id": "add",
+      "type": "button",
+      "label": "Add session"
+    }
+  ],
+  "modelSelectors": [
+    "#sessions",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
