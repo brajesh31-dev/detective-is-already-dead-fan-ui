@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/detective-is-already-dead-paper-bunting",
+  "version": "0.1.0",
+  "description": "Draw original decorative paper pennants with alternating colors and adjustable count.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "paper-bunting.css",
+    "paper-bunting.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "USAGE.md",
+    "example.html",
+    "test.cjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/detective-is-already-dead-fan-ui.git",
+    "directory": "paper-bunting"
+  }
+}
