@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "paper-ribbon",
+  "title": "Paper Ribbon",
+  "category": "Stationery",
+  "description": "Design a decorative ribbon with adjustable width, pattern and color for a paper folio.",
+  "entrypoint": "index.html",
+  "script": "paper-ribbon.js",
+  "stylesheet": "paper-ribbon.css",
+  "artwork": "assets/paper-ribbon.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "width",
+      "type": "range",
+      "label": "Width",
+      "default": "35",
+      "min": "10",
+      "max": "80"
+    },
+    {
+      "element": "input",
+      "id": "color",
+      "type": "color",
+      "label": "Color",
+      "default": "#c08d44"
+    },
+    {
+      "element": "select",
+      "id": "pattern",
+      "type": "select",
+      "label": "Pattern",
+      "options": [
+        {
+          "value": "Solid",
+          "text": "Solid"
+        },
+        {
+          "value": "Stripe",
+          "text": "Stripe"
+        }
+      ],
+      "default": "Solid"
+    }
+  ],
+  "modelSelectors": [
+    "#ribbon",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
