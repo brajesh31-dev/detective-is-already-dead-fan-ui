@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "museum-sign",
+  "title": "Museum Sign",
+  "category": "Exhibition",
+  "description": "Preview a fictional museum exhibit sign with room label and descriptive line.",
+  "entrypoint": "index.html",
+  "script": "museum-sign.js",
+  "stylesheet": "museum-sign.css",
+  "artwork": "assets/museum-sign.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "title",
+      "type": "input",
+      "label": "Headline",
+      "default": "Paper Gallery",
+      "maxlength": "40"
+    },
+    {
+      "element": "textarea",
+      "id": "sub",
+      "type": "textarea",
+      "label": "Subtitle",
+      "default": "Room A · Archive folios",
+      "maxlength": "100"
+    },
+    {
+      "element": "select",
+      "id": "theme",
+      "type": "select",
+      "label": "Appearance",
+      "options": [
+        {
+          "value": "Paper",
+          "text": "Paper"
+        },
+        {
+          "value": "Teal",
+          "text": "Teal"
+        },
+        {
+          "value": "Amber",
+          "text": "Amber"
+        }
+      ],
+      "default": "Paper"
+    }
+  ],
+  "modelSelectors": [
+    "#poster",
+    "#headline",
+    "#subtitle",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
