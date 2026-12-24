@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "assignment-checklist",
+  "title": "Assignment Checklist",
+  "category": "School",
+  "description": "Track imaginary classroom assignment completion and hide completed tasks.",
+  "entrypoint": "index.html",
+  "script": "assignment-checklist.js",
+  "stylesheet": "assignment-checklist.css",
+  "artwork": "assets/assignment-checklist.webp",
+  "example": "example.html",
+  "scenario": "test.cjs",
+  "controls": [
+    {
+      "element": "input",
+      "id": "only",
+      "type": "checkbox"
+    },
+    {
+      "element": "button",
+      "id": "clear",
+      "type": "button",
+      "label": "Reset list"
+    }
+  ],
+  "modelSelectors": [
+    "#meter",
+    "#list",
+    "#summary",
+    "#status"
+  ],
+  "runtimeDependencies": [],
+  "networkAccess": false,
+  "dataScope": "Fictional local demonstration; no external actions."
+}
