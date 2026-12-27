@@ -34,9 +34,15 @@ npm pack --offline --ignore-scripts --no-audit --no-fund
 npm install --offline --ignore-scripts /path/to/brajesh31-dev-detective-is-already-dead-token-receipt-0.1.0.tgz
 ```
 
-The manifest is private to guard against accidental illustrated-package publication. A separate code-only GitHub Packages candidate, with neutral placeholders, is prepared by the umbrella release workflow. After that specific version is actually published and access is granted, its install target is `@brajesh31-dev/detective-is-already-dead-token-receipt-code@0.1.0` at `https://npm.pkg.github.com`, not the public npm registry.
+The historical illustrated v0.1.0 source and neutral-placeholder/HTML code edition records remain unchanged. A separately reviewed strict v0.1.1 code-only candidate contains exact original JS/CSS and necessary package metadata/license/notices only. Host HTML, raster and neutral SVG artwork, examples and new declaration/contract docs are excluded. Supply independently authorized compatible same-origin host markup. Planned browser script `.` or `./script.js`, stylesheet `./style.css`; umbrella `./token-receipt` and `./token-receipt/style.css` subject to exact artifact verification. The source-only selector declarations are not packaged runtime API. Public npm submissions remain deferred. Only after the exact eligible artifact is published and access granted, its conditional install target is `@brajesh31-dev/detective-is-already-dead-token-receipt-code@0.1.1` at `https://npm.pkg.github.com`. No new publication asserted. Historical package identity: `@brajesh31-dev/detective-is-already-dead-token-receipt-code@0.1.0` (neutral-placeholder/HTML edition, not the strict new artifact).
 
 Run [example.html](example.html) for the executable iframe embed. See [USAGE.md](USAGE.md) for controls and [API.md](API.md) for state, boundary conditions and exact regression checks. [component.json](component.json) identifies the actual files and DOM selectors.
+
+## Important source behavior
+
+Fixed fictional point values Tea2,Tart5,Cookie3. Add increments selected item count; Remove decrements and deletes key at zero. Summary counts all units, not distinct types; total is sum price×count. Existing export local JSON contains item/count/tokens in object entry order. No actual transaction, price quote, payment or order processing.
+
+[Source-only TypeScript selector contract](types/component.d.ts) describes actual native IDs, without runtime exports. Art and original source remain unchanged.
 
 ## File map
 
