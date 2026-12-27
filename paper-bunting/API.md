@@ -26,6 +26,14 @@ The visible selectors documented by [component.json](component.json) are `#bunti
 | `#count` | Flags | input | range | initial: 6; min: 3; max: 12 |
 | `#color` | Accent | input | color | initial: #c08d44 |
 
+## Source-specific edge behavior
+
+Each draw replaces SVG with one fixed curved path plus n triangle polygons. Position/width derive from count, sinusoidal y offset is decoration. Even indices keep teal #267e83, odd use chosen color; summary counts only flags, not path. No actual structural dimensions, construction procedure or export.
+
+Native ranges and color update on input; preserve accessible SVG description and textual flag count. No interactive sub-elements; persistent control focus.
+
+[Source-only selector types](types/component.d.ts) describe compile-time IDs; no constructor, globally mutable model, or runtime export. No new type declarations are included in strict v0.1.1.
+
 ## Scenario and expected state
 
 Set Flags 9; SVG contains nine polygons. Change Accent to #ffcc88 and verify second polygon uses the color.
@@ -51,10 +59,10 @@ Run the actual scenario from the repository root after installing the pinned bro
 TEST_ONLY=paper-bunting node tools/test-components.cjs
 ```
 
-The harness uses `PLAYWRIGHT_MODULE` if provided, launches the installed Chromium shell, verifies art decoding, no page errors, no horizontal overflow at all three target widths, and invokes the component scenario. The same scenarios are run against staged code-only neutral placeholders via `COMPONENT_ROOT`. An example page can be tested independently in the embedding suite.
+The harness uses `PLAYWRIGHT_MODULE` if provided, launches the installed Chromium shell, verifies art decoding, no page errors, no horizontal overflow at all three target widths, and invokes the component scenario. The historical v0.1.0 neutral-placeholder/HTML edition has its own `COMPONENT_ROOT` test path. The proposed strict v0.1.1 archives are separately reviewed with a compatible host; no new artifact verification is asserted by these source docs. An example page can be tested independently in the embedding suite.
 
 ## Change safely
 
 Edit geometry and display dimensions carefully, preserve the count range, accessible SVG label and tests for shapes/color.
 
-When changing controls, update the manifest, usage and API reference as well as the executable scenario, with one genuinely changed file per commit. Actual original art is not covered by the code-only MIT grant; preserve the rights note or use the generated neutral code-only placeholders. No remote service, storage or real investigation functionality is introduced.
+When changing controls, update the manifest, usage and API reference as well as the executable scenario, with one genuinely changed file per commit. Actual original art is not covered by the code-only MIT grant; preserve the rights notice and distinguish source images from the separately reviewed strict code-only distribution. No remote service, storage or real investigation functionality is introduced.
