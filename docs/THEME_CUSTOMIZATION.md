@@ -25,7 +25,7 @@ A standalone panel consists of its HTML, its own CSS and JS, one art asset and l
 
 A local style adjustment could replace the preview's decorative base border or page background. Keep the JS-controlled properties available for runtime changes. An overriding `!important` rule on the controlled property would defeat interaction. Prefer changing fixed defaults or adding a class-specific rule.
 
-The hero portrait strip is a single original WebP arranged in five equal panels. CSS background-size 500% and the calculated background-position selects a reader's image. If replacing the artwork, keep the equal panel widths and order. Maintain distinct label text and alt description. A single landscape photo cannot be substituted without adapting the sprite coordinates. The code-only release includes neutral SVG placeholders; the visual art may be simplified there, while the underlying matching interaction continues.
+The hero portrait strip is a single original WebP arranged in five equal panels. CSS background-size 500% and the calculated background-position selects a reader's image. If replacing the artwork, keep the equal panel widths and order. Maintain distinct label text and alt description. A single landscape photo cannot be substituted without adapting the sprite coordinates. The historical v0.1.0 neutral edition used SVG placeholders. Proposed strict v0.1.1 holds the coupled Folio Logic Desk entirely source-only instead of changing the runtime or sprites.
 
 ## Typography and spacing
 
@@ -66,4 +66,4 @@ Shared reduced-motion rules disable transitions and animation when requested. Ke
 7. Measure contrast for changed selected, disabled and focus states.
 8. If public fields or model behavior change, update the component contract, docs and scenario in their own commits.
 
-For changing the underlying image, use your own art or a permitted asset; original fan illustration and anime IP are not relicensed by MIT. For an original-code-only package, the neutral placeholders are the intended output. See [Artwork](ARTWORK.md) and [Accessibility evaluation](ACCESSIBILITY_EVALUATION.md) for evidence and remaining manual checks.
+For changing the underlying image, use your own art or a permitted asset; original fan illustration and anime IP are not relicensed by MIT. For the proposed strict original-code-only package, no artwork or HTML is included, including neutral placeholders. Consumers supply compatible markup and own permitted art. See [Artwork](ARTWORK.md) and [Accessibility evaluation](ACCESSIBILITY_EVALUATION.md) for evidence and remaining manual checks.
