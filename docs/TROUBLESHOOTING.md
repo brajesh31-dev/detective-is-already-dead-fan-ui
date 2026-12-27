@@ -14,7 +14,7 @@ If the preview works standalone but not inside your cross-origin host, remember 
 
 In illustrated source, the component asset is a local WebP under assets. Check the exact filename and relative path in its HTML and CSS. The browser test decodes the primary image; a broken filename should fail the scenario. Do not fetch official or external art to mask the problem.
 
-In a code-only package, a neutral SVG placeholder is intentional. The stage tool excludes the original fan art and rewrites references, while preserving original software. The package remains interactive. A blank placeholder in a staged HTTP server may indicate missing SVG MIME handling; the gallery test server explicitly supports SVG. Verify the exact generated candidate, rather than renaming files manually.
+In the historical v0.1.0 neutral package a neutral SVG placeholder was intentional. Proposed strict v0.1.1 archives contain no artwork or HTML, and fixed-art controls are source-only rather than rewritten. If an installed host is blank, compare actual DOM selectors, JS/CSS paths and response bytes, and supply compatible independently cleared host markup; do not add placeholder art into the archive.
 
 ## The summary doesn't change after a click
 
@@ -50,13 +50,13 @@ A restricted network may block a browser installation. The correct response is t
 
 ## Registry package or release is not visible
 
-Check if the exact version was actually published and whether the relevant account can access it. Local dry-run artifacts and GitHub source code are not the same thing as a GitHub Packages registry version. The code-only package suffix is -code, and the registry must be https://npm.pkg.github.com. Do not switch to the public npm registry to troubleshoot.
+Check if the exact version was actually published and whether the relevant account can access it. Local dry-run artifacts and GitHub source code are not the same thing as a GitHub Packages registry version. The historical and proposed strict package suffix is -code. For any separately authorized GitHub publication use its verified identity and explicit GitHub registry. Public npm scope variants are offline only, staging deferred; do not switch destinations to troubleshoot.
 
 For a remote workflow run, inspect its actual status and version/integrity verification. If a package action fails midway, some earlier packages may exist. Reconcile all selected names and versions before restarting. An existing different integrity is a blocker, not a reason to overwrite. For a release, inspect the tag and asset list; GitHub's automatic source ZIP/tar archives are distinct from the verified code-only attachments.
 
 ## Does this collect data, track people or include official media?
 
-No. The original app controls are browser-local fictional archive, stationery, puzzle and café demonstrations. They have no real investigation, stalking, surveillance or crime instruction, and no analytics or remote API. The original illustrations are generated fan-inspired art, not official frames, scripts or copied logos. The original software MIT license excludes fan artwork and underlying anime rights. The code-only candidate uses neutral placeholders. No original music or sound effects are included.
+No. The original app controls are browser-local fictional archive, stationery, puzzle and café demonstrations. They have no real investigation, stalking, surveillance or crime instruction, and no analytics or remote API. The original illustrations are generated fan-inspired art, not official frames, scripts or copied logos. The original software MIT license excludes fan artwork and underlying anime rights. The historical neutral edition used placeholders; new strict code-only candidates omit artwork and HTML. No original music or sound effects are included.
 
 ## How should I report a problem?
 
