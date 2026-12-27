@@ -26,6 +26,14 @@ The visible selectors documented by [component.json](component.json) are `#boxes
 | `#tokens` | Tokens | input | number | initial: 14; min: 0; max: 100 |
 | `#slots` | Slots per package | input | number | initial: 5; min: 1; max: 12 |
 
+## Source-specific edge behavior
+
+Requires whole count0–100, explicitly rejects empty token field, and whole capacity1–12. Packages ceil(n/c), spare count package count×capacity−n. Zero valid. Invalid changes #summary and #boxes but does not clear previous #spare, which can be stale. No real packaging capacity or material/handling guidance.
+
+Inputs use native input, read validity before interpreting spare. Existing text fields persist and status is not a separate API. No download.
+
+[Source-only selector types](types/component.d.ts) describe compile-time IDs; no constructor, globally mutable model, or runtime export. No new type declarations are included in strict v0.1.1.
+
 ## Scenario and expected state
 
 Default 14 tokens at 5 slots requires 3 packages and one spare. Change tokens to 15; spare becomes 0.
@@ -50,10 +58,10 @@ Run the actual scenario from the repository root after installing the pinned bro
 TEST_ONLY=packaging-slots node tools/test-components.cjs
 ```
 
-The harness uses `PLAYWRIGHT_MODULE` if provided, launches the installed Chromium shell, verifies art decoding, no page errors, no horizontal overflow at all three target widths, and invokes the component scenario. The same scenarios are run against staged code-only neutral placeholders via `COMPONENT_ROOT`. An example page can be tested independently in the embedding suite.
+The harness uses `PLAYWRIGHT_MODULE` if provided, launches the installed Chromium shell, verifies art decoding, no page errors, no horizontal overflow at all three target widths, and invokes the component scenario. The historical v0.1.0 neutral-placeholder/HTML edition has its own `COMPONENT_ROOT` test path. The proposed strict v0.1.1 archives are separately reviewed with a compatible host; no new artifact verification is asserted by these source docs. An example page can be tested independently in the embedding suite.
 
 ## Change safely
 
 Adjust ranges and the input constraints together. Add test for zero tokens and slots minimum if modifying arithmetic.
 
-When changing controls, update the manifest, usage and API reference as well as the executable scenario, with one genuinely changed file per commit. Actual original art is not covered by the code-only MIT grant; preserve the rights note or use the generated neutral code-only placeholders. No remote service, storage or real investigation functionality is introduced.
+When changing controls, update the manifest, usage and API reference as well as the executable scenario, with one genuinely changed file per commit. Actual original art is not covered by the code-only MIT grant; preserve the rights notice and distinguish source images from the separately reviewed strict code-only distribution. No remote service, storage or real investigation functionality is introduced.
