@@ -34,9 +34,19 @@ npm pack --offline --ignore-scripts --no-audit --no-fund
 npm install --offline --ignore-scripts /path/to/brajesh31-dev-detective-is-already-dead-archive-tag-labels-0.1.0.tgz
 ```
 
-The manifest is private to guard against accidental illustrated-package publication. A separate code-only GitHub Packages candidate, with neutral placeholders, is prepared by the umbrella release workflow. After that specific version is actually published and access is granted, its install target is `@brajesh31-dev/detective-is-already-dead-archive-tag-labels-code@0.1.0` at `https://npm.pkg.github.com`, not the public npm registry.
+The manifest is private to guard against accidental illustrated-package publication. The planned original-only v0.1.1 edition contains exact JS/CSS with package metadata and software license, not HTML, source or neutral artwork, examples or type files. It requires compatible, appropriately authorized host markup. Historical v0.1.0 neutral-art/HTML artifacts remain unchanged. Public npm submission is deferred. Only after actual v0.1.1 publication, visibility and authentication are verified, its intended install coordinate is:
+
+```sh
+npm install @brajesh31-dev/detective-is-already-dead-archive-tag-labels-code@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
+```
 
 Run [example.html](example.html) for the executable iframe embed. See [USAGE.md](USAGE.md) for controls and [API.md](API.md) for state, boundary conditions and exact regression checks. [component.json](component.json) identifies the actual files and DOM selectors.
+
+## Actual state boundary
+
+Add stores the selected tag in a Set; adding an existing tag does not duplicate it or change insertion order. Removing and adding again puts that tag at the end. Export disabled until at least one tag; archive-tags.json is an array of strings in current insertion order.
+
+[Native DOM type map](types/component.d.ts) is source-only and describes actual selectors, not a runtime API.
 
 ## File map
 
