@@ -15,7 +15,7 @@ Inspired by *The Detective Is Already Dead* Season 2, featured in [Anime Corner 
 - [Deep documentation library](#deep-documentation-library)
 - [Embed independently](#embed-independently)
 - [Local archives and code-only release](#local-archives-and-code-only-release)
-- [Strict candidate inventory](docs/PACKAGES.md)
+- [Verified GitHub inventory](docs/PACKAGES.md)
 - [Verification](#verification)
 - [Security and accessibility](#security-and-accessibility)
 - [Contributing and support](#contributing-and-support)
@@ -183,7 +183,7 @@ These documents cover system-wide patterns and real maintenance tasks; each comp
 | [Accessibility evaluation](docs/ACCESSIBILITY_EVALUATION.md) | Evidence from browser/keyboard tests, remaining screen reader/contrast/zoom limitations. |
 | [Performance and responsiveness](docs/PERFORMANCE.md) | Measured asset size, bounded models, responsive matrix, practical benchmark process. |
 | [Package integration](docs/PACKAGE_INTEGRATION.md) | Exact offline source and strict installed-code integration, scope and integrity. |
-| [Package inventory](docs/PACKAGES.md) | 51 eligible controls, seven source-only holds, distinct v0.1.1 candidate gates. |
+| [Package inventory](docs/PACKAGES.md) | 51 eligible controls, seven source-only holds, distinct verified v0.1.1 gates. |
 | [Privacy](docs/PRIVACY.md) | Local state, filtered and complete exports, no real investigation or external actions. |
 | [Release runbook](docs/RELEASE_RUNBOOK.md) | Pages gate, manual code-only GitHub Release and Packages workflows, verification and recovery. |
 | [Maintenance](docs/MAINTENANCE.md) | Main-only reviewed change process, dependency alert policy, versioning and catalog updates. |
@@ -207,11 +207,11 @@ For one component from disk, first pack its folder explicitly offline as describ
 
 ## Local archives and code-only release
 
-The illustrated source and its individual component manifests are private against accidental registry publication. The historical v0.1.0 code edition used separate -code identities, complete HTML and neutral artwork replacement. Preserve its umbrella release (61 assets, tag target d68ea213b9a01e08ecdcec740247b957f1bc22a0) and prior package histories. Its contents are not the proposed strict code-only distribution.
+The illustrated source and its individual component manifests are private against accidental registry publication. The historical v0.1.0 code edition used separate -code identities, complete HTML and neutral artwork replacement. Preserve its umbrella release (61 assets, tag target d68ea213b9a01e08ecdcec740247b957f1bc22a0) and prior package histories. Its contents are not the verified strict code-only distribution.
 
-The new proposed **v0.1.1** package boundary is 51 generic original JS/CSS pairs plus one umbrella, with approved code-focused docs, license and necessary metadata. No HTML, fan art, generated neutral SVG replacements, example pages, named franchise data beyond required package identity, media or source-side new types are packaged. All 58 source gallery controls remain; these seven fixed-art CSS modules are source-only for the new version: Caption Card, Folio Logic Desk (also named franchise data), Gallery Frames, Lighting Still Life, Pastry Swatch, Photo Border and Photo Crop Frame.
+The verified **v0.1.1** GitHub package boundary is 51 generic original JS/CSS pairs plus one umbrella, with approved code-focused docs, license and necessary metadata. No HTML, fan art, generated neutral SVG replacements, example pages, named franchise data beyond required package identity, media or source-side new types are packaged. All 58 source gallery controls remain; these seven fixed-art CSS modules are source-only for the new version: Caption Card, Folio Logic Desk (also named franchise data), Gallery Frames, Lighting Still Life, Pastry Swatch, Photo Border and Photo Crop Frame.
 
-The three destination/scope forms (GitHub organization, personal npm and organization npm) contain 52 names per form and 156 verified offline candidate archives; 612 exact original JS/CSS comparisons, 1,074 resolved exports and 315 deterministic replay files passed. Public npm staging remains deferred. Candidate umbrella identity: @brajesh31-dev/detective-is-already-dead-fan-ui-code@0.1.1; per-component candidate identities in [Package inventory](docs/PACKAGES.md). Registry/release availability is not asserted.
+The three destination/scope forms (GitHub organization, personal npm and organization npm) contain 52 names per form and 156 verified offline candidate archives; 612 exact original JS/CSS comparisons, 1,074 resolved exports and 315 deterministic replay files passed. Public npm staging remains deferred. Verified GitHub umbrella identity: @brajesh31-dev/detective-is-already-dead-fan-ui-code@0.1.1; verified per-component identities in [Package inventory](docs/PACKAGES.md). The 52 public GitHub package versions and 52 named prereleases are verified.
 
 After validating a real local strict archive, install it in a disposable consumer:
 
@@ -258,3 +258,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md), [SUPPORT.md](SUPPORT.md), [CODE_OF_CONDU
 ## License
 
 MIT covers original source code and associated original software documentation only. Fan artwork, anime character designs, series names and trademarks are not relicensed. Underlying rights remain with the respective rights holders. See [LICENSE](LICENSE) and [Notice](NOTICE.md).
+
+## Verified release and archive inventory
+
+The [distribution inventory](docs/STAGING-INVENTORY.md) records 52 new public GitHub package versions, 52 named prereleases and all 156 matching release attachments. All 59 historical v0.1.0 version histories and the 61-asset umbrella release remain intact. The 104 public npm scope archives are prepared offline only. All 117 canonical Pages routes plus robots.txt and the sitemap returned HTTP 200.
+
+    npm install @brajesh31-dev/detective-is-already-dead-fan-ui-code@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
