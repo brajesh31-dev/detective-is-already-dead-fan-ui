@@ -49,6 +49,6 @@ Native slot/mat selects; visible frame name identifies row but color state is su
 
 Adjust frame art or mat rules only with owned images. Add more frames with matching selector options, last-position checks and responsive grid.
 
-If the original art is blank, verify the adjacent assets folder and relative path; do not silently fetch external assets. If a control has no visible effect, return to the defaults and repeat the documented flow, inspect the summary/status, and run the targeted scenario from the umbrella checkout. If installed through the illustrated local source tarball, verify its HTML, JS, CSS, assets and manifest. The new strict code-only candidate (where eligible) deliberately omits HTML, art and examples; supply compatible authorized markup. Historical v0.1.0 artifacts are unchanged.
+If the original art is blank, verify the adjacent assets folder and relative path; do not silently fetch external assets. If a control has no visible effect, return to the defaults and repeat the documented flow, inspect the summary/status, and run the targeted scenario from the umbrella checkout. If installed through the illustrated local source tarball, verify its HTML, JS, CSS, assets and manifest. This fixed-artwork control is held out of the verified strict v0.1.1 edition. Keep its source gallery intact; no new registry command is offered. Historical v0.1.0 artifacts are unchanged.
 
 See [API.md](API.md) for developer/testing details.
