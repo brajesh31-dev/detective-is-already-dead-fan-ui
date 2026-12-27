@@ -33,19 +33,14 @@ jobs:
           export PLAYWRIGHT_MODULE="$PWD/tools/test-runtime/node_modules/playwright"
           node tools/verify-all.cjs
           node tools/test-examples.cjs
-      - name: Verify private illustrated packages and code-only candidates
+      - name: Verify private illustrated source archives
+        run: bash tools/verify-pack.sh
+      - name: Assemble and verify complete site
         run: |
-          bash tools/verify-pack.sh
-          bash tools/verify-code-release.sh
-      - name: Verify exact publishable code-only archives and actual staged interactions
-        run: |
-          set -euo pipefail
+          node tools/build-pages.cjs _site
+          node tools/add-pages-seo.cjs _site
           export PLAYWRIGHT_MODULE="$PWD/tools/test-runtime/node_modules/playwright"
-          node tools/prepare-code-archives.cjs "$RUNNER_TEMP/detective-pages-code"
-          COMPONENT_ROOT="$RUNNER_TEMP/detective-pages-code/staged" GALLERY_ROOT="$RUNNER_TEMP/detective-pages-code/staged" node tools/verify-all.cjs
-          EXAMPLE_ROOT="$RUNNER_TEMP/detective-pages-code/staged" node tools/test-examples.cjs
-      - name: Assemble complete site
-        run: node tools/build-pages.cjs _site
+          EXAMPLE_ROOT="$PWD/_site" node tools/test-examples.cjs
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: _site
