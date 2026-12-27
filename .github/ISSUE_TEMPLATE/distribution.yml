@@ -1,0 +1,35 @@
+
+name: Distribution or installed runtime problem
+description: Report a verified archive or installed-code problem with exact identity.
+title: "[Distribution]: "
+body:
+  - type: input
+    id: identity
+    attributes:
+      label: Exact scope, package name, version, source SHA and digest
+      description: Historical neutral v0.1.0 or proposed strict v0.1.1, local archive or verified registry.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction
+      description: Individual or umbrella, actual installed JS/CSS response paths and bytes evidence, compatible synthetic host fixture, browser.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected versus observed outcome
+      description: Actual native state, export or path error. Sanitize logs.
+    validations:
+      required: true
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Safe reporting
+      options:
+        - label: No private data, secrets, protected art or named fictional source fixtures attached.
+          required: true
+        - label: I distinguished offline archive readiness from actual registry availability.
+          required: true
