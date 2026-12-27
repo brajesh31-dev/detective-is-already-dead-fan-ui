@@ -1,6 +1,6 @@
 # Packaging and registry integration: illustrated source versus code-only distribution
 
-There are two distinct delivery formats. The illustrated source and local archives contain original fan-inspired WebP images and have private package manifests to guard against accidental registry publication. The separate code-only candidates contain original software and neutral SVG placeholders, with distinct -code package names and explicit GitHub Packages registry configuration. These formats have different artwork contents and rights. Do not conflate a local tarball with a published registry version.
+There are two distinct delivery formats. The illustrated source and local archives contain original fan-inspired WebP images and have private package manifests to guard against accidental registry publication. Historical v0.1.0 -code packages contain original software and neutral SVG placeholders plus HTML. Proposed strict v0.1.1 retains the -code identities, but excludes all HTML/art/neutral placeholders/examples and contains only eligible original JS/CSS, approved documentation, license and metadata. These formats have different artwork contents and rights. Do not conflate a local tarball with a published registry version.
 
 ## Illustrated standalone archive
 
@@ -36,56 +36,23 @@ bash tools/verify-pack.sh
 
 This command creates a new local npm cache, packs individual targets, installs into clean directories, verifies manifest and file presence, and removes temporary data afterward. It does not test a remote registry version.
 
-## Code-only candidate
 
-The private dry-run candidate is created by:
+## Strict original-code candidate v0.1.1
 
-```sh
-bash tools/verify-code-release.sh
-```
+The exact inventory is in [Package inventory](PACKAGES.md): 51 eligible original generic runtimes and one umbrella; seven CSS WebP modules are entirely held source-only, including Folio Logic Desk which also contains named franchise data. No existing types were present at the baseline; new source-side types remain excluded. Historical v0.1.0 neutral archive and its prior releases remain intact. Historical tools/verify-code-release.sh and tools/prepare-code-archives.cjs are local verification of that older neutral-art/HTML shape, not current strict artifact preparation. Do not invoke the historical publisher.
 
-The staging tool copies approved software files, excludes WebPs, creates neutral SVG replacements, rewrites art references, and changes package names to include -code. The repository's illustrated manifests remain private. The dry-run candidate remains private too, explicitly declaring `publishConfig.registry` as `https://npm.pkg.github.com`. The verifier packs and clean-installs all 59 candidates offline to ensure functionality files and placeholders exist.
+Once a real strict archive exists, verify digest and exact package identity, then create a clean disposable consumer:
 
-The actual publishable archive preparation is separate:
+    npm install --offline --ignore-scripts --no-package-lock /path/to/verified-code-only.tgz
 
-```sh
-OUT="$(mktemp -d)"
-node tools/prepare-code-archives.cjs "$OUT"
-```
+Eligible individual candidate: @brajesh31-dev/detective-is-already-dead-bookmark-ribbon-code@0.1.1. Umbrella candidate: @brajesh31-dev/detective-is-already-dead-fan-ui-code@0.1.1. The individual installed layout contains slug.js and slug.css; umbrella has slug/slug.js and slug/slug.css. Confirm the actual verified manifest exports. The personal and organization npm scope variants are offline preparation only; registry name alone is not availability.
 
-The output is `$OUT/staged` and `$OUT/archives`, not a change to your source checkout. The script removes the private guard only from these exact ephemeral candidate manifests, verifies expected names/versions and GitHub registry configuration, packs and installs each exact tarball offline, records SHA256 and SHA512 integrity, and writes packages.json plus SHA256SUMS. It does not require any registry token or perform any publication. Do not commit that staging directory or expose credentials there.
+Unlike the historical archive, strict package has no index.html, artwork, source gallery or executable examples. Provide compatible labeled native markup in a separate document and load actual installed script/style after the DOM is ready. These are IIFEs, not framework imports or callable exported initializers; querySelector operates on document-global IDs. Inspect [Bookmark Ribbon original source](../bookmark-ribbon/index.html) and [contract](../bookmark-ribbon/component.json) for its existing markup requirements. Use independently cleared art and synthetic inputs, not the original source art or named fixture values. Library Club Roster uses generic host member/role values and should not carry the source named markup into archives.
 
-The distinct candidate names are, for example:
-- `@brajesh31-dev/detective-is-already-dead-fan-ui-code` (umbrella)
-- `@brajesh31-dev/detective-is-already-dead-folio-logic-desk-code` (one component)
-- `@brajesh31-dev/detective-is-already-dead-photo-crop-frame-code` (one component)
+For installed verification use actual installed JS/CSS HTTP response paths and exact bytes. Authorized local source HTML/art may be used solely as detached test fixtures, not tar content. A source fallback cannot provide installed provenance. Compare archive contents to explicit allowlist, exact original byte hashes and approved metadata.
 
-The code package keeps original source functionality with substitute neutral art; it is not an official anime package. Underlying names and character IP remain owned by their rights holders.
+## Registry access is conditional
 
-## Install a verified GitHub Packages version
+Only an exact separately authorized and verified visible new version may be installed from its approved registry. GitHub Packages may require read:packages permission and authenticated access; use the documented approved registry and local secret storage. Never hard-code or share credentials, switch destination to bypass an access error, or infer package availability from a working local archive. Existing historical -code versions retain their prior identities; no overwrite. Public npm staging remains deferred.
 
-Only after a specific version is actually published and accessible, configure your consuming project to use GitHub Packages for this scope. You can use a project-local .npmrc with the scope registry and an environment variable for an appropriately authorized token if the package visibility requires it:
-
-```ini
-@brajesh31-dev:registry=https://npm.pkg.github.com
-//npm.pkg.github.com/:_authToken=${NODE_AUTH_TOKEN}
-```
-
-Never hard-code or commit the token. Follow the current GitHub Packages account and authentication guidance for permissions and personal token requirements; the manual publisher workflow itself uses GitHub's short-lived Actions token. A GitHub package may require authentication depending on visibility and account settings.
-
-Then, for the exact version that was independently verified:
-
-```sh
-npm install @brajesh31-dev/detective-is-already-dead-folio-logic-desk-code@0.1.0 \
-  --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-This is a conditional usage example, not a claim the package is already present. If the registry says the package is unavailable, check publication status and access; do not switch to the public npm registry. If necessary use a verified local code-only archive instead.
-
-## Registry publication and integrity
-
-The manual Packages workflow accepts typed confirmation and an explicit scope. It prepares the exact code-only tarballs, verifies their content, runs raw and staged browser scenarios, and only then may invoke the registry publisher. The publisher checks the package/version and its dist.integrity at the GitHub registry. A previously existing identical version is skipped; a differing version is not overwritten. An unexpected lookup failure stops publication rather than blindly creating another version.
-
-GitHub Release is a separate operation. Its explicit assets are code-only tarballs plus checksum/manifest documents. GitHub also automatically offers repository source archives at the tag, which may contain the existing fan art from the public repository. Distinguish those automatic source archives from explicit code-only attachments.
-
-See [Release runbook](RELEASE_RUNBOOK.md) for the operator process and [Threat model](THREAT_MODEL.md) for credential and artwork boundaries.
+GitHub Release assets are a separate operation and must be independently verified. Automatic source ZIP/tar archives at release tags can include the existing public source imagery; do not mistake them for explicit strict code-only assets. See [Release runbook](RELEASE_RUNBOOK.md), [Threat model](THREAT_MODEL.md) and [Notice](../NOTICE.md).
