@@ -43,7 +43,7 @@ When changing the layout:
 
 The project has no audio, no background video or third-party fonts loaded by runtime. The illustrations are local and decorative. The styles include a reduced-motion media rule and the browser contextualizes one narrow-width case with that preference. If adding motion, prefer short CSS transitions that do not hide feedback or delay validation, and honor the media preference.
 
-For art changes, preserve aspect ratio and relative paths, check WebP decoding and compare file sizes before committing. Do not replace original artwork with copied official images. The code-only candidate uses neutral SVG placeholders, so its smaller payload and appearance differ from the illustrated version; the scripted interactions are still tested.
+For art changes, preserve aspect ratio and relative paths, check WebP decoding and compare file sizes before committing. Do not replace original artwork with copied official images. Historical v0.1.0 used neutral SVG placeholders. Strict v0.1.1 excludes art and HTML altogether and holds seven fixed-asset controls. Its archive size and consumer-host performance must be measured independently.
 
 ## Measuring rather than guessing
 
@@ -57,7 +57,7 @@ Record date, browser/runtime version, viewport, device and scenario in a perform
 
 ## Static build and release artifact
 
-The Pages builder copies only approved package files excluding tools/CI browser dependencies, and verifies 59 index HTML entrypoints, 59 original WebPs and 58 embedding examples. This prevents accidentally publishing a large local browser installation in the site. Code-only archive staging excludes original images and substitutes local neutral SVGs. The offline archive checks use isolated temporary directories and files, not a persistent runtime environment.
+The Pages builder copies only approved package files excluding tools/CI browser dependencies, and verifies 59 index HTML entrypoints, 59 original WebPs and 58 embedding examples. This prevents accidentally publishing a large local browser installation in the site. Historical neutral archive staging substituted SVGs. Strict candidate excludes all artwork, HTML and fixtures and preserves original eligible runtime bytes. The offline archive checks use isolated temporary directories and files, not a persistent runtime environment.
 
 If improving page-build performance, ensure the artifact whitelist remains explicit and verify counts after changes. Avoid adding a bundler purely to improve a superficial metric; this project intentionally serves independent files. For a real large application, benchmark the target environment and decide on packaging, compression and caching based on measured requirements.
 
