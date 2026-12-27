@@ -1,23 +1,18 @@
-# Code-only release and publication
 
-The illustrated umbrella and component packages are private. Never publish these to a registry. Ordinary code-only staging creates a private guarded candidate with neutral SVG placeholders, excludes fan artwork, and retains underlying anime IP exclusions.
+# Strict code-only release and publication boundary
 
-## Local verification
+The illustrated umbrella and component source manifests remain private. Never publish them directly. The historical v0.1.0 neutral-art/HTML -code archive and 59 package version histories are preserved. The umbrella release has 61 attachments at d68ea213b9a01e08ecdcec740247b957f1bc22a0. Do not overwrite or equate these with proposed strict v0.1.1 availability.
 
-`bash tools/verify-code-release.sh` stages and installs all 59 private code-only packages explicitly offline. `node tools/prepare-code-archives.cjs /tmp/empty-release-dir` separately prepares the exact 59 publishable code-only archives in an explicitly empty temporary output directory. It removes the private flag only from those staged manifests, verifies package names and GitHub-only registry configuration, packs and installs each exact tarball offline, verifies content and writes SHA256SUMS and packages.json (SHA256 and SHA512 integrity). It does not authenticate or publish. Each package uses a distinct -code name; the umbrella is @brajesh31-dev/detective-is-already-dead-fan-ui-code.
+## Proposed v0.1.1 verification
 
-The staged UI can be tested with COMPONENT_ROOT, GALLERY_ROOT and EXAMPLE_ROOT pointing to the staged directory; the same native browser scenarios and embedding checks run against the neutral placeholders.
+51 eligible source JS/CSS pairs plus umbrella under historical -code package names, no existing types at baseline; new source-side types excluded. Seven fixed CSS WebP modules, including named Folio Logic Desk, remain source-only. The separate candidate payload includes only audited original JS/CSS bytes, approved code-focused documentation, MIT license and metadata, no HTML, fan imagery, neutral replacement artwork, examples, media/audio or named franchise data beyond required identity.
 
-## GitHub Release
+Build into an empty temporary output for each approved registry/scope form. 52 artifacts per form, 156 total only when actually generated and verified. Validate name/version, export paths and exact allowed files, compare code bytes to baseline, compute hashes and install exact archives offline with no lifecycle scripts. For actual installed browser test, require response path and byte proof for installed JS/CSS in individual and umbrella modes. Source artwork and companion markup may be used only as authorized fixture outside packages. Historical tools and neutral browser tests remain historical evidence, not strict archive verification.
 
-After owner approval, run the manual **Publish verified code-only GitHub Release** workflow on main with confirmation `release-code-only`. It verifies source contracts, security, locked browser tests, illustrated archives, exact code-only archive preparation and staged interactions before using the job-scoped GitHub token to create a new version tag/release and attach all 59 code-only tarballs plus checksums and the manifest. It refuses to overwrite an existing release. GitHub automatically provides source ZIP/tar archives of the tagged public repository, which may still contain the existing fan artwork; the explicitly prepared release attachments are the code-only deliverables and do not include that artwork.
+## Distinct operations
 
-## GitHub Packages
+Source Pages deploy serves the original 58 interactive controls and 59 illustrations; verify actual run at exact main SHA and live routes independently. Strict package archive prep does not publish the gallery. An explicitly authorized named GitHub release must target exact tested SHA and attach exact strict tarballs/checksums; GitHub's automatic source archives are not strict assets. GitHub Packages visibility, artifact identity, version and digest each require separate post-action verification.
 
-Only after owner approval of package scope and account/billing/visibility, run **Publish verified code-only GitHub Packages** on main with confirmation `publish-github-packages` and scope umbrella-only, components-only, or all-code-only. The same verification gate runs, then the script verifies candidate integrity and checks that a package/version is absent. An existing matching version is skipped idempotently; differing versions or authentication/network failure stop publication without overwrite. The publisher is confined to GitHub Actions workflow_dispatch on main with an explicit confirmation and scope. It uses only https://npm.pkg.github.com; the temporary npm config references the short-lived action token, is deleted after the step, and never stores credentials in source. Registry verification checks integrity after each version. Visibility and billing remain account-level decisions; this workflow does not set public/private visibility or publish to the public npm registry.
+Before any separately authorized release action, ensure reviewed commit SHA, archive digests, expected package list, destination and visibility/billing requirements. Do not invoke historical publisher or overwrite previous version. Registry access/auth error is not missing-version proof. On uncertainty inspect actual state and preserve logs; stop rather than reroute around approval or security gates. Public npm staging remains deferred; normal user owner approval/2FA and reservation limits are not bypassed.
 
-Manual workflows are not automatically dispatched. The public illustrated repository is not a registry package. Original code MIT terms do not grant rights to underlying anime IP or fan artwork.
-
-## GitHub Pages
-
-The gated Pages workflow validates source, browser interactions, examples, illustrated and code-only archives before assembling the static gallery. Static artifacts exclude CI browser dependencies.
+Report exact verified files, versions, run URLs and held components or unverified checks. Read [Release runbook](RELEASE_RUNBOOK.md), [Package inventory](PACKAGES.md), and [Threat model](THREAT_MODEL.md). No new registry or release availability is asserted here.
