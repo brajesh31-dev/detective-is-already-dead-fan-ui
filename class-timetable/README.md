@@ -34,7 +34,7 @@ npm pack --offline --ignore-scripts --no-audit --no-fund
 npm install --offline --ignore-scripts /path/to/brajesh31-dev-detective-is-already-dead-class-timetable-0.1.0.tgz
 ```
 
-The manifest is private to guard against accidental illustrated-package publication. The planned original-only v0.1.1 edition contains exact JS/CSS with package metadata and software license, not HTML, source or neutral artwork, examples or type files. It requires compatible, appropriately authorized host markup. Historical v0.1.0 neutral-art/HTML artifacts remain unchanged. Public npm submission is deferred. Only after actual v0.1.1 publication, visibility and authentication are verified, its intended install coordinate is:
+The manifest is private to guard against accidental illustrated-package publication. The verified original-only GitHub v0.1.1 edition contains exact JS/CSS with package metadata and software license, not HTML, source or neutral artwork, examples or type files. It requires compatible, appropriately authorized host markup. Historical v0.1.0 neutral-art/HTML artifacts remain unchanged. Public npm submission is deferred. With appropriate GitHub Packages authentication, install the verified v0.1.1 edition:
 
 ```sh
 npm install @brajesh31-dev/detective-is-already-dead-class-timetable-code@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
