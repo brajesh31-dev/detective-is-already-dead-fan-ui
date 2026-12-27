@@ -34,7 +34,7 @@ npm pack --offline --ignore-scripts --no-audit --no-fund
 npm install --offline --ignore-scripts /path/to/brajesh31-dev-detective-is-already-dead-paper-panel-order-0.1.0.tgz
 ```
 
-The historical illustrated v0.1.0 source and neutral-placeholder/HTML code edition records remain unchanged. A separately reviewed strict v0.1.1 code-only candidate contains exact original JS/CSS and necessary package metadata/license/notices only. Host HTML, raster and neutral SVG artwork, examples and new declaration/contract docs are excluded. Supply independently authorized compatible same-origin host markup. Planned browser script `.` or `./script.js`, stylesheet `./style.css`; umbrella `./paper-panel-order` and `./paper-panel-order/style.css` subject to exact artifact verification. The source-only selector declarations are not packaged runtime API. Public npm submissions remain deferred. Only after the exact eligible artifact is published and access granted, its conditional install target is `@brajesh31-dev/detective-is-already-dead-paper-panel-order-code@0.1.1` at `https://npm.pkg.github.com`. No new publication asserted. Historical package identity: `@brajesh31-dev/detective-is-already-dead-paper-panel-order-code@0.1.0` (neutral-placeholder/HTML edition, not the strict new artifact).
+The historical illustrated v0.1.0 source and neutral-placeholder/HTML code edition records remain unchanged. The verified strict v0.1.1 GitHub code-only edition contains exact original JS/CSS and necessary package metadata/license/notices only. Host HTML, raster and neutral SVG artwork, examples and new declaration/contract docs are excluded. Supply independently authorized compatible same-origin host markup. Verified browser script `.` or `./script.js`, stylesheet `./style.css`; umbrella `./paper-panel-order` and `./paper-panel-order/style.css` verified against the exact artifact. The source-only selector declarations are not packaged runtime API. Public npm submissions remain deferred. The verified GitHub Packages install target is `@brajesh31-dev/detective-is-already-dead-paper-panel-order-code@0.1.1` at `https://npm.pkg.github.com`. The GitHub package version and named release are verified. Historical package identity: `@brajesh31-dev/detective-is-already-dead-paper-panel-order-code@0.1.0` (neutral-placeholder/HTML edition, not the strict new artifact).
 
 Run [example.html](example.html) for the executable iframe embed. See [USAGE.md](USAGE.md) for controls and [API.md](API.md) for state, boundary conditions and exact regression checks. [component.json](component.json) identifies the actual files and DOM selectors.
 
@@ -53,3 +53,10 @@ Four fixed labels reordered on Move by removing selected item and inserting at n
 - `test.cjs` — executable scenario used by the umbrella Playwright suite.
 
 Original software MIT; the fan illustration and underlying anime IP are excluded. See [LICENSE](LICENSE).
+
+
+## Verified GitHub Packages installation
+
+    npm install @brajesh31-dev/detective-is-already-dead-paper-panel-order-code@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
+
+Use compatible host markup and appropriate GitHub registry authentication. The verified strict original-code payload excludes artwork, HTML, examples and newly documented source types. Public npm submission remains deferred. [Verified distribution evidence](../docs/STAGING-INVENTORY.md).
