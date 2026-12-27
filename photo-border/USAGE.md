@@ -34,12 +34,18 @@ All current session values are in browser memory. Do not assume data persists ac
 
 ## Keyboard and narrow screens
 
-Tab proceeds through native input and button controls in document order. Activate buttons with Enter/Space; use native arrow keys for select/range input and normal text editing for other fields. Dynamic model elements are exposed as named controls where the implementation creates buttons. The verified scenario runs at 930, 390 and 320 CSS-pixel widths; the 320-pixel run requests reduced motion. That is evidence of tested interactions, not formal assistive-technology conformance. If focus moves after a redraw, Tab back to the next visible control.
+Tab proceeds through native input and button controls in document order. Activate buttons with Enter/Space; use native arrow keys for select/range input and normal text editing for other fields. Dynamic model elements are exposed as named controls where the implementation creates buttons. The original scenario harness targets 930, 390 and 320 CSS-pixel widths; the 320-pixel run requests reduced motion. Run independently before claiming current browser results. Scenario success does not establish formal assistive-technology conformance. If focus moves after a redraw, Tab back to the next visible control.
+
+## Specific keyboard and state checks
+
+Native inputs use input events, read selected fields and text even when border color changes. No download; preserve separate illustration rights.
+
+Color, width and radius set inline CSS border style values. Summary reports width only, not all three settings or physical print size. Exact original CSS includes local artwork URL, so held from proposed v0.1.1. No image processing or output.
 
 ## Customize and troubleshoot
 
 Change CSS aspect-ratio and border bounds carefully; verify at 320 width to avoid overflow. Do not claim physical printing dimensions or image export.
 
-If the original art is blank, verify the adjacent assets folder and relative path; do not silently fetch external assets. If a control has no visible effect, return to the defaults and repeat the documented flow, inspect the summary/status, and run the targeted scenario from the umbrella checkout. If installed through an offline tarball, verify that HTML, JS, CSS, assets and the manifest were present after installation.
+If the original art is blank, verify the adjacent assets folder and relative path; do not silently fetch external assets. If a control has no visible effect, return to the defaults and repeat the documented flow, inspect the summary/status, and run the targeted scenario from the umbrella checkout. For the historical illustrated v0.1.0 archive, verify its sibling source files after installation. This component is held out of strict v0.1.1 because the original stylesheet contains a source artwork dependency.
 
 See [API.md](API.md) for developer/testing details.
