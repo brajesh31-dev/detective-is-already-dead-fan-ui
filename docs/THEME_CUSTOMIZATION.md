@@ -25,7 +25,7 @@ A standalone panel consists of its HTML, its own CSS and JS, one art asset and l
 
 A local style adjustment could replace the preview's decorative base border or page background. Keep the JS-controlled properties available for runtime changes. An overriding `!important` rule on the controlled property would defeat interaction. Prefer changing fixed defaults or adding a class-specific rule.
 
-The hero portrait strip is a single original WebP arranged in five equal panels. CSS background-size 500% and the calculated background-position selects a reader's image. If replacing the artwork, keep the equal panel widths and order. Maintain distinct label text and alt description. A single landscape photo cannot be substituted without adapting the sprite coordinates. The historical v0.1.0 neutral edition used SVG placeholders. Proposed strict v0.1.1 holds the coupled Folio Logic Desk entirely source-only instead of changing the runtime or sprites.
+The hero portrait strip is a single original WebP arranged in five equal panels. CSS background-size 500% and the calculated background-position selects a reader's image. If replacing the artwork, keep the equal panel widths and order. Maintain distinct label text and alt description. A single landscape photo cannot be substituted without adapting the sprite coordinates. The historical v0.1.0 neutral edition used SVG placeholders. Verified GitHub strict v0.1.1 holds the coupled Folio Logic Desk entirely source-only instead of changing the runtime or sprites.
 
 ## Typography and spacing
 
