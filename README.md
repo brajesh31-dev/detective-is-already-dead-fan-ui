@@ -15,6 +15,7 @@ Inspired by *The Detective Is Already Dead* Season 2, featured in [Anime Corner 
 - [Deep documentation library](#deep-documentation-library)
 - [Embed independently](#embed-independently)
 - [Local archives and code-only release](#local-archives-and-code-only-release)
+- [Strict candidate inventory](docs/PACKAGES.md)
 - [Verification](#verification)
 - [Security and accessibility](#security-and-accessibility)
 - [Contributing and support](#contributing-and-support)
@@ -181,7 +182,9 @@ These documents cover system-wide patterns and real maintenance tasks; each comp
 | [Theme customization](docs/THEME_CUSTOMIZATION.md) | Actual palette tokens, art/sprite handling, CSS/JS boundary and safe visual modification. |
 | [Accessibility evaluation](docs/ACCESSIBILITY_EVALUATION.md) | Evidence from browser/keyboard tests, remaining screen reader/contrast/zoom limitations. |
 | [Performance and responsiveness](docs/PERFORMANCE.md) | Measured asset size, bounded models, responsive matrix, practical benchmark process. |
-| [Package integration](docs/PACKAGE_INTEGRATION.md) | Exact offline installs and GitHub Packages conditional install, package scope and integrity. |
+| [Package integration](docs/PACKAGE_INTEGRATION.md) | Exact offline source and strict installed-code integration, scope and integrity. |
+| [Package inventory](docs/PACKAGES.md) | 51 eligible controls, seven source-only holds, distinct v0.1.1 candidate gates. |
+| [Privacy](docs/PRIVACY.md) | Local state, filtered and complete exports, no real investigation or external actions. |
 | [Release runbook](docs/RELEASE_RUNBOOK.md) | Pages gate, manual code-only GitHub Release and Packages workflows, verification and recovery. |
 | [Maintenance](docs/MAINTENANCE.md) | Main-only reviewed change process, dependency alert policy, versioning and catalog updates. |
 | [Security threat model](docs/THREAT_MODEL.md) | Trust boundaries, threats, actual mitigations and remaining limitations. |
@@ -196,7 +199,7 @@ Use the component folder as a standalone static site or embed its actual entrypo
 <iframe src="folio-logic-desk/index.html" title="Folio logic puzzle"></iframe>
 ```
 
-The [embedding example](folio-logic-desk/example.html) is runnable, not a mockup. To use just one component, copy its entire folder into your chosen static assets folder and replace the iframe source with that local path. The independent CSS/JS and art must remain adjacent to the entrypoint.
+The [embedding example](folio-logic-desk/example.html) is runnable, not a mockup. For the authorized illustrated local source, use the component folder in its original checkout or a permitted local host. The independent CSS/JS and art must remain adjacent to the entrypoint; this software license is not a grant to redistribute fan art. For a strict candidate package, use consumer-owned compatible markup and independently cleared art, not the source-folder copy.
 
 The [architecture guide](docs/ARCHITECTURE.md) and [data-flow reference](docs/DATA_FLOW.md) describe local state, DOM contracts, source separation and extension patterns. Each component has its own API guide and executable scenario; the [recipes](docs/RECIPES.md) explain how the models differ. The iframe is not a remote API. External hosts must manage their own layout, origin policy and access control.
 
@@ -204,14 +207,33 @@ For one component from disk, first pack its folder explicitly offline as describ
 
 ## Local archives and code-only release
 
-The illustrated source and its individual component manifests are marked private to prevent accidental registry publishing. Dependency-free archives can be packed and installed explicitly offline:
+The illustrated source and its individual component manifests are private against accidental registry publication. The historical v0.1.0 code edition used separate -code identities, complete HTML and neutral artwork replacement. Preserve its umbrella release (61 assets, tag target d68ea213b9a01e08ecdcec740247b957f1bc22a0) and prior package histories. Its contents are not the proposed strict code-only distribution.
 
-```sh
-npm pack --offline --ignore-scripts
-npm install --offline --ignore-scripts ./brajesh31-dev-detective-is-already-dead-fan-ui-0.1.0.tgz
-```
+The new proposed **v0.1.1** package boundary is 51 generic original JS/CSS pairs plus one umbrella, with approved code-focused docs, license and necessary metadata. No HTML, fan art, generated neutral SVG replacements, example pages, named franchise data beyond required package identity, media or source-side new types are packaged. All 58 source gallery controls remain; these seven fixed-art CSS modules are source-only for the new version: Caption Card, Folio Logic Desk (also named franchise data), Gallery Frames, Lighting Still Life, Pastry Swatch, Photo Border and Photo Crop Frame.
 
-No npm public registry publication is intended. Run `bash tools/verify-code-release.sh` to independently stage, pack and install a code-only GitHub Packages candidate in temporary storage, with generated neutral placeholders rather than fan art. The ordinary code-only dry run retains the private guard. An explicit release workflow prepares distinct publishable code-only archives with verified checksums in temporary storage. A separate manually confirmed package workflow publishes only the chosen code-only scope to GitHub Packages, never the public npm registry. See [release guide](docs/RELEASE.md).
+The three destination/scope forms (GitHub organization, personal npm and organization npm) contain 52 names per form and 156 verified offline candidate archives; 612 exact original JS/CSS comparisons, 1,074 resolved exports and 315 deterministic replay files passed. Public npm staging remains deferred. Candidate umbrella identity: @brajesh31-dev/detective-is-already-dead-fan-ui-code@0.1.1; per-component candidate identities in [Package inventory](docs/PACKAGES.md). Registry/release availability is not asserted.
+
+After validating a real local strict archive, install it in a disposable consumer:
+
+    npm install --offline --ignore-scripts --no-package-lock /path/to/verified-code-only.tgz
+
+These archives contain no usable full HTML or gallery. A host must provide compatible labelled native controls with the original DOM selectors and an isolated document. The existing runtime consists of browser IIFEs, not exported factories, CustomEvent APIs or framework components. Any newly created source-only type documents are not part of the strict archive. Read [Package integration](docs/PACKAGE_INTEGRATION.md) and [Release runbook](docs/RELEASE_RUNBOOK.md).
+
+    Illustrated source gallery -> standalone iframe
+                                       |
+                            local native input/click
+                                       |
+                     constrained puzzle / local model
+                                       |
+                         text, SVG, CSS, local JSON
+
+    Strict candidate -> exact installed JS/CSS response
+                                       |
+                         compatible synthetic host DOM
+                                       |
+                        native state verification
+
+Library Club Roster reads generic person/role values supplied by the host; the source named markup and examples remain outside packages. These are peaceful fictional paper-puzzle controls only, without surveillance, real investigations, tracking, real bookings, audio or crime instruction.
 
 ## Verification
 
@@ -220,14 +242,14 @@ No npm public registry publication is intended. Run `bash tools/verify-code-rele
 - `node tools/verify-security.cjs` — static dependency and unsafe-runtime checks.
 - `node tools/verify-all.cjs` — pinned Playwright browser and gallery interactions at 930, 390 and 320 CSS pixels, including actual exports, keyboard, image loading and overflow.
 - `bash tools/verify-pack.sh` — 59 clean independent local archive installations, explicitly offline with lifecycle scripts, audit, fund and update notifier disabled.
-- `bash tools/verify-code-release.sh` — private code-only candidate dry run.
-- `node tools/prepare-code-archives.cjs /tmp/empty-release-dir` — prepare and clean-install the exact 59 publishable code-only archives entirely offline, without publication.
+- Historical `tools/verify-code-release.sh` and `tools/prepare-code-archives.cjs` concern v0.1.0 neutral-art/HTML archive shape, not the strict new candidate gate; never run the historical publisher for current preparation.
+- Strict archive verification requires exact eligible runtime bytes, allowlists, isolated offline install and actual installed-runtime browser response provenance in individual and umbrella forms.
 
-See [testing](docs/TESTING.md) and [accessibility](docs/ACCESSIBILITY.md). The Pages workflow runs the full suite before building and deploying the static gallery. All interfaces are verified on the original source and the staged neutral-art candidate; the respective 177 responsive cases and 58 iframe example checks exercise the actual controls. The [Accessibility evaluation](docs/ACCESSIBILITY_EVALUATION.md) distinguishes verified keyboard, width and state assertions from screen-reader, zoom and contrast evaluation still needed. GitHub workflow uses pinned checkout/deploy actions and pinned Playwright Chromium shell; all runtime dependencies remain zero.
+See [testing](docs/TESTING.md) and [accessibility](docs/ACCESSIBILITY.md). The Pages workflow runs the full suite before building and deploying the static gallery. The original suite defines 177 responsive cases and 58 iframe example checks; the historical neutral edition was separately exercised. These counts are not a new strict installed verification result. The [Accessibility evaluation](docs/ACCESSIBILITY_EVALUATION.md) distinguishes verified keyboard, width and state assertions from screen-reader, zoom and contrast evaluation still needed. GitHub workflow uses pinned checkout/deploy actions and pinned Playwright Chromium shell; all runtime dependencies remain zero.
 
 ## Security and accessibility
 
-All input is rendered as text, with no user-entered code execution, authentication, real investigations, personal data collection, analytics or external service calls. All controls use native labels/buttons/selects and visible keyboard focus; reduced-motion preferences are respected. Please report security concerns privately per [SECURITY.md](SECURITY.md). Static checks are not a comprehensive security audit. The detailed [threat model](docs/THREAT_MODEL.md) covers edited-input boundaries, credential separation, archive integrity, advisory review and important limitations. The application has no secure data store or real-world investigation service.
+Text inputs are rendered through text nodes, with no user-entered code execution, authentication, real investigations, personal data collection, analytics or external service calls. All controls use native labels/buttons/selects and visible keyboard focus; reduced-motion preferences are respected. Please report security concerns privately per [SECURITY.md](SECURITY.md). Static checks are not a comprehensive security audit. The detailed [threat model](docs/THREAT_MODEL.md) covers edited-input boundaries, credential separation, archive integrity, advisory review and important limitations. The application has no secure data store or real-world investigation service.
 
 ## Contributing and support
 
@@ -235,4 +257,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md), [SUPPORT.md](SUPPORT.md), [CODE_OF_CONDU
 
 ## License
 
-MIT covers original source code and associated original software documentation only. Fan artwork, anime character designs, series names and trademarks are not relicensed. Underlying rights remain with the respective rights holders. See [LICENSE](LICENSE).
+MIT covers original source code and associated original software documentation only. Fan artwork, anime character designs, series names and trademarks are not relicensed. Underlying rights remain with the respective rights holders. See [LICENSE](LICENSE) and [Notice](NOTICE.md).
