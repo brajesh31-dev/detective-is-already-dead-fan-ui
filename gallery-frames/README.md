@@ -34,9 +34,15 @@ npm pack --offline --ignore-scripts --no-audit --no-fund
 npm install --offline --ignore-scripts /path/to/brajesh31-dev-detective-is-already-dead-gallery-frames-0.1.0.tgz
 ```
 
-The manifest is private to guard against accidental illustrated-package publication. A separate code-only GitHub Packages candidate, with neutral placeholders, is prepared by the umbrella release workflow. After that specific version is actually published and access is granted, its install target is `@brajesh31-dev/detective-is-already-dead-gallery-frames-code@0.1.0` at `https://npm.pkg.github.com`, not the public npm registry.
+The manifest is private to guard against accidental illustrated-package publication. This chapter is held source-only in the new edition due to fixed artwork and/or franchise-data coupling. No v0.1.1 registry installation is offered; use the authorized illustrated source. Historical v0.1.0 neutral-art/HTML release artifacts remain unchanged. Public npm submission is deferred.
 
 Run [example.html](example.html) for the executable iframe embed. See [USAGE.md](USAGE.md) for controls and [API.md](API.md) for state, boundary conditions and exact regression checks. [component.json](component.json) identifies the actual files and DOM selectors.
+
+## Actual state boundary
+
+Apply changes selected slot’s mat, Swap exchanges with following slot and disables at fourth position. Selection is a zero-based slot, not a frame identity; after swapping, selected slot and mat input remain unchanged while the frame and its stored mat travel together. Selecting a frame does not load its stored mat. Held source-only due fixed CSS art URL.
+
+[Native DOM type map](types/component.d.ts) is source-only and describes actual selectors, not a runtime API.
 
 ## File map
 
