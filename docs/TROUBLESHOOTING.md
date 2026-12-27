@@ -14,7 +14,7 @@ If the preview works standalone but not inside your cross-origin host, remember 
 
 In illustrated source, the component asset is a local WebP under assets. Check the exact filename and relative path in its HTML and CSS. The browser test decodes the primary image; a broken filename should fail the scenario. Do not fetch official or external art to mask the problem.
 
-In the historical v0.1.0 neutral package a neutral SVG placeholder was intentional. Proposed strict v0.1.1 archives contain no artwork or HTML, and fixed-art controls are source-only rather than rewritten. If an installed host is blank, compare actual DOM selectors, JS/CSS paths and response bytes, and supply compatible independently cleared host markup; do not add placeholder art into the archive.
+In the historical v0.1.0 neutral package a neutral SVG placeholder was intentional. Verified GitHub strict v0.1.1 archives contain no artwork or HTML, and fixed-art controls are source-only rather than rewritten. If an installed host is blank, compare actual DOM selectors, JS/CSS paths and response bytes, and supply compatible independently cleared host markup; do not add placeholder art into the archive.
 
 ## The summary doesn't change after a click
 
