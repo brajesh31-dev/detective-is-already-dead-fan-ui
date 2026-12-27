@@ -27,6 +27,14 @@ The visible selectors documented by [component.json](component.json) are `#items
 | `#add` | Add item | button | button | native action |
 | `#export` | Export receipt | button | button | native action |
 
+## Source-specific edge behavior
+
+Fixed fictional point values Tea2,Tart5,Cookie3. Add increments selected item count; Remove decrements and deletes key at zero. Summary counts all units, not distinct types; total is sum price×count. Existing export local JSON contains item/count/tokens in object entry order. No actual transaction, price quote, payment or order processing.
+
+Native select read on Add; Remove buttons dynamic and rebuilt without focus recovery. Export native disabled if empty, read item count and total. No download executed.
+
+[Source-only selector types](types/component.d.ts) describe compile-time IDs; no constructor, globally mutable model, or runtime export. No new type declarations are included in strict v0.1.1.
+
 ## Scenario and expected state
 
 Add Tea twice; total 4 tokens and 2 ITEMS. Export receipt: first JSON line has count 2 and token total 4. Remove one Tea; the total becomes 2.
@@ -52,10 +60,10 @@ Run the actual scenario from the repository root after installing the pinned bro
 TEST_ONLY=token-receipt node tools/test-components.cjs
 ```
 
-The harness uses `PLAYWRIGHT_MODULE` if provided, launches the installed Chromium shell, verifies art decoding, no page errors, no horizontal overflow at all three target widths, and invokes the component scenario. The same scenarios are run against staged code-only neutral placeholders via `COMPONENT_ROOT`. An example page can be tested independently in the embedding suite.
+The harness uses `PLAYWRIGHT_MODULE` if provided, launches the installed Chromium shell, verifies art decoding, no page errors, no horizontal overflow at all three target widths, and invokes the component scenario. The historical v0.1.0 neutral-placeholder/HTML edition has its own `COMPONENT_ROOT` test path. The proposed strict v0.1.1 archives are separately reviewed with a compatible host; no new artifact verification is asserted by these source docs. An example page can be tested independently in the embedding suite.
 
 ## Change safely
 
 If changing the demonstration token values, update p and tests, not CSS. Do not add payment fields; use clear fictional token labels.
 
-When changing controls, update the manifest, usage and API reference as well as the executable scenario, with one genuinely changed file per commit. Actual original art is not covered by the code-only MIT grant; preserve the rights note or use the generated neutral code-only placeholders. No remote service, storage or real investigation functionality is introduced.
+When changing controls, update the manifest, usage and API reference as well as the executable scenario, with one genuinely changed file per commit. Actual original art is not covered by the code-only MIT grant; preserve the rights notice and distinguish source images from the separately reviewed strict code-only distribution. No remote service, storage or real investigation functionality is introduced.
