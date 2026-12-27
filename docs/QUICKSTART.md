@@ -72,7 +72,7 @@ npm install --offline --ignore-scripts --no-audit --no-fund \
 
 The HTML, CSS, JavaScript, local art, example, manifest and guides remain together. An npm install places the package in a package directory; it does not automatically copy a static component into your host's public web root. Copy the bundle into the appropriate static path or configure your server to serve it explicitly. Do not expose an entire node_modules folder on a public server.
 
-A separately named code-only GitHub Packages candidate contains neutral SVG placeholders rather than fan artwork. Its publication is a manual maintainer decision; do not assume the version is present in the registry until independently verified. See [Packaging integration](PACKAGE_INTEGRATION.md).
+Historical v0.1.0 -code packages used neutral SVG placeholders with HTML. Proposed strict v0.1.1 retains eligible -code identities but has no HTML/art/examples or new source-side types; seven fixed CSS art controls remain source-only. Supply compatible consumer markup and own authorized art. Public npm staging is deferred; no new registry availability assumed. See [Packaging integration](PACKAGE_INTEGRATION.md).
 
 ## 6. Verify a change before using it
 
