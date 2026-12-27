@@ -28,6 +28,14 @@ The visible selectors documented by [component.json](component.json) are `#order
 | `#move` | Move item | button | button | native action |
 | `#undo` | Undo move | button | button | native action |
 
+## Source-specific edge behavior
+
+Four fixed labels reordered on Move by removing selected item and inserting at native zero-based position. Even moving to same position records a history snapshot. Undo pops last snapshot and is disabled empty; raw callback assumes enabled. Summary count always4; no sequence validation, external list or export.
+
+Native selects read only on Move; reordered static rows visible, no implicit reorder on selection. Persistent Move/Undo; validate rank text and disabled state.
+
+[Source-only selector types](types/component.d.ts) describe compile-time IDs; no constructor, globally mutable model, or runtime export. No new type declarations are included in strict v0.1.1.
+
 ## Scenario and expected state
 
 Select Folio and Position 1, Move item, verify Folio first; Undo move restores Window first.
@@ -55,10 +63,10 @@ Run the actual scenario from the repository root after installing the pinned bro
 TEST_ONLY=paper-panel-order node tools/test-components.cjs
 ```
 
-The harness uses `PLAYWRIGHT_MODULE` if provided, launches the installed Chromium shell, verifies art decoding, no page errors, no horizontal overflow at all three target widths, and invokes the component scenario. The same scenarios are run against staged code-only neutral placeholders via `COMPONENT_ROOT`. An example page can be tested independently in the embedding suite.
+The harness uses `PLAYWRIGHT_MODULE` if provided, launches the installed Chromium shell, verifies art decoding, no page errors, no horizontal overflow at all three target widths, and invokes the component scenario. The historical v0.1.0 neutral-placeholder/HTML edition has its own `COMPONENT_ROOT` test path. The proposed strict v0.1.1 archives are separately reviewed with a compatible host; no new artifact verification is asserted by these source docs. An example page can be tested independently in the embedding suite.
 
 ## Change safely
 
 Rename unique labels and update options; if adding visual panel assets, use owned assets and ensure accessible names and the scenario align.
 
-When changing controls, update the manifest, usage and API reference as well as the executable scenario, with one genuinely changed file per commit. Actual original art is not covered by the code-only MIT grant; preserve the rights note or use the generated neutral code-only placeholders. No remote service, storage or real investigation functionality is introduced.
+When changing controls, update the manifest, usage and API reference as well as the executable scenario, with one genuinely changed file per commit. Actual original art is not covered by the code-only MIT grant; preserve the rights notice and distinguish source images from the separately reviewed strict code-only distribution. No remote service, storage or real investigation functionality is introduced.
