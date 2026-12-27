@@ -1,0 +1,2601 @@
+{
+  "schemaVersion": 1,
+  "sourceBaseline": "09280daa56b5797169ad7231616f97c76b649811",
+  "repo": "brajesh31-dev/detective-is-already-dead-fan-ui",
+  "version": "0.1.1",
+  "licenseSha256": "a23fc8aa1928c68aace1c39f8b1706177968374b8244674b4b8d16c207f9b524",
+  "umbrellaBaseName": "detective-is-already-dead-fan-ui-code",
+  "currentControls": 58,
+  "held": [
+    {
+      "slug": "caption-card",
+      "reasons": [
+        "CSS references excluded fan-inspired artwork assets/caption-card.webp. Entire original component stays source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "caption-card/caption-card.js": "e5a38032722ec3ea02927cb251fd69942dceb1ff28db6fa1f9444c94b5efa04d",
+        "caption-card/caption-card.css": "35e3e8ea0634da916166f18f3e976fe6f757c4ce727e06b09cbc6ffae004d675"
+      }
+    },
+    {
+      "slug": "folio-logic-desk",
+      "reasons": [
+        "CSS references excluded fan-inspired artwork assets/folio-logic-desk.webp. JS also hardcodes named franchise characters. Entire original component stays source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "folio-logic-desk/folio-logic-desk.js": "ed1f37752c1aa914b187cbee4643c65ed44ad545ea6306f6309f684c27456e45",
+        "folio-logic-desk/folio-logic-desk.css": "eef1ea665a2bf25ef93d17fe9f4b74021ee6e120fd1b27b745f872ea53d87014"
+      }
+    },
+    {
+      "slug": "gallery-frames",
+      "reasons": [
+        "CSS references excluded fan-inspired artwork assets/gallery-frames.webp. Entire original component stays source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "gallery-frames/gallery-frames.js": "51a31c41f12201fa0341174e2cf1f3fe68385b9088adac220055acb9ae88b359",
+        "gallery-frames/gallery-frames.css": "d8a33efaa6293b8409af34155bf6cdab758187b4ffa51b18f4ac94a519e9d4cc"
+      }
+    },
+    {
+      "slug": "lighting-still-life",
+      "reasons": [
+        "CSS references excluded fan-inspired artwork assets/lighting-still-life.webp. Entire original component stays source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "lighting-still-life/lighting-still-life.js": "e09687a578d912f5c930cfe45d3d005a6c5062e7d707b3bf0fc81f4ec3eef410",
+        "lighting-still-life/lighting-still-life.css": "10f026e9e4a061541d692e6530b0f8105583b58a1a690e71f3d6e917abc7746c"
+      }
+    },
+    {
+      "slug": "pastry-swatch",
+      "reasons": [
+        "CSS references excluded fan-inspired artwork assets/pastry-swatch.webp. Entire original component stays source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "pastry-swatch/pastry-swatch.js": "6aa5bd5b614c695b72bda42f28b56397efcd87af3aac28d6e7ba85316175eee8",
+        "pastry-swatch/pastry-swatch.css": "9ae087244a4b843efcbd5b6be434d310af5bfdc4c58e21f99d563f5dc1aae3d0"
+      }
+    },
+    {
+      "slug": "photo-border",
+      "reasons": [
+        "CSS references excluded fan-inspired artwork assets/photo-border.webp. Entire original component stays source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "photo-border/photo-border.js": "ddcade88efe45c0210bd7b15b267ee7215a30c87bb7cc6c104b54dcfa89555c6",
+        "photo-border/photo-border.css": "a5b6987bcc0f292678b0160bfbe0d46e53ef405b8d47ae4c0f8b5769933cfa8f"
+      }
+    },
+    {
+      "slug": "photo-crop-frame",
+      "reasons": [
+        "CSS references excluded fan-inspired artwork assets/photo-crop-frame.webp. Entire original component stays source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "photo-crop-frame/photo-crop-frame.js": "40845547640e3bdea875f86951f202f7ba5ab00b7ae02611518ce5e1e57f1bf5",
+        "photo-crop-frame/photo-crop-frame.css": "988f13d28b213cb5f4c9e7a38b3b0655cb1395cd8f119c52b74ae7c43dde15fc"
+      }
+    }
+  ],
+  "eligible": [
+    {
+      "slug": "archive-summary-booklet",
+      "baseName": "detective-is-already-dead-archive-summary-booklet-code",
+      "description": "Calculate fictional booklet sheet counts from selected pages and signatures; validate whole numbers and show blank spaces.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "booklet",
+          "element": "div"
+        },
+        {
+          "id": "blanks",
+          "element": "div"
+        },
+        {
+          "id": "pages",
+          "element": "input",
+          "type": "number",
+          "value": "25",
+          "min": "1",
+          "max": "300"
+        },
+        {
+          "id": "signature",
+          "element": "input",
+          "type": "number",
+          "value": "8",
+          "min": "1",
+          "max": "16"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "archive-summary-booklet/archive-summary-booklet.js": "be80db089128fc9b8aa00eea67536cc6d4293ffef0cbca91e2844873f8bd3536",
+        "archive-summary-booklet/archive-summary-booklet.css": "0e0c3cedea0f37d57f90398399f1c4dcac00701846f39bbb4a780b1ecce94e2f"
+      }
+    },
+    {
+      "slug": "archive-tag-labels",
+      "baseName": "detective-is-already-dead-archive-tag-labels-code",
+      "description": "Build a unique collection of fictional folio categories and export selected tags.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tags",
+          "element": "div"
+        },
+        {
+          "id": "tag",
+          "element": "select",
+          "options": [
+            {
+              "value": "Tea"
+            },
+            {
+              "value": "Folio"
+            },
+            {
+              "value": "Garden"
+            },
+            {
+              "value": "School"
+            }
+          ]
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "archive-tag-labels/archive-tag-labels.js": "835d76ab335bb4ca23ddb1bc69c176a1cde201ee5d413fa43f15d5ca876ae581",
+        "archive-tag-labels/archive-tag-labels.css": "0e0c3cedea0f37d57f90398399f1c4dcac00701846f39bbb4a780b1ecce94e2f"
+      }
+    },
+    {
+      "slug": "article-headline",
+      "baseName": "detective-is-already-dead-article-headline-code",
+      "description": "Compose a fictional puzzle-book editorial headline and short preview text.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "poster",
+          "element": "div"
+        },
+        {
+          "id": "headline",
+          "element": "h3"
+        },
+        {
+          "id": "subtitle",
+          "element": "p"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "Puzzle of the Month",
+          "maxlength": "40"
+        },
+        {
+          "id": "sub",
+          "element": "textarea",
+          "maxlength": "100",
+          "value": "Three colors and five folios."
+        },
+        {
+          "id": "theme",
+          "element": "select",
+          "options": [
+            {
+              "value": "Paper"
+            },
+            {
+              "value": "Teal"
+            },
+            {
+              "value": "Amber"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "article-headline/article-headline.js": "aa1cecb71a6bcde925aef008c0a7175f24fa5e95f2ff5242fdfcad0afe15be0a",
+        "article-headline/article-headline.css": "04b92bfb7a31671194b6e24c2c5e56f58c0e3a095ddb92b526c8cb8a212f8e90"
+      }
+    },
+    {
+      "slug": "assignment-checklist",
+      "baseName": "detective-is-already-dead-assignment-checklist-code",
+      "description": "Track imaginary classroom assignment completion and hide completed tasks.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "meter",
+          "element": "progress",
+          "max": "5"
+        },
+        {
+          "id": "list",
+          "element": "div"
+        },
+        {
+          "id": "only",
+          "element": "input",
+          "type": "checkbox"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "assignment-checklist/assignment-checklist.js": "be17630eedc1dd3337ce520abcc2f21c97b31b531871fd7625daf6c1dbacfd8b",
+        "assignment-checklist/assignment-checklist.css": "880a5dd045ea9750559af4179055045f8c8fb4fce27a9ad309fc5f5400a1dc59"
+      }
+    },
+    {
+      "slug": "book-loan-desk",
+      "baseName": "detective-is-already-dead-book-loan-desk-code",
+      "description": "Loan fictional books to sample readers and return them with one-copy availability.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "books",
+          "element": "div"
+        },
+        {
+          "id": "book",
+          "element": "select",
+          "options": [
+            {
+              "value": "Silver puzzle"
+            },
+            {
+              "value": "Amber journal"
+            },
+            {
+              "value": "Teal atlas"
+            }
+          ]
+        },
+        {
+          "id": "reader",
+          "element": "select",
+          "options": [
+            {
+              "value": "Reader A"
+            },
+            {
+              "value": "Reader B"
+            },
+            {
+              "value": "Reader C"
+            }
+          ]
+        },
+        {
+          "id": "lend",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "book-loan-desk/book-loan-desk.js": "5ea062b5d8c77518d72f57c4ea60f28d75365be86d2922ed4a7ffb39997c11b2",
+        "book-loan-desk/book-loan-desk.css": "360100254d424b4b3fecd0be0934b1015d9dd6f17c3c9f509f56693ca38197f7"
+      }
+    },
+    {
+      "slug": "book-shelf-order",
+      "baseName": "detective-is-already-dead-book-shelf-order-code",
+      "description": "Reorder imaginary numbered puzzle books along a shelf and undo the last insertion.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "order",
+          "element": "div"
+        },
+        {
+          "id": "item",
+          "element": "select",
+          "options": [
+            {
+              "value": "Amber Folio"
+            },
+            {
+              "value": "Silver Notes"
+            },
+            {
+              "value": "Teal Riddles"
+            },
+            {
+              "value": "Ivory Book"
+            }
+          ]
+        },
+        {
+          "id": "pos",
+          "element": "select",
+          "options": [
+            {
+              "value": "0"
+            },
+            {
+              "value": "1"
+            },
+            {
+              "value": "2"
+            },
+            {
+              "value": "3"
+            }
+          ]
+        },
+        {
+          "id": "move",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "book-shelf-order/book-shelf-order.js": "2af24bbcf6bb8a2bec4bbc9842901a8f09785bc786a8d0b7b92a2bad9540ee5e",
+        "book-shelf-order/book-shelf-order.css": "0e0c3cedea0f37d57f90398399f1c4dcac00701846f39bbb4a780b1ecce94e2f"
+      }
+    },
+    {
+      "slug": "bookmark-ribbon",
+      "baseName": "detective-is-already-dead-bookmark-ribbon-code",
+      "description": "Create numbered bookmarks with customizable ribbon color and optional label, preserving one per page.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "marks",
+          "element": "div"
+        },
+        {
+          "id": "page",
+          "element": "input",
+          "type": "number",
+          "value": "12",
+          "min": "1",
+          "max": "300"
+        },
+        {
+          "id": "label",
+          "element": "input",
+          "value": "First clue",
+          "maxlength": "30"
+        },
+        {
+          "id": "color",
+          "element": "input",
+          "type": "color",
+          "value": "#c08d44"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "bookmark-ribbon/bookmark-ribbon.js": "6805035b437a569571cd9c0c4afb58370580ec46175402816d8797ecfb47b0c4",
+        "bookmark-ribbon/bookmark-ribbon.css": "0e0c3cedea0f37d57f90398399f1c4dcac00701846f39bbb4a780b1ecce94e2f"
+      }
+    },
+    {
+      "slug": "bulletin-layout",
+      "baseName": "detective-is-already-dead-bulletin-layout-code",
+      "description": "Preview a two-column or stacked arrangement of three fictional exhibit announcement cards with selectable spacing.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "board",
+          "element": "div"
+        },
+        {
+          "id": "layout",
+          "element": "select",
+          "options": [
+            {
+              "value": "1"
+            },
+            {
+              "value": "2"
+            },
+            {
+              "value": "3"
+            }
+          ]
+        },
+        {
+          "id": "gap",
+          "element": "input",
+          "type": "range",
+          "value": "8",
+          "min": "3",
+          "max": "16"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "bulletin-layout/bulletin-layout.js": "8cbfadd71216707282405dc0a30f9714ec7ac41ce06edb8d34f5e091736ba35c",
+        "bulletin-layout/bulletin-layout.css": "85acc4a6b45f68b18d4e1957ad2a159836d6df8c26db2daec663dc5ea96664e0"
+      }
+    },
+    {
+      "slug": "cafe-menu",
+      "baseName": "detective-is-already-dead-cafe-menu-code",
+      "description": "Filter fictional café menu cards by category and name; no dietary guidance.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "list",
+          "element": "div"
+        },
+        {
+          "id": "search",
+          "element": "input",
+          "type": "search"
+        },
+        {
+          "id": "group",
+          "element": "select",
+          "options": [
+            {
+              "value": "All"
+            },
+            {
+              "value": "Drink"
+            },
+            {
+              "value": "Pastry"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "cafe-menu/cafe-menu.js": "5b75b3dd1da321e7fb241f0059fd9efa363abfe18ece4f9527dc4ed68f6842ab",
+        "cafe-menu/cafe-menu.css": "360100254d424b4b3fecd0be0934b1015d9dd6f17c3c9f509f56693ca38197f7"
+      }
+    },
+    {
+      "slug": "cafe-ticket-queue",
+      "baseName": "detective-is-already-dead-cafe-ticket-queue-code",
+      "description": "Manage sample order card tickets, promote a priority ticket and undo serving.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "queue",
+          "element": "div"
+        },
+        {
+          "id": "item",
+          "element": "select",
+          "options": [
+            {
+              "value": "Tea"
+            },
+            {
+              "value": "Tart"
+            },
+            {
+              "value": "Cookie"
+            }
+          ]
+        },
+        {
+          "id": "priority",
+          "element": "input",
+          "type": "checkbox"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "serve",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "cafe-ticket-queue/cafe-ticket-queue.js": "b263aadc11e8d047d70c8216a67a0b2f52420e779cacc513f69a5ab94fdf9aa6",
+        "cafe-ticket-queue/cafe-ticket-queue.css": "0e0c3cedea0f37d57f90398399f1c4dcac00701846f39bbb4a780b1ecce94e2f"
+      }
+    },
+    {
+      "slug": "chapter-progress",
+      "baseName": "detective-is-already-dead-chapter-progress-code",
+      "description": "Preview reading progress with chapter count and completed chapters, automatically clamping completion to the available total.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "meter",
+          "element": "progress"
+        },
+        {
+          "id": "percent",
+          "element": "div"
+        },
+        {
+          "id": "total",
+          "element": "input",
+          "type": "number",
+          "value": "12",
+          "min": "1",
+          "max": "100"
+        },
+        {
+          "id": "read",
+          "element": "input",
+          "type": "number",
+          "value": "4",
+          "min": "0",
+          "max": "100"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "chapter-progress/chapter-progress.js": "8c3b044edcaf5d15cc6eee7c57270c1a4a950708096ff2f1989bf7203acbe8e8",
+        "chapter-progress/chapter-progress.css": "0e0c3cedea0f37d57f90398399f1c4dcac00701846f39bbb4a780b1ecce94e2f"
+      }
+    },
+    {
+      "slug": "chart-tally",
+      "baseName": "detective-is-already-dead-chart-tally-code",
+      "description": "Adjust three fictional exhibit token counts and visualize relative totals as proportional bars.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "bars",
+          "element": "div"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "range",
+          "value": "4",
+          "min": "0",
+          "max": "20"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "range",
+          "value": "6",
+          "min": "0",
+          "max": "20"
+        },
+        {
+          "id": "c",
+          "element": "input",
+          "type": "range",
+          "value": "3",
+          "min": "0",
+          "max": "20"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "chart-tally/chart-tally.js": "bcee344a2a4b47cdf3e8621542c58dff4067a2d05f1a103fc9e89e74c1ac6360",
+        "chart-tally/chart-tally.css": "0e0c3cedea0f37d57f90398399f1c4dcac00701846f39bbb4a780b1ecce94e2f"
+      }
+    },
+    {
+      "slug": "class-timetable",
+      "baseName": "detective-is-already-dead-class-timetable-code",
+      "description": "Build a sample school class timetable with independent time windows and duplicate interval rejection.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "sessions",
+          "element": "div"
+        },
+        {
+          "id": "activity",
+          "element": "input",
+          "value": "Literature lesson",
+          "maxlength": "32"
+        },
+        {
+          "id": "start",
+          "element": "input",
+          "type": "time",
+          "value": "15:00"
+        },
+        {
+          "id": "end",
+          "element": "input",
+          "type": "time",
+          "value": "15:30"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "class-timetable/class-timetable.js": "32e8916aa2a11a4f7191a8f73123d5ae42da32e303ea0e2d364470300deace49",
+        "class-timetable/class-timetable.css": "0e0c3cedea0f37d57f90398399f1c4dcac00701846f39bbb4a780b1ecce94e2f"
+      }
+    },
+    {
+      "slug": "club-noticeboard",
+      "baseName": "detective-is-already-dead-club-noticeboard-code",
+      "description": "Compose a fictional club notification on a paper noticeboard, without publishing.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "poster",
+          "element": "div"
+        },
+        {
+          "id": "headline",
+          "element": "h3"
+        },
+        {
+          "id": "subtitle",
+          "element": "p"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "Library Club",
+          "maxlength": "40"
+        },
+        {
+          "id": "sub",
+          "element": "textarea",
+          "maxlength": "100",
+          "value": "Bring a puzzle book."
+        },
+        {
+          "id": "theme",
+          "element": "select",
+          "options": [
+            {
+              "value": "Paper"
+            },
+            {
+              "value": "Teal"
+            },
+            {
+              "value": "Amber"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "club-noticeboard/club-noticeboard.js": "aa1cecb71a6bcde925aef008c0a7175f24fa5e95f2ff5242fdfcad0afe15be0a",
+        "club-noticeboard/club-noticeboard.css": "10bde31dde82b311eac3b7330e6d7cf7bf7b7a3f8c72cb3586e8e288671ce5cf"
+      }
+    },
+    {
+      "slug": "clue-cards",
+      "baseName": "detective-is-already-dead-clue-cards-code",
+      "description": "Reveal three original fictional riddle answers one at a time, select cards, and count revealed answers.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "card",
+          "element": "div"
+        },
+        {
+          "id": "clue",
+          "element": "h3"
+        },
+        {
+          "id": "answer",
+          "element": "p"
+        },
+        {
+          "id": "prev",
+          "element": "button"
+        },
+        {
+          "id": "reveal",
+          "element": "button"
+        },
+        {
+          "id": "next",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "clue-cards/clue-cards.js": "aed320ef176f1d2b1f992d3aa270314090d35b926cb401498a6a25cf552badcc",
+        "clue-cards/clue-cards.css": "0e0c3cedea0f37d57f90398399f1c4dcac00701846f39bbb4a780b1ecce94e2f"
+      }
+    },
+    {
+      "slug": "color-swatch-mixer",
+      "baseName": "detective-is-already-dead-color-swatch-mixer-code",
+      "description": "Preview three user-selected ink swatches and blend a midpoint color between the first two.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "swatches",
+          "element": "div"
+        },
+        {
+          "id": "mix",
+          "element": "div"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "color",
+          "value": "#267e83"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "color",
+          "value": "#c08d44"
+        },
+        {
+          "id": "c",
+          "element": "input",
+          "type": "color",
+          "value": "#cbdcdf"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "color-swatch-mixer/color-swatch-mixer.js": "3622f663ae2cc7b5b1079a031b34858d5fba43d67f2f43e07f1e7b34b58fd536",
+        "color-swatch-mixer/color-swatch-mixer.css": "7ba679ffeada6723bb17c261515a42788dc829353c2ac93e676cd37999a03096"
+      }
+    },
+    {
+      "slug": "color-token-sort",
+      "baseName": "detective-is-already-dead-color-token-sort-code",
+      "description": "Classify six decorative color tokens into warm or cool bins with an on-demand score.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tokens",
+          "element": "div"
+        },
+        {
+          "id": "token",
+          "element": "select",
+          "options": [
+            {
+              "value": "Amber"
+            },
+            {
+              "value": "Teal"
+            },
+            {
+              "value": "Silver"
+            },
+            {
+              "value": "Rose"
+            },
+            {
+              "value": "Blue"
+            },
+            {
+              "value": "Orange"
+            }
+          ]
+        },
+        {
+          "id": "bin",
+          "element": "select",
+          "options": [
+            {
+              "value": "Warm"
+            },
+            {
+              "value": "Cool"
+            }
+          ]
+        },
+        {
+          "id": "sort",
+          "element": "button"
+        },
+        {
+          "id": "check",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "color-token-sort/color-token-sort.js": "a677997650c175eca4efb9a109f597f4f79016533184389e076ed49724bfb370",
+        "color-token-sort/color-token-sort.css": "360100254d424b4b3fecd0be0934b1015d9dd6f17c3c9f509f56693ca38197f7"
+      }
+    },
+    {
+      "slug": "contact-sheet",
+      "baseName": "detective-is-already-dead-contact-sheet-code",
+      "description": "Mark selected fictional photo proof titles and filter remaining images.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "meter",
+          "element": "progress",
+          "max": "6"
+        },
+        {
+          "id": "list",
+          "element": "div"
+        },
+        {
+          "id": "only",
+          "element": "input",
+          "type": "checkbox"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "contact-sheet/contact-sheet.js": "28592b5b1f77bf2aa3069edc5d58b1b50162e731d977f0249ebd7b4febc55a1c",
+        "contact-sheet/contact-sheet.css": "360100254d424b4b3fecd0be0934b1015d9dd6f17c3c9f509f56693ca38197f7"
+      }
+    },
+    {
+      "slug": "desk-placement",
+      "baseName": "detective-is-already-dead-desk-placement-code",
+      "description": "Assign sample student names to six classroom desk positions, moving a previously assigned student rather than duplicating them.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "desks",
+          "element": "div"
+        },
+        {
+          "id": "student",
+          "element": "select",
+          "options": [
+            {
+              "value": "Student A"
+            },
+            {
+              "value": "Student B"
+            },
+            {
+              "value": "Student C"
+            },
+            {
+              "value": "Student D"
+            },
+            {
+              "value": "Empty"
+            }
+          ]
+        },
+        {
+          "id": "desk",
+          "element": "select",
+          "options": [
+            {
+              "value": "0"
+            },
+            {
+              "value": "1"
+            },
+            {
+              "value": "2"
+            },
+            {
+              "value": "3"
+            },
+            {
+              "value": "4"
+            },
+            {
+              "value": "5"
+            }
+          ]
+        },
+        {
+          "id": "assign",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "desk-placement/desk-placement.js": "97e0d54fba4d11f89c41a2b84377138dc49ccd8a4530eb4f1ef066af74b044a7",
+        "desk-placement/desk-placement.css": "39c30e59740b2304d07e0718fc696720e440b719473850c777e8339d52e74085"
+      }
+    },
+    {
+      "slug": "envelope-layout",
+      "baseName": "detective-is-already-dead-envelope-layout-code",
+      "description": "Preview a fictional unposted envelope with recipient label, seal color and front/back display.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "envelope",
+          "element": "div"
+        },
+        {
+          "id": "name-out",
+          "element": "p"
+        },
+        {
+          "id": "seal",
+          "element": "span"
+        },
+        {
+          "id": "name",
+          "element": "input",
+          "value": "Library Club",
+          "maxlength": "32"
+        },
+        {
+          "id": "color",
+          "element": "input",
+          "type": "color",
+          "value": "#c08d44"
+        },
+        {
+          "id": "flip",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "envelope-layout/envelope-layout.js": "bf4b56a45de7320bc71aa8595f7f2e4d379de8028d99edb3affd0f019fe820d8",
+        "envelope-layout/envelope-layout.css": "d852436e8f6ff65a532450c3c4051c98f1d54d61d14fc0d71160421c50f49edd"
+      }
+    },
+    {
+      "slug": "exhibit-poster",
+      "baseName": "detective-is-already-dead-exhibit-poster-code",
+      "description": "Compose an original fictional archive exhibit poster with headline and theme.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "poster",
+          "element": "div"
+        },
+        {
+          "id": "headline",
+          "element": "h3"
+        },
+        {
+          "id": "subtitle",
+          "element": "p"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "Puzzle Folio Exhibition",
+          "maxlength": "40"
+        },
+        {
+          "id": "sub",
+          "element": "textarea",
+          "maxlength": "100",
+          "value": "A quiet collection of paper riddles."
+        },
+        {
+          "id": "theme",
+          "element": "select",
+          "options": [
+            {
+              "value": "Paper"
+            },
+            {
+              "value": "Teal"
+            },
+            {
+              "value": "Amber"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "exhibit-poster/exhibit-poster.js": "aa1cecb71a6bcde925aef008c0a7175f24fa5e95f2ff5242fdfcad0afe15be0a",
+        "exhibit-poster/exhibit-poster.css": "10bde31dde82b311eac3b7330e6d7cf7bf7b7a3f8c72cb3586e8e288671ce5cf"
+      }
+    },
+    {
+      "slug": "exhibit-ticket-counter",
+      "baseName": "detective-is-already-dead-exhibit-ticket-counter-code",
+      "description": "Reserve sample fictional exhibit ticket slots within a fixed capacity and release one at a time. No booking or payment.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "count",
+          "element": "div"
+        },
+        {
+          "id": "meter",
+          "element": "progress",
+          "max": "8"
+        },
+        {
+          "id": "reserve",
+          "element": "button"
+        },
+        {
+          "id": "release",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "exhibit-ticket-counter/exhibit-ticket-counter.js": "d33e7012ec478f857eca7bb33dd736508af15681be12a842b2d4792166a17f15",
+        "exhibit-ticket-counter/exhibit-ticket-counter.css": "880a5dd045ea9750559af4179055045f8c8fb4fce27a9ad309fc5f5400a1dc59"
+      }
+    },
+    {
+      "slug": "export-reading-notes",
+      "baseName": "detective-is-already-dead-export-reading-notes-code",
+      "description": "Collect dated sample reading notes, search independently and download the complete fictional archive.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "list",
+          "element": "div"
+        },
+        {
+          "id": "date",
+          "element": "input",
+          "type": "date",
+          "value": "2026-12-24"
+        },
+        {
+          "id": "note",
+          "element": "textarea",
+          "maxlength": "150",
+          "value": "Puzzle notebook reflection"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "search",
+          "element": "input",
+          "type": "search"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "export-reading-notes/export-reading-notes.js": "d5e1f5ef6e070dad000428d0e1ac1933b7e87b03e32de1dde3eb658429cb7b21",
+        "export-reading-notes/export-reading-notes.css": "880a5dd045ea9750559af4179055045f8c8fb4fce27a9ad309fc5f5400a1dc59"
+      }
+    },
+    {
+      "slug": "folio-checklist",
+      "baseName": "detective-is-already-dead-folio-checklist-code",
+      "description": "Check off a fictional archive book assembly checklist and filter remaining paper tasks.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "meter",
+          "element": "progress",
+          "max": "6"
+        },
+        {
+          "id": "list",
+          "element": "div"
+        },
+        {
+          "id": "only",
+          "element": "input",
+          "type": "checkbox"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "folio-checklist/folio-checklist.js": "0d5f5afd9d196fa17737603fc2431f233d9a91a4642e3bc2e324b066a106801c",
+        "folio-checklist/folio-checklist.css": "360100254d424b4b3fecd0be0934b1015d9dd6f17c3c9f509f56693ca38197f7"
+      }
+    },
+    {
+      "slug": "folio-index",
+      "baseName": "detective-is-already-dead-folio-index-code",
+      "description": "Search fictional puzzle folios by category and reference.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "list",
+          "element": "div"
+        },
+        {
+          "id": "search",
+          "element": "input",
+          "type": "search"
+        },
+        {
+          "id": "group",
+          "element": "select",
+          "options": [
+            {
+              "value": "All"
+            },
+            {
+              "value": "Colors"
+            },
+            {
+              "value": "Shapes"
+            },
+            {
+              "value": "Numbers"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "folio-index/folio-index.js": "197e83a4dd870d28908b84fd7a99b0335d7679c85684fea507d82ffa686cbc99",
+        "folio-index/folio-index.css": "880a5dd045ea9750559af4179055045f8c8fb4fce27a9ad309fc5f5400a1dc59"
+      }
+    },
+    {
+      "slug": "folio-match",
+      "baseName": "detective-is-already-dead-folio-match-code",
+      "description": "Match four fictional folio labels to colored bindings; each binding can be used once.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "matches",
+          "element": "div"
+        },
+        {
+          "id": "label",
+          "element": "select",
+          "options": [
+            {
+              "value": "Moon"
+            },
+            {
+              "value": "Garden"
+            },
+            {
+              "value": "Tea"
+            },
+            {
+              "value": "Cloud"
+            }
+          ]
+        },
+        {
+          "id": "binding",
+          "element": "select",
+          "options": [
+            {
+              "value": "Silver"
+            },
+            {
+              "value": "Teal"
+            },
+            {
+              "value": "Amber"
+            },
+            {
+              "value": "Ivory"
+            }
+          ]
+        },
+        {
+          "id": "match",
+          "element": "button"
+        },
+        {
+          "id": "check",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "folio-match/folio-match.js": "d83b86fbdf437ead2c1ddf7fabe62142d67c481fc3d1b44e310a634a518b4ef7",
+        "folio-match/folio-match.css": "0e0c3cedea0f37d57f90398399f1c4dcac00701846f39bbb4a780b1ecce94e2f"
+      }
+    },
+    {
+      "slug": "geometric-pattern",
+      "baseName": "detective-is-already-dead-geometric-pattern-code",
+      "description": "Generate an original geometrical motif of alternating rotated diamonds with a size and color control.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "pattern",
+          "element": "svg",
+          "viewbox": "0 0 300 180",
+          "aria-label": "Geometric paper pattern"
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "range",
+          "value": "5",
+          "min": "3",
+          "max": "10"
+        },
+        {
+          "id": "color",
+          "element": "input",
+          "type": "color",
+          "value": "#267e83"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "geometric-pattern/geometric-pattern.js": "599abb01c7c9f7b2b32b9061ac5db322f9cd99bd96494af19e0ab799fb3b9b30",
+        "geometric-pattern/geometric-pattern.css": "0e0c3cedea0f37d57f90398399f1c4dcac00701846f39bbb4a780b1ecce94e2f"
+      }
+    },
+    {
+      "slug": "ink-stamp",
+      "baseName": "detective-is-already-dead-ink-stamp-code",
+      "description": "Preview a fictional archive stamp with original monogram, shape and ink color.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "stamp",
+          "element": "svg",
+          "viewbox": "0 0 230 160",
+          "aria-label": "Decorative stamp"
+        },
+        {
+          "id": "text",
+          "element": "input",
+          "value": "FOL",
+          "maxlength": "5"
+        },
+        {
+          "id": "shape",
+          "element": "select",
+          "options": [
+            {
+              "value": "Circle"
+            },
+            {
+              "value": "Square"
+            }
+          ]
+        },
+        {
+          "id": "color",
+          "element": "input",
+          "type": "color",
+          "value": "#236d73"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "ink-stamp/ink-stamp.js": "180bfdca6d173659ccc39e26bbdd60953f81dcc288fe8ed6fbde09c73a4f017d",
+        "ink-stamp/ink-stamp.css": "360100254d424b4b3fecd0be0934b1015d9dd6f17c3c9f509f56693ca38197f7"
+      }
+    },
+    {
+      "slug": "label-typography",
+      "baseName": "detective-is-already-dead-label-typography-code",
+      "description": "Preview a printable library label with live typography, alignment and size.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "label",
+          "element": "div"
+        },
+        {
+          "id": "text",
+          "element": "input",
+          "value": "Folio No. 7",
+          "maxlength": "30"
+        },
+        {
+          "id": "size",
+          "element": "input",
+          "type": "range",
+          "value": "24",
+          "min": "14",
+          "max": "36"
+        },
+        {
+          "id": "align",
+          "element": "select",
+          "options": [
+            {
+              "value": "left"
+            },
+            {
+              "value": "center"
+            },
+            {
+              "value": "right"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "label-typography/label-typography.js": "04e94ad6b05b73b43d8cf0b324f5fb5bfeecb35d4b4ebbcd47f66768ed40e057",
+        "label-typography/label-typography.css": "e517a193b692501a8ade8e46b9a9e4fed6f72221778925fcdc77997fe4029411"
+      }
+    },
+    {
+      "slug": "ledger-sort",
+      "baseName": "detective-is-already-dead-ledger-sort-code",
+      "description": "Sort fictional ledger records by title, number or count, optionally reversing direction.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "ledger",
+          "element": "div"
+        },
+        {
+          "id": "sort",
+          "element": "select",
+          "options": [
+            {
+              "value": "0"
+            },
+            {
+              "value": "1"
+            },
+            {
+              "value": "2"
+            }
+          ]
+        },
+        {
+          "id": "reverse",
+          "element": "input",
+          "type": "checkbox"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "ledger-sort/ledger-sort.js": "cdf20dc96dd14f9da5935da7e7b58af710da1ce933e4c94d4efa41c911719716",
+        "ledger-sort/ledger-sort.css": "360100254d424b4b3fecd0be0934b1015d9dd6f17c3c9f509f56693ca38197f7"
+      }
+    },
+    {
+      "slug": "library-club-roster",
+      "baseName": "detective-is-already-dead-library-club-roster-code",
+      "description": "Allocate unique fictional club roles and display a roster with removable assignments.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "roster",
+          "element": "div"
+        },
+        {
+          "id": "person",
+          "element": "select",
+          "options": [
+            {
+              "value": "Member A"
+            },
+            {
+              "value": "Member B"
+            },
+            {
+              "value": "Member C"
+            },
+            {
+              "value": "Member D"
+            }
+          ]
+        },
+        {
+          "id": "role",
+          "element": "select",
+          "options": [
+            {
+              "value": "Folio editor"
+            },
+            {
+              "value": "Reader"
+            },
+            {
+              "value": "Poster designer"
+            },
+            {
+              "value": "Book arranger"
+            }
+          ]
+        },
+        {
+          "id": "assign",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "library-club-roster/library-club-roster.js": "61053536b0cffd488651fd2b516de66ead76cdf08cea6e331454d19bfaa28cb4",
+        "library-club-roster/library-club-roster.css": "360100254d424b4b3fecd0be0934b1015d9dd6f17c3c9f509f56693ca38197f7"
+      }
+    },
+    {
+      "slug": "library-memory",
+      "baseName": "detective-is-already-dead-library-memory-code",
+      "description": "Match four pairs of decorative fictional archive motifs with attempt count and reset.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "cards",
+          "element": "div"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "library-memory/library-memory.js": "0f26d94466734067b0c567da6e9fc04405f31a7c398b7fc309f769d5b38e8ad3",
+        "library-memory/library-memory.css": "ce1e5bd345265da4a4f246a56e9d951d681c7f3e7bab0a3363ee5f9ca3aaa33f"
+      }
+    },
+    {
+      "slug": "logic-grid",
+      "baseName": "detective-is-already-dead-logic-grid-code",
+      "description": "Mark a three-by-three fictional puzzle grid with unknown, yes and no symbols; reset all assumptions.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "grid",
+          "element": "div"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "logic-grid/logic-grid.js": "6beeee841cf2dd35ef09b8eaece1514f1d06e39b20ed68898e313b90f57b9140",
+        "logic-grid/logic-grid.css": "ec908120195ea81508533606b349a1007bdcd091fa9f3e3beb3b774930431148"
+      }
+    },
+    {
+      "slug": "missing-symbol",
+      "baseName": "detective-is-already-dead-missing-symbol-code",
+      "description": "Solve an original repeating symbol puzzle with immediate correctness feedback and a second sequence.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "sequence",
+          "element": "div"
+        },
+        {
+          "id": "answer",
+          "element": "select",
+          "options": [
+            {
+              "value": "Circle"
+            },
+            {
+              "value": "Square"
+            },
+            {
+              "value": "Triangle"
+            }
+          ]
+        },
+        {
+          "id": "check",
+          "element": "button"
+        },
+        {
+          "id": "next",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "missing-symbol/missing-symbol.js": "284d7654189f7583213ffb28f5a66037f667799dc61aec93c9b50e3ca073c487",
+        "missing-symbol/missing-symbol.css": "360100254d424b4b3fecd0be0934b1015d9dd6f17c3c9f509f56693ca38197f7"
+      }
+    },
+    {
+      "slug": "museum-sign",
+      "baseName": "detective-is-already-dead-museum-sign-code",
+      "description": "Preview a fictional museum exhibit sign with room label and descriptive line.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "poster",
+          "element": "div"
+        },
+        {
+          "id": "headline",
+          "element": "h3"
+        },
+        {
+          "id": "subtitle",
+          "element": "p"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "Paper Gallery",
+          "maxlength": "40"
+        },
+        {
+          "id": "sub",
+          "element": "textarea",
+          "maxlength": "100",
+          "value": "Room A · Archive folios"
+        },
+        {
+          "id": "theme",
+          "element": "select",
+          "options": [
+            {
+              "value": "Paper"
+            },
+            {
+              "value": "Teal"
+            },
+            {
+              "value": "Amber"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "museum-sign/museum-sign.js": "aa1cecb71a6bcde925aef008c0a7175f24fa5e95f2ff5242fdfcad0afe15be0a",
+        "museum-sign/museum-sign.css": "10bde31dde82b311eac3b7330e6d7cf7bf7b7a3f8c72cb3586e8e288671ce5cf"
+      }
+    },
+    {
+      "slug": "notebook-cover",
+      "baseName": "detective-is-already-dead-notebook-cover-code",
+      "description": "Design an original notebook cover with title, spine color and paper motif.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "cover",
+          "element": "div"
+        },
+        {
+          "id": "title-out",
+          "element": "h3"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "Puzzle Notes",
+          "maxlength": "32"
+        },
+        {
+          "id": "spine",
+          "element": "input",
+          "type": "color",
+          "value": "#236d73"
+        },
+        {
+          "id": "motif",
+          "element": "select",
+          "options": [
+            {
+              "value": "Plain"
+            },
+            {
+              "value": "Dots"
+            },
+            {
+              "value": "Grid"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "notebook-cover/notebook-cover.js": "0cd71603b69ee6cebbcfdad10895cb9a02895fb2582b4123feba2625cdaf43f4",
+        "notebook-cover/notebook-cover.css": "0e2ccddf66fb43e4d7dddd9ac81790f2a434283098070dfa06ed29883316ceed"
+      }
+    },
+    {
+      "slug": "packaging-slots",
+      "baseName": "detective-is-already-dead-packaging-slots-code",
+      "description": "Calculate imaginary paper packaging capacity and spare slots for photo tokens.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "boxes",
+          "element": "div"
+        },
+        {
+          "id": "spare",
+          "element": "div"
+        },
+        {
+          "id": "tokens",
+          "element": "input",
+          "type": "number",
+          "value": "14",
+          "min": "0",
+          "max": "100"
+        },
+        {
+          "id": "slots",
+          "element": "input",
+          "type": "number",
+          "value": "5",
+          "min": "1",
+          "max": "12"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "packaging-slots/packaging-slots.js": "900608285e33e2fa4f5edebbbab0ae3f110f90a8d227168d82198bca85b379c0",
+        "packaging-slots/packaging-slots.css": "0e0c3cedea0f37d57f90398399f1c4dcac00701846f39bbb4a780b1ecce94e2f"
+      }
+    },
+    {
+      "slug": "paper-bunting",
+      "baseName": "detective-is-already-dead-paper-bunting-code",
+      "description": "Draw original decorative paper pennants with alternating colors and adjustable count.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "bunting",
+          "element": "svg",
+          "viewbox": "0 0 300 140",
+          "aria-label": "Decorative bunting"
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "range",
+          "value": "6",
+          "min": "3",
+          "max": "12"
+        },
+        {
+          "id": "color",
+          "element": "input",
+          "type": "color",
+          "value": "#c08d44"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "paper-bunting/paper-bunting.js": "9812443219e56edd7730dac5f7ebd6f1059e45c1b64f35bcbe403accc6c05a6b",
+        "paper-bunting/paper-bunting.css": "0e0c3cedea0f37d57f90398399f1c4dcac00701846f39bbb4a780b1ecce94e2f"
+      }
+    },
+    {
+      "slug": "paper-panel-order",
+      "baseName": "detective-is-already-dead-paper-panel-order-code",
+      "description": "Arrange four original labeled paper illustration panels in reading order and undo edits.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "order",
+          "element": "div"
+        },
+        {
+          "id": "item",
+          "element": "select",
+          "options": [
+            {
+              "value": "Window"
+            },
+            {
+              "value": "Garden"
+            },
+            {
+              "value": "Cafe"
+            },
+            {
+              "value": "Folio"
+            }
+          ]
+        },
+        {
+          "id": "pos",
+          "element": "select",
+          "options": [
+            {
+              "value": "0"
+            },
+            {
+              "value": "1"
+            },
+            {
+              "value": "2"
+            },
+            {
+              "value": "3"
+            }
+          ]
+        },
+        {
+          "id": "move",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "paper-panel-order/paper-panel-order.js": "a7fc39c9bda1d9c6352cd6c265a476e93f048a59c22fba90e13240a5f3161b14",
+        "paper-panel-order/paper-panel-order.css": "880a5dd045ea9750559af4179055045f8c8fb4fce27a9ad309fc5f5400a1dc59"
+      }
+    },
+    {
+      "slug": "paper-ribbon",
+      "baseName": "detective-is-already-dead-paper-ribbon-code",
+      "description": "Design a decorative ribbon with adjustable width, pattern and color for a paper folio.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "ribbon",
+          "element": "div"
+        },
+        {
+          "id": "width",
+          "element": "input",
+          "type": "range",
+          "value": "35",
+          "min": "10",
+          "max": "80"
+        },
+        {
+          "id": "color",
+          "element": "input",
+          "type": "color",
+          "value": "#c08d44"
+        },
+        {
+          "id": "pattern",
+          "element": "select",
+          "options": [
+            {
+              "value": "Solid"
+            },
+            {
+              "value": "Stripe"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "paper-ribbon/paper-ribbon.js": "0b3db8d39a9808cddbff04916da86ca9746341544588d245f28369da6f70b5b2",
+        "paper-ribbon/paper-ribbon.css": "b71de1d9f1715954e46aeb08cf5ee08fe1916ae084f946bb101dc45a82381da1"
+      }
+    },
+    {
+      "slug": "puzzle-calendar",
+      "baseName": "detective-is-already-dead-puzzle-calendar-code",
+      "description": "Schedule fictional puzzle-book sessions, rejecting overlapping entries.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "sessions",
+          "element": "div"
+        },
+        {
+          "id": "activity",
+          "element": "input",
+          "value": "Logic puzzle",
+          "maxlength": "32"
+        },
+        {
+          "id": "start",
+          "element": "input",
+          "type": "time",
+          "value": "15:00"
+        },
+        {
+          "id": "end",
+          "element": "input",
+          "type": "time",
+          "value": "15:30"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "puzzle-calendar/puzzle-calendar.js": "32e8916aa2a11a4f7191a8f73123d5ae42da32e303ea0e2d364470300deace49",
+        "puzzle-calendar/puzzle-calendar.css": "360100254d424b4b3fecd0be0934b1015d9dd6f17c3c9f509f56693ca38197f7"
+      }
+    },
+    {
+      "slug": "reading-journal",
+      "baseName": "detective-is-already-dead-reading-journal-code",
+      "description": "Log dated fictional reading impressions and export entries locally.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "list",
+          "element": "div"
+        },
+        {
+          "id": "date",
+          "element": "input",
+          "type": "date",
+          "value": "2026-12-24"
+        },
+        {
+          "id": "note",
+          "element": "textarea",
+          "maxlength": "150",
+          "value": "Silver folio notes"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "search",
+          "element": "input",
+          "type": "search"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "reading-journal/reading-journal.js": "506c11cbac03029124195b501876356cee49d3f822bd02638b8cabe3bd32331c",
+        "reading-journal/reading-journal.css": "880a5dd045ea9750559af4179055045f8c8fb4fce27a9ad309fc5f5400a1dc59"
+      }
+    },
+    {
+      "slug": "reading-list",
+      "baseName": "detective-is-already-dead-reading-list-code",
+      "description": "Track completion of fictional reading selections and filter remaining titles.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "meter",
+          "element": "progress",
+          "max": "5"
+        },
+        {
+          "id": "list",
+          "element": "div"
+        },
+        {
+          "id": "only",
+          "element": "input",
+          "type": "checkbox"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "reading-list/reading-list.js": "918792a397d48c55ecaca1b12f2458d1b47f8a782c4eb362cc93d18efb0de7c2",
+        "reading-list/reading-list.css": "880a5dd045ea9750559af4179055045f8c8fb4fce27a9ad309fc5f5400a1dc59"
+      }
+    },
+    {
+      "slug": "record-filter",
+      "baseName": "detective-is-already-dead-record-filter-code",
+      "description": "Filter sample archive entries by category and text.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "list",
+          "element": "div"
+        },
+        {
+          "id": "search",
+          "element": "input",
+          "type": "search"
+        },
+        {
+          "id": "group",
+          "element": "select",
+          "options": [
+            {
+              "value": "All"
+            },
+            {
+              "value": "Paper"
+            },
+            {
+              "value": "Cafe"
+            },
+            {
+              "value": "Puzzle"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "record-filter/record-filter.js": "3084363b25f52eb76e8d7085289dbdb46f399940981da9546f7a08359c8a9287",
+        "record-filter/record-filter.css": "360100254d424b4b3fecd0be0934b1015d9dd6f17c3c9f509f56693ca38197f7"
+      }
+    },
+    {
+      "slug": "sequence-cards",
+      "baseName": "detective-is-already-dead-sequence-cards-code",
+      "description": "Build a local ordered sequence of distinct symbolic cards, delete and export the sequence.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "sequence",
+          "element": "div"
+        },
+        {
+          "id": "card",
+          "element": "select",
+          "options": [
+            {
+              "value": "Amber"
+            },
+            {
+              "value": "Teal"
+            },
+            {
+              "value": "Silver"
+            },
+            {
+              "value": "Ivory"
+            }
+          ]
+        },
+        {
+          "id": "append",
+          "element": "button"
+        },
+        {
+          "id": "remove",
+          "element": "button"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "sequence-cards/sequence-cards.js": "f2ae52bfdb23d77cd4b2783cea6827c30209b5e2ad5538412f9b8e79e4c51d25",
+        "sequence-cards/sequence-cards.css": "0e0c3cedea0f37d57f90398399f1c4dcac00701846f39bbb4a780b1ecce94e2f"
+      }
+    },
+    {
+      "slug": "shelf-label-generator",
+      "baseName": "detective-is-already-dead-shelf-label-generator-code",
+      "description": "Generate a range of sequential paper shelf labels with custom prefix and starting number.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "labels",
+          "element": "div"
+        },
+        {
+          "id": "prefix",
+          "element": "input",
+          "value": "LIB",
+          "maxlength": "10"
+        },
+        {
+          "id": "start",
+          "element": "input",
+          "type": "number",
+          "value": "21",
+          "min": "1",
+          "max": "999"
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "number",
+          "value": "4",
+          "min": "1",
+          "max": "12"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "shelf-label-generator/shelf-label-generator.js": "3924d37d2bc226bd68d558060f88f85eadc24638a3c7a760d10781f2529760d2",
+        "shelf-label-generator/shelf-label-generator.css": "7e28dc6aaae5c925f0b14522fa0b9bbb9dc502f33c47592ada3da261fdb87116"
+      }
+    },
+    {
+      "slug": "stationery-stock",
+      "baseName": "detective-is-already-dead-stationery-stock-code",
+      "description": "Track fictional classroom stationery stock and local reservations within item limits.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "stock",
+          "element": "div"
+        },
+        {
+          "id": "item",
+          "element": "select",
+          "options": [
+            {
+              "value": "Folio"
+            },
+            {
+              "value": "Ribbon"
+            },
+            {
+              "value": "Card"
+            }
+          ]
+        },
+        {
+          "id": "reserve",
+          "element": "button"
+        },
+        {
+          "id": "return",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "stationery-stock/stationery-stock.js": "c3886d51697168ee98635875469d9e183ca8f133207c484d68fc2b596c7c73d7",
+        "stationery-stock/stationery-stock.css": "360100254d424b4b3fecd0be0934b1015d9dd6f17c3c9f509f56693ca38197f7"
+      }
+    },
+    {
+      "slug": "tea-tray-layout",
+      "baseName": "detective-is-already-dead-tea-tray-layout-code",
+      "description": "Place decorative cup markers on six fictional tray positions and track total occupied tiles.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tray",
+          "element": "div"
+        },
+        {
+          "id": "marker",
+          "element": "select",
+          "options": [
+            {
+              "value": "1"
+            },
+            {
+              "value": "2"
+            },
+            {
+              "value": "0"
+            }
+          ]
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "tea-tray-layout/tea-tray-layout.js": "8474448c25a97dd0ae9c622fcf424879506809b339055805bbebbe76f6e777f5",
+        "tea-tray-layout/tea-tray-layout.css": "e2e9ea88010bb9b613e27ef6017e9d89e6fe3522480b8f5d59886e28056c1998"
+      }
+    },
+    {
+      "slug": "tile-mosaic",
+      "baseName": "detective-is-already-dead-tile-mosaic-code",
+      "description": "Draw a 4×4 decorative mosaic with mirrored columns and undo.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tiles",
+          "element": "div"
+        },
+        {
+          "id": "tile",
+          "element": "select",
+          "options": [
+            {
+              "value": "1"
+            },
+            {
+              "value": "2"
+            },
+            {
+              "value": "0"
+            }
+          ]
+        },
+        {
+          "id": "mirror",
+          "element": "input",
+          "type": "checkbox",
+          "checked": true
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "tile-mosaic/tile-mosaic.js": "d6d5648fbd88dc62644cf062a58dc62ae306d180112100ff37dccf53815d0042",
+        "tile-mosaic/tile-mosaic.css": "18b4502d6e1369b625da83f0f874b71dbe3cdcaa916593bca70701df681a0a2f"
+      }
+    },
+    {
+      "slug": "timestamp-journal",
+      "baseName": "detective-is-already-dead-timestamp-journal-code",
+      "description": "Save dated fictional archive journal records, sort and export them locally.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "list",
+          "element": "div"
+        },
+        {
+          "id": "date",
+          "element": "input",
+          "type": "date",
+          "value": "2026-12-24"
+        },
+        {
+          "id": "note",
+          "element": "textarea",
+          "maxlength": "150",
+          "value": "Teal folio catalogued"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "search",
+          "element": "input",
+          "type": "search"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "timestamp-journal/timestamp-journal.js": "df9009564948d627cb8e172f8bcb0210246c96cf9f2e6ad235118b2dad21021b",
+        "timestamp-journal/timestamp-journal.css": "880a5dd045ea9750559af4179055045f8c8fb4fce27a9ad309fc5f5400a1dc59"
+      }
+    },
+    {
+      "slug": "token-receipt",
+      "baseName": "detective-is-already-dead-token-receipt-code",
+      "description": "Build a fictional token receipt with count adjustment and downloadable line totals. No payment.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "items",
+          "element": "div"
+        },
+        {
+          "id": "total",
+          "element": "div"
+        },
+        {
+          "id": "item",
+          "element": "select",
+          "options": [
+            {
+              "value": "Tea"
+            },
+            {
+              "value": "Tart"
+            },
+            {
+              "value": "Cookie"
+            }
+          ]
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "token-receipt/token-receipt.js": "4f9d0e0bbd035cf2bb4e36c2617e722c938e688e4fad2d2e780ef17bc4cc9c5c",
+        "token-receipt/token-receipt.css": "880a5dd045ea9750559af4179055045f8c8fb4fce27a9ad309fc5f5400a1dc59"
+      }
+    }
+  ],
+  "documentationDefaultPolicy": "Host DOM contracts preserve native elements, IDs and option domains. Generated docs use neutral fictional Reader, Student and Member options for three generic DOM controls; original source HTML and fixtures excluded. Original JS/CSS stay exact. No HTML, artwork, audio or named franchise data are distributed."
+}
