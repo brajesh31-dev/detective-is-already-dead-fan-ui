@@ -16,7 +16,7 @@ Review [Package inventory](PACKAGES.md): 51 generic JS/CSS controls plus umbrell
 | Original static | contracts, local links, manifest guards, 58 controls / 59 source art hashes |
 | Original browser | 177 source responsive cases and 58 iframe examples defined |
 | Historical local archive | 59 illustrated private-source installs; historical 59 neutral -code archives separate |
-| Strict offline archive | exact 52 candidates per destination/scope, 156 if all built; allowlist, byte/hash/export identity, clean explicit offline install |
+| Strict offline archive | exact 52 candidates per destination/scope, 156 independently verified; allowlist, byte/hash/export identity, clean explicit offline install |
 | Strict installed browser | real native model verification for 51 eligible controls in individual and umbrella forms; response paths and exact bytes, not source fallback |
 | Pages | exact main SHA successful verify/deploy and live route/source asset observations |
 | Security | exact observed static and hosted checks, locked dependency advisory result and unverified restrictions |
