@@ -25,6 +25,10 @@ Total must be 1–100, read 0–100, both integers; invalid values show INVALID 
 
 The visible live model and status regions are `#meter`, `#percent`, `#summary`, `#status`. Where the JS writes explicit validation feedback, inspect `#status`; the summary is a separate model value. A visually unchanged model after a rejected operation is expected when the validation intentionally leaves state untouched. Use the visible reset, clear or undo controls only if they exist in the table; otherwise reload the page.
 
+### Clarify the native state boundary
+
+Both total/read must be integers, total 1–100 and read 0–100 (blank read coerces zero). Valid display clamps read to total without modifying the actual editable read field. Invalid sets summary INVALID and percent em dash but leaves meter at its prior valid value; do not interpret stale meter as valid.
+
 ## Local state and exports
 
 draw reads two numeric inputs, clamps the calculated read value to total and updates the progress element and text. No timers or reading data.
@@ -35,10 +39,14 @@ All current session values are in browser memory. Do not assume data persists ac
 
 Tab proceeds through native input and button controls in document order. Activate buttons with Enter/Space; use native arrow keys for select/range input and normal text editing for other fields. Dynamic model elements are exposed as named controls where the implementation creates buttons. The verified scenario runs at 930, 390 and 320 CSS-pixel widths; the 320-pixel run requests reduced motion. That is evidence of tested interactions, not formal assistive-technology conformance. If focus moves after a redraw, Tab back to the next visible control.
 
+### Control-specific keyboard review
+
+Read native number fields and text percent; meter is supplementary and potentially stale when summary invalid. Verify 930, 390 and 320 CSS-pixel layouts, visible focus, text output and reduced motion, including redraws. These checks are review criteria, not new hosted evidence.
+
 ## Customize and troubleshoot
 
 If changing bounds, align HTML limits and JS validation; if you want the input value itself clamped, explicitly update it and add a corresponding test.
 
-If the original art is blank, verify the adjacent assets folder and relative path; do not silently fetch external assets. If a control has no visible effect, return to the defaults and repeat the documented flow, inspect the summary/status, and run the targeted scenario from the umbrella checkout. If installed through an offline tarball, verify that HTML, JS, CSS, assets and the manifest were present after installation.
+If the original art is blank, verify the adjacent assets folder and relative path; do not silently fetch external assets. If a control has no visible effect, return to the defaults and repeat the documented flow, inspect the summary/status, and run the targeted scenario from the umbrella checkout. If installed through the illustrated local source tarball, verify its HTML, JS, CSS, assets and manifest. The new strict code-only candidate (where eligible) deliberately omits HTML, art and examples; supply compatible authorized markup. Historical v0.1.0 artifacts are unchanged.
 
 See [API.md](API.md) for developer/testing details.
