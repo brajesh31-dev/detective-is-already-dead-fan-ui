@@ -25,6 +25,10 @@ Search is trimmed, case-insensitive, and matches the joined row text; the catego
 
 The visible live model and status regions are `#list`, `#summary`, `#status`. Where the JS writes explicit validation feedback, inspect `#status`; the summary is a separate model value. A visually unchanged model after a rejected operation is expected when the validation intentionally leaves state untouched. Use the visible reset, clear or undo controls only if they exist in the table; otherwise reload the page.
 
+### Clarify the native state boundary
+
+Search lowercases and trims then matches joined title/code and category, not title only. Group and search combine with AND. All leaves search untouched; fixed four records preserve array order. Zero matches valid.
+
 ## Local state and exports
 
 data is a fixed array of row tuples, with group in the second field. Search and group values are read on each draw, giving deterministic filter intersections.
@@ -35,10 +39,14 @@ All current session values are in browser memory. Do not assume data persists ac
 
 Tab proceeds through native input and button controls in document order. Activate buttons with Enter/Space; use native arrow keys for select/range input and normal text editing for other fields. Dynamic model elements are exposed as named controls where the implementation creates buttons. The verified scenario runs at 930, 390 and 320 CSS-pixel widths; the 320-pixel run requests reduced motion. That is evidence of tested interactions, not formal assistive-technology conformance. If focus moves after a redraw, Tab back to the next visible control.
 
+### Control-specific keyboard review
+
+Native select and search with textual match count; result cards are not links or external lookup. Verify 930, 390 and 320 CSS-pixel layouts, visible focus, text output and reduced motion, including redraws. These checks are review criteria, not new hosted evidence.
+
 ## Customize and troubleshoot
 
 Modify data and select options together; keep each row's second entry equal to one category label. Use text-only values rather than markup or personal information.
 
-If the original art is blank, verify the adjacent assets folder and relative path; do not silently fetch external assets. If a control has no visible effect, return to the defaults and repeat the documented flow, inspect the summary/status, and run the targeted scenario from the umbrella checkout. If installed through an offline tarball, verify that HTML, JS, CSS, assets and the manifest were present after installation.
+If the original art is blank, verify the adjacent assets folder and relative path; do not silently fetch external assets. If a control has no visible effect, return to the defaults and repeat the documented flow, inspect the summary/status, and run the targeted scenario from the umbrella checkout. If installed through the illustrated local source tarball, verify its HTML, JS, CSS, assets and manifest. The new strict code-only candidate (where eligible) deliberately omits HTML, art and examples; supply compatible authorized markup. Historical v0.1.0 artifacts are unchanged.
 
 See [API.md](API.md) for developer/testing details.
