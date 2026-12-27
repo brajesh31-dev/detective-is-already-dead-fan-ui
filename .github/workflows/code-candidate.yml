@@ -1,4 +1,4 @@
-name: Dry-run code-only GitHub Packages candidate
+name: Dry-run original-code GitHub Packages candidate
 on:
   workflow_dispatch:
 permissions:
@@ -15,5 +15,7 @@ jobs:
         run: |
           node tools/verify-security.cjs
           node tools/verify-doc-links.cjs
-      - name: Pack and install all code-only candidates offline
-        run: bash tools/verify-code-release.sh
+      - name: Verify strict original-code candidates offline
+        run: |
+          node tools/build-detective-code-packages.mjs --source . --output "$RUNNER_TEMP/detective-dry-run"
+          node tools/verify-detective-code-packages.mjs --source . --output "$RUNNER_TEMP/detective-dry-run"
