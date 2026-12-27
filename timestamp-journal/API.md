@@ -29,6 +29,14 @@ The visible selectors documented by [component.json](component.json) are `#list`
 | `#search` | Search entries | input | search | native action |
 | `#export` | Export entries | button | button | native action |
 
+## Source-specific edge behavior
+
+Native date and trimmed nonempty note stored locally, sorted by ISO date; no automatic timestamp or clock time. Save clears note, retains date/search. Search matches note lowercase literal, not date. Duplicate records allowed, removal by object identity, export all entries even hidden by filter. Status can stay after valid Save. No actual export generated.
+
+Native controls and named Remove rows, rebuilt without explicit focus recovery. Summary visible/total; Export disabled only on empty dataset. Avoid private entries or real timestamp surveillance.
+
+[Source-only selector types](types/component.d.ts) describe compile-time IDs; no constructor, globally mutable model, or runtime export. No new type declarations are included in strict v0.1.1.
+
 ## Scenario and expected state
 
 Save Teal folio catalogued. Search nonexistent, summary 0/1 ENTRIES. Export entries includes the saved note despite the filter.
@@ -54,10 +62,10 @@ Run the actual scenario from the repository root after installing the pinned bro
 TEST_ONLY=timestamp-journal node tools/test-components.cjs
 ```
 
-The harness uses `PLAYWRIGHT_MODULE` if provided, launches the installed Chromium shell, verifies art decoding, no page errors, no horizontal overflow at all three target widths, and invokes the component scenario. The same scenarios are run against staged code-only neutral placeholders via `COMPONENT_ROOT`. An example page can be tested independently in the embedding suite.
+The harness uses `PLAYWRIGHT_MODULE` if provided, launches the installed Chromium shell, verifies art decoding, no page errors, no horizontal overflow at all three target widths, and invokes the component scenario. The historical v0.1.0 neutral-placeholder/HTML edition has its own `COMPONENT_ROOT` test path. The proposed strict v0.1.1 archives are separately reviewed with a compatible host; no new artifact verification is asserted by these source docs. An example page can be tested independently in the embedding suite.
 
 ## Change safely
 
 Change sample note, date defaults or export filename and update tests. Do not store real investigation logs or personal data.
 
-When changing controls, update the manifest, usage and API reference as well as the executable scenario, with one genuinely changed file per commit. Actual original art is not covered by the code-only MIT grant; preserve the rights note or use the generated neutral code-only placeholders. No remote service, storage or real investigation functionality is introduced.
+When changing controls, update the manifest, usage and API reference as well as the executable scenario, with one genuinely changed file per commit. Actual original art is not covered by the code-only MIT grant; preserve the rights notice and distinguish source images from the separately reviewed strict code-only distribution. No remote service, storage or real investigation functionality is introduced.
