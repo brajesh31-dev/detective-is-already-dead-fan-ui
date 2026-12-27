@@ -28,6 +28,14 @@ The visible selectors documented by [component.json](component.json) are `#order
 | `#move` | Move item | button | button | native action |
 | `#undo` | Undo move | button | button | native action |
 
+## Runtime-native state and host integration
+
+Visible positions 1–4 correspond to values 0–3. Move removes the selected book then inserts it at the chosen position; every Move snapshots state, even a no-op move to its existing position. Undo restores the most recent snapshot; count remains four and order is shown in rows.
+
+Native selects and Undo button; no drag gesture. Read the row order rather than the invariant summary. The visible summary is separate from the status paragraph; do not assume every redraw announces itself. The deferred classic script uses document-wide selectors, so isolate each instance in a dedicated document or iframe and retain the existing IDs and native event types. Assigning a value alone does not fire a native event. [Type-only selector map](types/component.d.ts) describes this existing source DOM, with no new runtime API.
+
+The planned original-only v0.1.1 edition contains exact JS/CSS with package metadata and software license, not HTML, source or neutral artwork, examples or type files. It requires compatible, appropriately authorized host markup. Historical v0.1.0 neutral-art/HTML artifacts remain unchanged. Public npm submission is deferred.
+
 ## Scenario and expected state
 
 Select Ivory Book and Position 1; Move item inserts it first. Undo move restores Amber Folio as the first item. Inspect the list after each change.
@@ -55,10 +63,10 @@ Run the actual scenario from the repository root after installing the pinned bro
 TEST_ONLY=book-shelf-order node tools/test-components.cjs
 ```
 
-The harness uses `PLAYWRIGHT_MODULE` if provided, launches the installed Chromium shell, verifies art decoding, no page errors, no horizontal overflow at all three target widths, and invokes the component scenario. The same scenarios are run against staged code-only neutral placeholders via `COMPONENT_ROOT`. An example page can be tested independently in the embedding suite.
+The harness uses `PLAYWRIGHT_MODULE` if provided, launches the installed Chromium shell, verifies art decoding, no page errors, no horizontal overflow at all three target widths, and invokes the component scenario. The historical neutral-art/HTML harness can use `COMPONENT_ROOT`; the new strict JS/CSS-only archives contain no HTML or images and need separate archive/install and authorized host-markup checks. Do not treat older browser test evidence as new package validation. An example page can be tested independently in the embedding suite.
 
 ## Change safely
 
 Replace the unique title labels and options together. For more titles, regenerate the position options and assert first/last moves and undo with the same cardinality.
 
-When changing controls, update the manifest, usage and API reference as well as the executable scenario, with one genuinely changed file per commit. Actual original art is not covered by the code-only MIT grant; preserve the rights note or use the generated neutral code-only placeholders. No remote service, storage or real investigation functionality is introduced.
+When changing controls, update the manifest, usage and API reference as well as the executable scenario, with one genuinely changed file per commit. Actual original art is not covered by the code-only MIT grant; preserve the rights note; the new strict code-only edition does not ship replacement art. No remote service, storage or real investigation functionality is introduced.
