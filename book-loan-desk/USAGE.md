@@ -26,6 +26,10 @@ An unavailable book cannot be lent again; returning a book resets its value to n
 
 The visible live model and status regions are `#books`, `#summary`, `#status`. Where the JS writes explicit validation feedback, inspect `#status`; the summary is a separate model value. A visually unchanged model after a rejected operation is expected when the validation intentionally leaves state untouched. Use the visible reset, clear or undo controls only if they exist in the table; otherwise reload the page.
 
+### Clarify the native state boundary
+
+Fixed book keys each hold one selected reader value or null. Lend rejects an already loaned book without changing assignments; Return clears that book, not all of a reader’s loans. Multiple books may share a reader. Prior error status remains after successful redraw. Fictional sample only.
+
 ## Local state and exports
 
 a maps each fictional title to a reader name or null. draw generates a row and conditional Return button from each object entry.
@@ -36,10 +40,14 @@ All current session values are in browser memory. Do not assume data persists ac
 
 Tab proceeds through native input and button controls in document order. Activate buttons with Enter/Space; use native arrow keys for select/range input and normal text editing for other fields. Dynamic model elements are exposed as named controls where the implementation creates buttons. The verified scenario runs at 930, 390 and 320 CSS-pixel widths; the 320-pixel run requests reduced motion. That is evidence of tested interactions, not formal assistive-technology conformance. If focus moves after a redraw, Tab back to the next visible control.
 
+### Control-specific keyboard review
+
+Return buttons exist only for currently lent books and describe the book. Generated rows are rebuilt, so confirm focus and total. Verify 930, 390 and 320 CSS-pixel layouts, visible focus, text output and reduced motion, including redraws. These checks are review criteria, not new hosted evidence.
+
 ## Customize and troubleshoot
 
 Replace book and reader options together with the book keys. If supporting multiple copies, redesign inventory model and availability checks; this version intentionally models one copy.
 
-If the original art is blank, verify the adjacent assets folder and relative path; do not silently fetch external assets. If a control has no visible effect, return to the defaults and repeat the documented flow, inspect the summary/status, and run the targeted scenario from the umbrella checkout. If installed through an offline tarball, verify that HTML, JS, CSS, assets and the manifest were present after installation.
+If the original art is blank, verify the adjacent assets folder and relative path; do not silently fetch external assets. If a control has no visible effect, return to the defaults and repeat the documented flow, inspect the summary/status, and run the targeted scenario from the umbrella checkout. If installed through the illustrated local source tarball, verify its HTML, JS, CSS, assets and manifest. The new strict code-only candidate (where eligible) deliberately omits HTML, art and examples; supply compatible authorized markup. Historical v0.1.0 artifacts are unchanged.
 
 See [API.md](API.md) for developer/testing details.
