@@ -11,9 +11,9 @@ The root tools have distinct responsibilities:
 - `test-gallery.cjs` runs the real searchable gallery and its iframe interaction at those same widths: 3 cases, yielding 177 responsive cases total.
 - `test-examples.cjs` opens 58 actual embedding documents at 390 width and checks embedded art and model state.
 - `verify-pack.sh` packs and installs 59 illustrated private packages offline.
-- `verify-code-release.sh` packs and installs 59 private code-only candidates offline.
-- `prepare-code-archives.cjs` prepares and verifies the distinct 59 publishable code-only tarballs without publishing.
-- The raw browser and example suites are also run against the staged code-only candidate with neutral art.
+- Historical `verify-code-release.sh` packs and installs 59 private neutral-art/HTML candidates offline.
+- Historical `prepare-code-archives.cjs` prepares 59 neutral-art/HTML -code archives offline, not strict v0.1.1 artifacts.
+- Historical raw and example suites ran against the neutral stage; separately test strict installed JS/CSS at actual installed paths.
 
 Each layer catches different defects. A static contract pass cannot prove an interaction operates. A browser pass cannot prove a package includes its required files. An offline package pass cannot prove the registry has a published version. An advisory audit cannot prove an application has no vulnerabilities.
 
@@ -60,23 +60,16 @@ Do not assert that clicking Export is sufficient. It could create the wrong file
 
 Record what was observed, which workflow failed, and the exact expected behavior. Reproduce in the existing scenario or add the narrowest assertion that fails on the bug. Make the substantive source fix in one genuinely changed file commit, then the scenario change in its own commit. If public control fields change, update contracts and guides separately. Run TEST_ONLY=component-id node tools/test-components.cjs from the umbrella root after configuring the browser runtime.
 
-A passing targeted test is useful evidence, but shared assumptions may still be broken. If you change gallery.js or a general packaging tool, run the full suite, examples and code-only staged checks. If you add an external package dependency, do not bypass the zero-runtime-dependency guard: reconsider architecture and obtain appropriate review.
+A passing targeted test is useful evidence, but shared assumptions may still be broken. If you change gallery.js or a general packaging tool, run the full suite, examples and applicable strict package checks. If you add an external package dependency, do not bypass the zero-runtime-dependency guard: reconsider architecture and obtain appropriate review.
 
-## Test staged neutral art
+## Strict installed candidate testing
 
-Prepare exact code-only archives:
+The historic neutral-art/HTML v0.1.0 stage was distinct. Proposed v0.1.1 uses 51 eligible original JS/CSS pairs, plus one umbrella per scope. Seven CSS-art modules including Folio Logic Desk are source-only. For strict test install exact audited archive offline into an isolated consumer, verify manifest identity, exports, allowlist and unchanged original JS/CSS hashes. No HTML/art/neutral replacements/examples or newly authored source types are package content.
 
-```sh
-OUT="$(mktemp -d)"
-node tools/prepare-code-archives.cjs "$OUT"
-COMPONENT_ROOT="$OUT/staged" GALLERY_ROOT="$OUT/staged" node tools/verify-all.cjs
-EXAMPLE_ROOT="$OUT/staged" node tools/test-examples.cjs
-```
-
-The original scenario modules from the checkout exercise the staged actual HTML using the candidate root. Neutral SVG art replaces WebP content while the real code runs. This catches broken relative paths or MIME handling in the code-only delivery, not merely source behavior.
+Use independently authorized source markup and artwork as test fixture outside archive, but load actual installed JS/CSS response paths. Assert returned bytes equal source, native state after real actions and expected download with synthetic text where appropriate. Test both individual and umbrella forms. Do not fallback to source runtime; that would test source rather than installed artifact. Host values for Library Club Roster are synthetic; no named franchise values in candidate metadata. Archive, installed browser and source/Pages gates are independently reported.
 
 ## Evidence and claims
 
-Report exact passed counts, source SHA, browser version and any known limitation. The verified baseline is 177 responsive cases, 58 embedding cases, 59 illustrated offline installs, 59 private code-only installs, 59 publishable code-only exact archive installs and staged browser/embedding passes. The successful local locked dependency audit is point-in-time. A future release must rerun the gates against its intended version.
+Report exact passed counts, source SHA, browser version and any known limitation. The historical baseline records 177 responsive cases, 58 embedding cases, 59 illustrated offline installs, and separate historical 59 private and 59 publishable neutral-art/HTML installs and staged browser cases. These are not new strict v0.1.1 results. A local locked dependency audit is point-in-time and new results need independent verification. A future release must rerun the gates against its intended version.
 
 Do not claim formal accessibility or security certification from these checks. See [Accessibility evaluation](ACCESSIBILITY_EVALUATION.md) and [Threat model](THREAT_MODEL.md). If a check cannot be run, identify the specific blocker and avoid reporting it as passed.
