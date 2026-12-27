@@ -58,7 +58,7 @@ To incorporate this behavior:
 - retain a textual summary of the chosen settings;
 - test computed style or data attributes instead of visually inspecting only screenshots.
 
-In a host application, do not claim JSON settings are raster exports. If true raster rendering is needed, that must be a separate feature with appropriate image rights, explicit output format, tested canvas behavior and accessibility review. The provided code-only candidate swaps original WebPs for neutral SVG placeholders, so the visual editing code remains functional even without fan artwork.
+In a host application, do not claim JSON settings are raster exports. If true raster rendering is needed, that must be a separate feature with appropriate image rights, explicit output format, tested canvas behavior and accessibility review. The historical v0.1.0 neutral edition swapped original images. Proposed strict v0.1.1 excludes all art and HTML and holds fixed-asset photo editing controls source-only; use the original source for these examples. Generic code candidates require compatible authorized host documents.
 
 ## Recipe E: implement a journal with export and filtered display
 
