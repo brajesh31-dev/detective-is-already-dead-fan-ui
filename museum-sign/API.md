@@ -27,6 +27,14 @@ The visible selectors documented by [component.json](component.json) are `#poste
 | `#sub` | Subtitle | textarea | textarea | initial: Room A · Archive folios; maxlength: 100 |
 | `#theme` | Appearance | select | select | initial: Paper; choices: Paper, Teal, Amber |
 
+## Source-specific edge behavior
+
+Title and subtitle copied verbatim into textContent while readiness checks both trimmed nonempty. Theme writes a data attribute, not a new image. PREVIEW READY is a presence check only, not layout certification, permission, actual exhibit submission or saved publication.
+
+Native input/select/textarea input events update existing preview nodes. Read readiness text and field values; theme changes independent. No output export; preserve wrap and contrast.
+
+[Source-only selector types](types/component.d.ts) describe compile-time IDs; no constructor, globally mutable model, or runtime export. No new type declarations are included in strict v0.1.1.
+
 ## Scenario and expected state
 
 Change title Archive exhibition, theme Teal; the displayed headline and data-theme update. Edit room subtitle to see immediate preview.
@@ -52,10 +60,10 @@ Run the actual scenario from the repository root after installing the pinned bro
 TEST_ONLY=museum-sign node tools/test-components.cjs
 ```
 
-The harness uses `PLAYWRIGHT_MODULE` if provided, launches the installed Chromium shell, verifies art decoding, no page errors, no horizontal overflow at all three target widths, and invokes the component scenario. The same scenarios are run against staged code-only neutral placeholders via `COMPONENT_ROOT`. An example page can be tested independently in the embedding suite.
+The harness uses `PLAYWRIGHT_MODULE` if provided, launches the installed Chromium shell, verifies art decoding, no page errors, no horizontal overflow at all three target widths, and invokes the component scenario. The historical v0.1.0 neutral-placeholder/HTML edition has its own `COMPONENT_ROOT` test path. The proposed strict v0.1.1 archives are separately reviewed with a compatible host; no new artifact verification is asserted by these source docs. An example page can be tested independently in the embedding suite.
 
 ## Change safely
 
 Adjust default room label and theme CSS; test any additional appearance choices and keep contrast legible.
 
-When changing controls, update the manifest, usage and API reference as well as the executable scenario, with one genuinely changed file per commit. Actual original art is not covered by the code-only MIT grant; preserve the rights note or use the generated neutral code-only placeholders. No remote service, storage or real investigation functionality is introduced.
+When changing controls, update the manifest, usage and API reference as well as the executable scenario, with one genuinely changed file per commit. Actual original art is not covered by the code-only MIT grant; preserve the rights notice and distinguish source images from the separately reviewed strict code-only distribution. No remote service, storage or real investigation functionality is introduced.
