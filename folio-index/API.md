@@ -26,6 +26,14 @@ The visible selectors documented by [component.json](component.json) are `#list`
 | `#search` | Search | input | search | native action |
 | `#group` | Group | select | select | initial: All; choices: All, Colors, Shapes, Numbers |
 
+## Runtime-native state and host integration
+
+Search lowercases and trims then matches joined title/code and category, not title only. Group and search combine with AND. All leaves search untouched; fixed four records preserve array order. Zero matches valid.
+
+Native select and search with textual match count; result cards are not links or external lookup. The visible summary is separate from the status paragraph; do not assume every redraw announces itself. The deferred classic script uses document-wide selectors, so isolate each instance in a dedicated document or iframe and retain the existing IDs and native event types. Assigning a value alone does not fire a native event. [Type-only selector map](types/component.d.ts) describes this existing source DOM, with no new runtime API.
+
+The planned original-only v0.1.1 edition contains exact JS/CSS with package metadata and software license, not HTML, source or neutral artwork, examples or type files. It requires compatible, appropriately authorized host markup. Historical v0.1.0 neutral-art/HTML artifacts remain unchanged. Public npm submission is deferred.
+
 ## Scenario and expected state
 
 Select Colors; the list shows A01 Amber riddle and A04 Rose pattern. Type rose into Search; one record remains. Clear text and choose All to restore the full collection.
@@ -51,10 +59,10 @@ Run the actual scenario from the repository root after installing the pinned bro
 TEST_ONLY=folio-index node tools/test-components.cjs
 ```
 
-The harness uses `PLAYWRIGHT_MODULE` if provided, launches the installed Chromium shell, verifies art decoding, no page errors, no horizontal overflow at all three target widths, and invokes the component scenario. The same scenarios are run against staged code-only neutral placeholders via `COMPONENT_ROOT`. An example page can be tested independently in the embedding suite.
+The harness uses `PLAYWRIGHT_MODULE` if provided, launches the installed Chromium shell, verifies art decoding, no page errors, no horizontal overflow at all three target widths, and invokes the component scenario. The historical neutral-art/HTML harness can use `COMPONENT_ROOT`; the new strict JS/CSS-only archives contain no HTML or images and need separate archive/install and authorized host-markup checks. Do not treat older browser test evidence as new package validation. An example page can be tested independently in the embedding suite.
 
 ## Change safely
 
 Modify data and select options together; keep each row's second entry equal to one category label. Use text-only values rather than markup or personal information.
 
-When changing controls, update the manifest, usage and API reference as well as the executable scenario, with one genuinely changed file per commit. Actual original art is not covered by the code-only MIT grant; preserve the rights note or use the generated neutral code-only placeholders. No remote service, storage or real investigation functionality is introduced.
+When changing controls, update the manifest, usage and API reference as well as the executable scenario, with one genuinely changed file per commit. Actual original art is not covered by the code-only MIT grant; preserve the rights note; the new strict code-only edition does not ship replacement art. No remote service, storage or real investigation functionality is introduced.
