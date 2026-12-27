@@ -28,6 +28,14 @@ The visible selectors documented by [component.json](component.json) are `#frame
 | `#shift` | Shift | input | range | initial: 50; min: 0; max: 100 |
 | `#export` | Export settings | button | button | native action |
 
+## Source-specific edge behavior
+
+Frame aspect ratio assigned from select, image transform scale zoom/100 and transform-origin shift percent with vertical center. This is CSS preview, not pixel crop. Export writes only ratio, numeric zoom, shift as local JSON, no image bytes. Exact CSS references original WebP, so component is held from proposed new code-only release.
+
+Native input events update frame; settings export explicit, no automatic save. Summary excludes shift, so compare selected field too. No export executed in review.
+
+[Source-only selector types](types/component.d.ts) describe compile-time IDs; no constructor, globally mutable model, or runtime export. No new type declarations are included in strict v0.1.1.
+
 ## Scenario and expected state
 
 Set Zoom 150 and Shift 20. Export settings; JSON shift is 20 and #photo transform is scale(1.5). Choose portrait ratio to adjust frame shape.
@@ -53,10 +61,10 @@ Run the actual scenario from the repository root after installing the pinned bro
 TEST_ONLY=photo-crop-frame node tools/test-components.cjs
 ```
 
-The harness uses `PLAYWRIGHT_MODULE` if provided, launches the installed Chromium shell, verifies art decoding, no page errors, no horizontal overflow at all three target widths, and invokes the component scenario. The same scenarios are run against staged code-only neutral placeholders via `COMPONENT_ROOT`. An example page can be tested independently in the embedding suite.
+The harness uses `PLAYWRIGHT_MODULE` if provided, launches the installed Chromium shell, verifies art decoding, no page errors, no horizontal overflow at all three target widths, and invokes the component scenario. The historical v0.1.0 neutral-placeholder/HTML edition has its own `COMPONENT_ROOT` test path. The proposed strict v0.1.1 archives are separately reviewed with a compatible host; no new artifact verification is asserted by these source docs. An example page can be tested independently in the embedding suite.
 
 ## Change safely
 
 Replace only licensed local art and keep CSS background cover semantics. To export raster crops, add a separate reviewed canvas implementation rather than claiming JSON is an image.
 
-When changing controls, update the manifest, usage and API reference as well as the executable scenario, with one genuinely changed file per commit. Actual original art is not covered by the code-only MIT grant; preserve the rights note or use the generated neutral code-only placeholders. No remote service, storage or real investigation functionality is introduced.
+When changing controls, update the manifest, usage and API reference as well as the executable scenario, with one genuinely changed file per commit. Actual original art is not covered by the code-only MIT grant; preserve the rights notice and distinguish source images from the separately reviewed strict code-only distribution. No remote service, storage or real investigation functionality is introduced.
