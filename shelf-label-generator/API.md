@@ -27,6 +27,14 @@ The visible selectors documented by [component.json](component.json) are `#label
 | `#start` | Start | input | number | initial: 21; min: 1; max: 999 |
 | `#count` | Count | input | number | initial: 4; min: 1; max: 12 |
 
+## Source-specific edge behavior
+
+Prefix trimmed nonempty, start whole1–999, count whole1–12. Generates prefix plus hyphen plus numeric start+i padded to at least3 digits; final labels may exceed999 when start near cap, no upper bound on generated suffix. Invalid clears list. No physical printing, barcode or real inventory.
+
+Native inputs update on input; dynamic noninteractive labels use textContent. Text count indicates valid/invalid; do not rely on art or generated label format as an identity proof.
+
+[Source-only selector types](types/component.d.ts) describe compile-time IDs; no constructor, globally mutable model, or runtime export. No new type declarations are included in strict v0.1.1.
+
 ## Scenario and expected state
 
 Default LIB labels start at 21. Set Start to 100 and Count to 6: the first becomes LIB-100 with six cards. Change prefix to ARCH to observe a live preview.
@@ -52,10 +60,10 @@ Run the actual scenario from the repository root after installing the pinned bro
 TEST_ONLY=shelf-label-generator node tools/test-components.cjs
 ```
 
-The harness uses `PLAYWRIGHT_MODULE` if provided, launches the installed Chromium shell, verifies art decoding, no page errors, no horizontal overflow at all three target widths, and invokes the component scenario. The same scenarios are run against staged code-only neutral placeholders via `COMPONENT_ROOT`. An example page can be tested independently in the embedding suite.
+The harness uses `PLAYWRIGHT_MODULE` if provided, launches the installed Chromium shell, verifies art decoding, no page errors, no horizontal overflow at all three target widths, and invokes the component scenario. The historical v0.1.0 neutral-placeholder/HTML edition has its own `COMPONENT_ROOT` test path. The proposed strict v0.1.1 archives are separately reviewed with a compatible host; no new artifact verification is asserted by these source docs. An example page can be tested independently in the embedding suite.
 
 ## Change safely
 
 Edit the label formatting expression if a different identifier scheme is needed, keep numeric bounds and tests synchronized, and use CSS for border/style rather than modifying data.
 
-When changing controls, update the manifest, usage and API reference as well as the executable scenario, with one genuinely changed file per commit. Actual original art is not covered by the code-only MIT grant; preserve the rights note or use the generated neutral code-only placeholders. No remote service, storage or real investigation functionality is introduced.
+When changing controls, update the manifest, usage and API reference as well as the executable scenario, with one genuinely changed file per commit. Actual original art is not covered by the code-only MIT grant; preserve the rights notice and distinguish source images from the separately reviewed strict code-only distribution. No remote service, storage or real investigation functionality is introduced.
