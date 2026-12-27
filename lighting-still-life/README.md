@@ -34,9 +34,15 @@ npm pack --offline --ignore-scripts --no-audit --no-fund
 npm install --offline --ignore-scripts /path/to/brajesh31-dev-detective-is-already-dead-lighting-still-life-0.1.0.tgz
 ```
 
-The manifest is private to guard against accidental illustrated-package publication. A separate code-only GitHub Packages candidate, with neutral placeholders, is prepared by the umbrella release workflow. After that specific version is actually published and access is granted, its install target is `@brajesh31-dev/detective-is-already-dead-lighting-still-life-code@0.1.0` at `https://npm.pkg.github.com`, not the public npm registry.
+The illustrated v0.1.0 source and historical neutral-placeholder/HTML distribution records remain unchanged. This component is held out of the separately reviewed strict v0.1.1 code-only release because exact original CSS includes a fixed source WebP reference. Removing artwork alone would leave a broken or dependent runtime. No new registry install is offered. Public npm submissions remain deferred. Historical package identity: `@brajesh31-dev/detective-is-already-dead-lighting-still-life-code@0.1.0` (neutral-placeholder/HTML edition, not the strict new artifact).
 
 Run [example.html](example.html) for the executable iframe embed. See [USAGE.md](USAGE.md) for controls and [API.md](API.md) for state, boundary conditions and exact regression checks. [component.json](component.json) identifies the actual files and DOM selectors.
+
+## Important source behavior
+
+Brightness and warmth are CSS brightness and sepia percentages on the original photo element; these do not measure camera exposure, color temperature or actual illumination. Reset sets 100 and 0. Exact original CSS contains a fixed WebP URL, so the v0.1.1 component is held from code-only distribution. No altered image output or download.
+
+[Source-only TypeScript selector contract](types/component.d.ts) describes actual native IDs, without runtime exports. Art and original source remain unchanged.
 
 ## File map
 
