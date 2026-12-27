@@ -48,13 +48,13 @@ Removing a component is potentially consequential for existing links and package
 
 Keep original generated fan-inspired images and their rights notices. Do not add official screenshots, logos, copyrighted frames or recordings. If refreshing illustration, ensure the output matches the intended scene and is genuinely distinct. Verify SHA256 uniqueness and image decoding. The hero asset's five-column sprite arrangement must remain aligned with readers. Other visuals often use decorative CSS background images; changes can affect cropping or shape. Inspect actual screenshots after replacing art.
 
-Code-only release staging uses neutral SVG placeholders and avoids original image bytes. If a new image extension is introduced, update release validation to exclude it and test the code-only app. Do not claim MIT transfers rights to fan imagery or anime IP.
+Historical v0.1.0 staging used neutral SVG placeholders. Strict v0.1.1 staging excludes all artwork, HTML and examples; seven CSS-art modules remain source-only. Preserve exact eligible original code and verify installed runtime provenance instead of rewriting asset paths. If a new asset format appears, audit strict allowlist and source tests separately. Do not claim MIT transfers rights to fan imagery or anime IP.
 
 ## Versioning and published package integrity
 
 A published version should be immutable. If functionality, manifest contents or documentation change after an actual package has been published, choose a new version after owner review. The publisher checks integrity and refuses a different archive at an existing package/version. A package version may differ from the source repository's newest commit if no release was authorized; do not imply they always match.
 
-The current root and component manifests share a version. Exact release preparation asserts that version consistency. If migrating to independent package versions, redesign preparation validation and release manifests explicitly. Release tags and GitHub Packages operations should be performed only via the approved manual workflows. They are not automatically invoked by a commit. See [Release runbook](RELEASE_RUNBOOK.md).
+Original private source manifests share a version. Separate strict v0.1.1 candidate manifests retain eligible historical -code identities and use a new explicit version without changing source manifests or older release history. Release tags and GitHub Packages operations should be performed only via the approved manual workflows. They are not automatically invoked by a commit. See [Release runbook](RELEASE_RUNBOOK.md).
 
 ## Failure triage and reporting
 
