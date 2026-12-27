@@ -28,6 +28,14 @@ The visible selectors documented by [component.json](component.json) are `#sessi
 | `#end` | End | input | time | initial: 15:30 |
 | `#add` | Add session | button | button | native action |
 
+## Source-specific edge behavior
+
+Adds trimmed nonempty activity name with native same-day times; rejects empty/reversed/equal interval or strict overlap with existing. Touching endpoints accepted. Successful records sorted by start; no date/timezone/overnight. Failed status can stay after success/removal; input remains. No real calendar or booking.
+
+Native labelled fields, Add and dynamic Remove. Rebuild no explicit focus recovery; status may be stale. Read current ordered entries and summary. No download, external alerts or event delivery.
+
+[Source-only selector types](types/component.d.ts) describe compile-time IDs; no constructor, globally mutable model, or runtime export. No new type declarations are included in strict v0.1.1.
+
 ## Scenario and expected state
 
 Add Logic puzzle with 15:00–15:30. Rename the next activity Second session but keep the same time; Add is rejected as overlapping. Set 16:00–16:30 and add successfully.
@@ -57,10 +65,10 @@ Run the actual scenario from the repository root after installing the pinned bro
 TEST_ONLY=puzzle-calendar node tools/test-components.cjs
 ```
 
-The harness uses `PLAYWRIGHT_MODULE` if provided, launches the installed Chromium shell, verifies art decoding, no page errors, no horizontal overflow at all three target widths, and invokes the component scenario. The same scenarios are run against staged code-only neutral placeholders via `COMPONENT_ROOT`. An example page can be tested independently in the embedding suite.
+The harness uses `PLAYWRIGHT_MODULE` if provided, launches the installed Chromium shell, verifies art decoding, no page errors, no horizontal overflow at all three target widths, and invokes the component scenario. The historical v0.1.0 neutral-placeholder/HTML edition has its own `COMPONENT_ROOT` test path. The proposed strict v0.1.1 archives are separately reviewed with a compatible host; no new artifact verification is asserted by these source docs. An example page can be tested independently in the embedding suite.
 
 ## Change safely
 
 Rename sample activities and adjust default time windows in HTML. Keep HH:MM native time inputs; if adding dates, update interval comparisons and tests rather than reusing this single-day logic unchanged.
 
-When changing controls, update the manifest, usage and API reference as well as the executable scenario, with one genuinely changed file per commit. Actual original art is not covered by the code-only MIT grant; preserve the rights note or use the generated neutral code-only placeholders. No remote service, storage or real investigation functionality is introduced.
+When changing controls, update the manifest, usage and API reference as well as the executable scenario, with one genuinely changed file per commit. Actual original art is not covered by the code-only MIT grant; preserve the rights notice and distinguish source images from the separately reviewed strict code-only distribution. No remote service, storage or real investigation functionality is introduced.
