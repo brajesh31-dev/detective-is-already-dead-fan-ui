@@ -27,6 +27,14 @@ The visible selectors documented by [component.json](component.json) are `#count
 | `#release` | Release sample | button | button | native action |
 | `#reset` | Reset tickets | button | button | native action |
 
+## Runtime-native state and host integration
+
+Local integer reservations capped 0–8 by disabled buttons; reserve increments, release decrements and reset sets zero. Summary is availability, count is reserved tickets. The button guards assume normal native activation. No transaction, sale or actual reservation.
+
+Reserve disabled at eight, Release disabled at zero; meter and numeric count clarify availability. The visible summary is separate from the status paragraph; do not assume every redraw announces itself. The deferred classic script uses document-wide selectors, so isolate each instance in a dedicated document or iframe and retain the existing IDs and native event types. Assigning a value alone does not fire a native event. [Type-only selector map](types/component.d.ts) describes this existing source DOM, with no new runtime API.
+
+The planned original-only v0.1.1 edition contains exact JS/CSS with package metadata and software license, not HTML, source or neutral artwork, examples or type files. It requires compatible, appropriately authorized host markup. Historical v0.1.0 neutral-art/HTML artifacts remain unchanged. Public npm submission is deferred.
+
 ## Scenario and expected state
 
 Reserve sample twice; summary 6 AVAILABLE and 2/8 tickets. Release sample; count becomes 1/8. Reset returns zero.
@@ -53,10 +61,10 @@ Run the actual scenario from the repository root after installing the pinned bro
 TEST_ONLY=exhibit-ticket-counter node tools/test-components.cjs
 ```
 
-The harness uses `PLAYWRIGHT_MODULE` if provided, launches the installed Chromium shell, verifies art decoding, no page errors, no horizontal overflow at all three target widths, and invokes the component scenario. The same scenarios are run against staged code-only neutral placeholders via `COMPONENT_ROOT`. An example page can be tested independently in the embedding suite.
+The harness uses `PLAYWRIGHT_MODULE` if provided, launches the installed Chromium shell, verifies art decoding, no page errors, no horizontal overflow at all three target widths, and invokes the component scenario. The historical neutral-art/HTML harness can use `COMPONENT_ROOT`; the new strict JS/CSS-only archives contain no HTML or images and need separate archive/install and authorized host-markup checks. Do not treat older browser test evidence as new package validation. An example page can be tested independently in the embedding suite.
 
 ## Change safely
 
 Change capacity constant, progress max and displayed text together; test full and empty boundary behavior.
 
-When changing controls, update the manifest, usage and API reference as well as the executable scenario, with one genuinely changed file per commit. Actual original art is not covered by the code-only MIT grant; preserve the rights note or use the generated neutral code-only placeholders. No remote service, storage or real investigation functionality is introduced.
+When changing controls, update the manifest, usage and API reference as well as the executable scenario, with one genuinely changed file per commit. Actual original art is not covered by the code-only MIT grant; preserve the rights note; the new strict code-only edition does not ship replacement art. No remote service, storage or real investigation functionality is introduced.
