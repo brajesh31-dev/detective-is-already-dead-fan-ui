@@ -31,6 +31,14 @@ The visible selectors documented by [component.json](component.json) are `#reade
 | `#undo` | Undo edit | button | button | native action |
 | `#reset` | Reset puzzle | button | button | native action |
 
+## Runtime-native state and host integration
+
+Assignment pairs require distinct desk and color across readers; assigning to same reader replaces their old pair. Snapshot precedes valid edits, clear and reset. Check evaluates the current fixed puzzle only; later edit clears checked styling but may leave status stale. Choosing an already-assigned reader loads stored values, while unassigned selection leaves current input choices unchanged. Held source-only because fixed named franchise records and CSS art coupling.
+
+Generated reader buttons have aria-pressed and explicit names, selection redraw restores focus; check output text and assignment rows, not color alone. No actual profiling or investigative use. The visible summary is separate from the status paragraph; do not assume every redraw announces itself. The deferred classic script uses document-wide selectors, so isolate each instance in a dedicated document or iframe and retain the existing IDs and native event types. Assigning a value alone does not fire a native event. [Type-only selector map](types/component.d.ts) describes this existing source DOM, with no new runtime API.
+
+This chapter is held source-only in the new edition due to fixed artwork and/or franchise-data coupling. No v0.1.1 registry installation is offered; use the authorized illustrated source. Historical v0.1.0 neutral-art/HTML release artifacts remain unchanged. Public npm submission is deferred.
+
 ## Scenario and expected state
 
 Start at 0/5 PAIRS. Select Siesta, choose Iris and silver, Assign pair. Select Kimihiko and try Assign without changing the choices: the duplicate is rejected. Set Cedar/amber, then Nagisa Lotus/teal, Aki Moon/rose, Ren Maple/ivory; Check clues.
@@ -79,10 +87,10 @@ Run the actual scenario from the repository root after installing the pinned bro
 TEST_ONLY=folio-logic-desk node tools/test-components.cjs
 ```
 
-The harness uses `PLAYWRIGHT_MODULE` if provided, launches the installed Chromium shell, verifies art decoding, no page errors, no horizontal overflow at all three target widths, and invokes the component scenario. The same scenarios are run against staged code-only neutral placeholders via `COMPONENT_ROOT`. An example page can be tested independently in the embedding suite.
+The harness uses `PLAYWRIGHT_MODULE` if provided, launches the installed Chromium shell, verifies art decoding, no page errors, no horizontal overflow at all three target widths, and invokes the component scenario. The historical neutral-art/HTML harness can use `COMPONENT_ROOT`; the new strict JS/CSS-only archives contain no HTML or images and need separate archive/install and authorized host-markup checks. Do not treat older browser test evidence as new package validation. An example page can be tested independently in the embedding suite.
 
 ## Change safely
 
 Edit the fictional clue text and target array together; maintain equal reader, desk and color cardinality and update the scenario. The hero image uses a 5-column sprite; change the image or its number of panels only with matching CSS positions and portrait alt/labels.
 
-When changing controls, update the manifest, usage and API reference as well as the executable scenario, with one genuinely changed file per commit. Actual original art is not covered by the code-only MIT grant; preserve the rights note or use the generated neutral code-only placeholders. No remote service, storage or real investigation functionality is introduced.
+When changing controls, update the manifest, usage and API reference as well as the executable scenario, with one genuinely changed file per commit. Actual original art is not covered by the code-only MIT grant; preserve the rights note; the new strict code-only edition does not ship replacement art. No remote service, storage or real investigation functionality is introduced.
