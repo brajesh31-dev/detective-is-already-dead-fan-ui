@@ -34,12 +34,18 @@ All current session values are in browser memory. Do not assume data persists ac
 
 ## Keyboard and narrow screens
 
-Tab proceeds through native input and button controls in document order. Activate buttons with Enter/Space; use native arrow keys for select/range input and normal text editing for other fields. Dynamic model elements are exposed as named controls where the implementation creates buttons. The verified scenario runs at 930, 390 and 320 CSS-pixel widths; the 320-pixel run requests reduced motion. That is evidence of tested interactions, not formal assistive-technology conformance. If focus moves after a redraw, Tab back to the next visible control.
+Tab proceeds through native input and button controls in document order. Activate buttons with Enter/Space; use native arrow keys for select/range input and normal text editing for other fields. Dynamic model elements are exposed as named controls where the implementation creates buttons. The original scenario harness targets 930, 390 and 320 CSS-pixel widths; the 320-pixel run requests reduced motion. Run independently before claiming current browser results. Scenario success does not establish formal assistive-technology conformance. If focus moves after a redraw, Tab back to the next visible control.
+
+## Specific keyboard and state checks
+
+Text, color and shape respond to native input. Preserve labelled fields and accessible SVG description; the summary is shape only, not text validation. Review chosen color contrast.
+
+Native shape Circle selects a circle centered (115,80) radius60; other declared option uses a 120×120 rectangle. Both use selected stroke6 and text centered at (115,90) in SVG coordinates. Text is literal textContent; empty text still yields shape summary. No official seal, credential, actual stamp or download.
 
 ## Customize and troubleshoot
 
 Change dimensions or add a third decorative shape in draw, update label and shape options, and verify the relevant SVG element count.
 
-If the original art is blank, verify the adjacent assets folder and relative path; do not silently fetch external assets. If a control has no visible effect, return to the defaults and repeat the documented flow, inspect the summary/status, and run the targeted scenario from the umbrella checkout. If installed through an offline tarball, verify that HTML, JS, CSS, assets and the manifest were present after installation.
+If the original art is blank, verify the adjacent assets folder and relative path; do not silently fetch external assets. If a control has no visible effect, return to the defaults and repeat the documented flow, inspect the summary/status, and run the targeted scenario from the umbrella checkout. For the historical illustrated v0.1.0 archive, verify its sibling source files after installation. For the proposed exact code-only v0.1.1 artifact, HTML and artwork are omitted; verify compatible independently authorized host DOM and the original JS/CSS separately.
 
 See [API.md](API.md) for developer/testing details.
