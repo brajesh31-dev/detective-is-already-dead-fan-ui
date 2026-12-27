@@ -34,9 +34,15 @@ npm pack --offline --ignore-scripts --no-audit --no-fund
 npm install --offline --ignore-scripts /path/to/brajesh31-dev-detective-is-already-dead-packaging-slots-0.1.0.tgz
 ```
 
-The manifest is private to guard against accidental illustrated-package publication. A separate code-only GitHub Packages candidate, with neutral placeholders, is prepared by the umbrella release workflow. After that specific version is actually published and access is granted, its install target is `@brajesh31-dev/detective-is-already-dead-packaging-slots-code@0.1.0` at `https://npm.pkg.github.com`, not the public npm registry.
+The historical illustrated v0.1.0 source and neutral-placeholder/HTML code edition records remain unchanged. A separately reviewed strict v0.1.1 code-only candidate contains exact original JS/CSS and necessary package metadata/license/notices only. Host HTML, raster and neutral SVG artwork, examples and new declaration/contract docs are excluded. Supply independently authorized compatible same-origin host markup. Planned browser script `.` or `./script.js`, stylesheet `./style.css`; umbrella `./packaging-slots` and `./packaging-slots/style.css` subject to exact artifact verification. The source-only selector declarations are not packaged runtime API. Public npm submissions remain deferred. Only after the exact eligible artifact is published and access granted, its conditional install target is `@brajesh31-dev/detective-is-already-dead-packaging-slots-code@0.1.1` at `https://npm.pkg.github.com`. No new publication asserted. Historical package identity: `@brajesh31-dev/detective-is-already-dead-packaging-slots-code@0.1.0` (neutral-placeholder/HTML edition, not the strict new artifact).
 
 Run [example.html](example.html) for the executable iframe embed. See [USAGE.md](USAGE.md) for controls and [API.md](API.md) for state, boundary conditions and exact regression checks. [component.json](component.json) identifies the actual files and DOM selectors.
+
+## Important source behavior
+
+Requires whole count0–100, explicitly rejects empty token field, and whole capacity1–12. Packages ceil(n/c), spare count package count×capacity−n. Zero valid. Invalid changes #summary and #boxes but does not clear previous #spare, which can be stale. No real packaging capacity or material/handling guidance.
+
+[Source-only TypeScript selector contract](types/component.d.ts) describes actual native IDs, without runtime exports. Art and original source remain unchanged.
 
 ## File map
 
