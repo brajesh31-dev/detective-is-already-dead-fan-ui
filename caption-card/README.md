@@ -34,9 +34,15 @@ npm pack --offline --ignore-scripts --no-audit --no-fund
 npm install --offline --ignore-scripts /path/to/brajesh31-dev-detective-is-already-dead-caption-card-0.1.0.tgz
 ```
 
-The manifest is private to guard against accidental illustrated-package publication. A separate code-only GitHub Packages candidate, with neutral placeholders, is prepared by the umbrella release workflow. After that specific version is actually published and access is granted, its install target is `@brajesh31-dev/detective-is-already-dead-caption-card-code@0.1.0` at `https://npm.pkg.github.com`, not the public npm registry.
+The manifest is private to guard against accidental illustrated-package publication. This chapter is held source-only in the new edition due to fixed artwork and/or franchise-data coupling. No v0.1.1 registry installation is offered; use the authorized illustrated source. Historical v0.1.0 neutral-art/HTML release artifacts remain unchanged. Public npm submission is deferred.
 
 Run [example.html](example.html) for the executable iframe embed. See [USAGE.md](USAGE.md) for controls and [API.md](API.md) for state, boundary conditions and exact regression checks. [component.json](component.json) identifies the actual files and DOM selectors.
+
+## Actual state boundary
+
+Caption is copied literally and text alignment uses selected CSS value. Readiness tests trimmed text only; blank caption is allowed and yields EMPTY. This illustrated source depends on a fixed art URL and remains source-only. No PDF or image export.
+
+[Native DOM type map](types/component.d.ts) is source-only and describes actual selectors, not a runtime API.
 
 ## File map
 
