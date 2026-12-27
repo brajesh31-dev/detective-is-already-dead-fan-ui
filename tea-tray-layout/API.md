@@ -26,6 +26,14 @@ The visible selectors documented by [component.json](component.json) are `#tray`
 | `#marker` | Marker | select | select | initial: 1; choices: Teal (1), Amber (2), Clear (0) |
 | `#reset` | Empty tray | button | button | native action |
 
+## Source-specific edge behavior
+
+Six indexed places each hold marker0/1/2; selecting marker alone does not mutate. Cup click assigns selected value, including zero clears. Repeating same selection leaves count unchanged. Reset empties all while retaining marker selection. No actual drink, order, reservation, dietary or handling instruction.
+
+Generated button accessible name Cup N empty/teal/amber and data-mark, re-render focuses clicked replacement. Count communicates nonzero markers. No export.
+
+[Source-only selector types](types/component.d.ts) describe compile-time IDs; no constructor, globally mutable model, or runtime export. No new type declarations are included in strict v0.1.1.
+
 ## Scenario and expected state
 
 Choose Teal and press Enter on Cup 1 empty. Select Amber, activate Cup 6 empty; 2/6 CUPS. Empty tray clears all markers.
@@ -51,10 +59,10 @@ Run the actual scenario from the repository root after installing the pinned bro
 TEST_ONLY=tea-tray-layout node tools/test-components.cjs
 ```
 
-The harness uses `PLAYWRIGHT_MODULE` if provided, launches the installed Chromium shell, verifies art decoding, no page errors, no horizontal overflow at all three target widths, and invokes the component scenario. The same scenarios are run against staged code-only neutral placeholders via `COMPONENT_ROOT`. An example page can be tested independently in the embedding suite.
+The harness uses `PLAYWRIGHT_MODULE` if provided, launches the installed Chromium shell, verifies art decoding, no page errors, no horizontal overflow at all three target widths, and invokes the component scenario. The historical v0.1.0 neutral-placeholder/HTML edition has its own `COMPONENT_ROOT` test path. The proposed strict v0.1.1 archives are separately reviewed with a compatible host; no new artifact verification is asserted by these source docs. An example page can be tested independently in the embedding suite.
 
 ## Change safely
 
 Change colors or marker names in CSS/JS together; for additional cells adjust grid, denominator and test. Keep accessible state labels independent of color.
 
-When changing controls, update the manifest, usage and API reference as well as the executable scenario, with one genuinely changed file per commit. Actual original art is not covered by the code-only MIT grant; preserve the rights note or use the generated neutral code-only placeholders. No remote service, storage or real investigation functionality is introduced.
+When changing controls, update the manifest, usage and API reference as well as the executable scenario, with one genuinely changed file per commit. Actual original art is not covered by the code-only MIT grant; preserve the rights notice and distinguish source images from the separately reviewed strict code-only distribution. No remote service, storage or real investigation functionality is introduced.
