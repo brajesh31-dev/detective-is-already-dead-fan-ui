@@ -27,6 +27,14 @@ The visible selectors documented by [component.json](component.json) are `#seque
 | `#check` | Check answer | button | button | native action |
 | `#next` | Next puzzle | button | button | native action |
 
+## Source-specific edge behavior
+
+Two fixed decorative pattern sequences alternate on Next. Check compares current answer select text with exact stored answer and writes only status. Next redraws sequence and summary, changes status to New puzzle without selecting a fresh answer automatically. No count of correct answers, randomization or scoring service.
+
+Native Check and Next with persistent answer select, read literal status feedback; summary puzzle number is not a correctness indicator. No external assessment or download.
+
+[Source-only selector types](types/component.d.ts) describe compile-time IDs; no constructor, globally mutable model, or runtime export. No new type declarations are included in strict v0.1.1.
+
 ## Scenario and expected state
 
 First sequence ○ □ △ ○ □ ? needs Triangle; choose and Check answer, status Correct! Next puzzle, choose Circle, check correct.
@@ -55,10 +63,10 @@ Run the actual scenario from the repository root after installing the pinned bro
 TEST_ONLY=missing-symbol node tools/test-components.cjs
 ```
 
-The harness uses `PLAYWRIGHT_MODULE` if provided, launches the installed Chromium shell, verifies art decoding, no page errors, no horizontal overflow at all three target widths, and invokes the component scenario. The same scenarios are run against staged code-only neutral placeholders via `COMPONENT_ROOT`. An example page can be tested independently in the embedding suite.
+The harness uses `PLAYWRIGHT_MODULE` if provided, launches the installed Chromium shell, verifies art decoding, no page errors, no horizontal overflow at all three target widths, and invokes the component scenario. The historical v0.1.0 neutral-placeholder/HTML edition has its own `COMPONENT_ROOT` test path. The proposed strict v0.1.1 archives are separately reviewed with a compatible host; no new artifact verification is asserted by these source docs. An example page can be tested independently in the embedding suite.
 
 ## Change safely
 
 Add new pairs and answer choices together, avoid ambiguous patterns, and include a test for every added puzzle.
 
-When changing controls, update the manifest, usage and API reference as well as the executable scenario, with one genuinely changed file per commit. Actual original art is not covered by the code-only MIT grant; preserve the rights note or use the generated neutral code-only placeholders. No remote service, storage or real investigation functionality is introduced.
+When changing controls, update the manifest, usage and API reference as well as the executable scenario, with one genuinely changed file per commit. Actual original art is not covered by the code-only MIT grant; preserve the rights notice and distinguish source images from the separately reviewed strict code-only distribution. No remote service, storage or real investigation functionality is introduced.
