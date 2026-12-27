@@ -26,6 +26,14 @@ The visible selectors documented by [component.json](component.json) are `#pastr
 | `#color` | Mat color | input | color | initial: #c08d44 |
 | `#radius` | Corner radius | input | range | initial: 8; min: 0; max: 35 |
 
+## Source-specific edge behavior
+
+Chosen color modifies borderColor and range sets borderRadius CSS pixels. Summary reports corner radius only. Pixels are decorative host styles, no physical product measurements or alteration of raster. Exact original CSS references its WebP; held from proposed new code-only distribution.
+
+Native color/range input; text radius readout independent of source illustration. No actual export or asset replacement.
+
+[Source-only selector types](types/component.d.ts) describe compile-time IDs; no constructor, globally mutable model, or runtime export. No new type declarations are included in strict v0.1.1.
+
 ## Scenario and expected state
 
 Adjust Corner radius to 25; the CSS borderRadius becomes 25px. Pick a different Mat color to see the border update live.
@@ -49,10 +57,10 @@ Run the actual scenario from the repository root after installing the pinned bro
 TEST_ONLY=pastry-swatch node tools/test-components.cjs
 ```
 
-The harness uses `PLAYWRIGHT_MODULE` if provided, launches the installed Chromium shell, verifies art decoding, no page errors, no horizontal overflow at all three target widths, and invokes the component scenario. The same scenarios are run against staged code-only neutral placeholders via `COMPONENT_ROOT`. An example page can be tested independently in the embedding suite.
+The harness uses `PLAYWRIGHT_MODULE` if provided, launches the installed Chromium shell, verifies art decoding, no page errors, no horizontal overflow at all three target widths, and invokes the component scenario. The historical v0.1.0 neutral-placeholder/HTML edition has its own `COMPONENT_ROOT` test path. The proposed strict v0.1.1 archives are separately reviewed with a compatible host; no new artifact verification is asserted by these source docs. An example page can be tested independently in the embedding suite.
 
 ## Change safely
 
 Change the original image in the local asset folder only if licensed/owned; update the background path and image tests. For actual raster export, this demo would need a separate reviewed implementation.
 
-When changing controls, update the manifest, usage and API reference as well as the executable scenario, with one genuinely changed file per commit. Actual original art is not covered by the code-only MIT grant; preserve the rights note or use the generated neutral code-only placeholders. No remote service, storage or real investigation functionality is introduced.
+When changing controls, update the manifest, usage and API reference as well as the executable scenario, with one genuinely changed file per commit. Actual original art is not covered by the code-only MIT grant; preserve the rights notice and distinguish source images from the separately reviewed strict code-only distribution. No remote service, storage or real investigation functionality is introduced.
